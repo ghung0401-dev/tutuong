@@ -109,7 +109,9 @@ Ngày 2/11/1993: Bộ Chính trị khóa VII ban hành Nghị quyết số 07-NQ
 Tháng 6/1996: Đại hội VIII của Đảng đặt đại đoàn kết toàn dân tộc ở tầm cao mới và nêu chủ trương đối ngoại "sẵn sàng là bạn".
 Tháng 7/1998: Hội nghị Trung ương 5 khóa VIII ra Nghị quyết về xây dựng và phát triển văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc.
 Tháng 9/2000: 189 nguyên thủ các quốc gia thành viên Liên hợp quốc thông qua Chương trình nghị sự XXI.
-Tháng 4/2001: Đại hội IX của Đảng nhận thức đầy đủ hơn về khái niệm Tư tưởng Hồ Chí Minh.
+Tháng 4/2001: 
+Đại hội IX của Đảng nhận thức đầy đủ hơn về khái niệm Tư tưởng Hồ Chí Minh.
+Bên cạnh việc nhận thức đầy đủ hơn về khái niệm Tư tưởng Hồ Chí Minh, Đại hội IX còn đánh dấu bước phát triển đối ngoại với chủ trương "là bạn và đối tác tin cậy" (tiếp nối "muốn là bạn" ở Đại hội VII và "sẵn sàng là bạn" ở Đại hội VIII)
 Tháng 4/2006: Đại hội X của Đảng tiếp tục khẳng định tư tưởng Hồ Chí Minh cùng chủ nghĩa Mác - Lênin mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động.
 Năm 2011: Đại hội XI của Đảng nêu định nghĩa hoàn chỉnh về "Tư tưởng Hồ Chí Minh" và thông qua Cương lĩnh xây dựng đất nước (bổ sung, phát triển năm 2011).
 Năm 2013: Sửa đổi, bổ sung Hiến pháp năm 1992 (Hiến pháp năm 2013).
