@@ -66,7 +66,9 @@ Ngày 2/3/1946: Quốc hội khóa I họp phiên đầu tiên, bầu Hồ Chí 
 Năm 1946: Ban hành Hiến pháp năm 1946; Hồ Chí Minh viết Thư gửi đồng bào Nam Bộ và gửi lời kêu gọi tới Liên hợp quốc.
 Ngày 27/11/1946: Ký sắc lệnh ấn định hình phạt tội đưa và nhận hối lộ (5 đến 20 năm tù khổ sai và nộp phạt gấp đôi số tiền nhận hối lộ).
 Ngày 19/12/1946: Ra Lời kêu gọi toàn quốc kháng chiến chống thực dân Pháp.
-Năm 1947: Viết Thư gửi Hội Phật tử; tháng 9/1947, trả lời nhà báo Mỹ S. Êli Mâysi tuyên bố chính sách đối ngoại "làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai".
+Năm 1947: 
+Viết Thư gửi Hội Phật tử; tháng 9/1947, trả lời nhà báo Mỹ S. Êli Mâysi tuyên bố chính sách đối ngoại "làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai".
+Viết tác phẩm Sửa đổi lối làm việc- tác phẩm kinh điển nêu rõ đạo đức là gốc của cây, nguồn của sông[3], 12 điều tư cách của đảng chân chính cách mạng[4] và ví tự phê bình *"như mỗi ngày phải rửa mặt"*
 Ngày 10/5/1950: Phát biểu tại Hội nghị Trung ương chuẩn bị cho Đại hội II của Đảng về việc Đảng phải làm đầy tớ cho quần chúng.
 Tháng 2/1951: Đại hội đại biểu toàn quốc lần thứ II của Đảng họp; Hồ Chí Minh đọc Báo cáo chính trị; Đại hội kêu gọi toàn Đảng học tập đường lối, tác phong và đạo đức Hồ Chủ tịch.
 Ngày 3/3/1951: Tại buổi ra mắt Đảng Lao động Việt Nam, Người tuyên bố mục đích của Đảng trong 8 chữ: "Đoàn kết toàn dân, phụng sự Tổ quốc".
