@@ -131,5 +131,3 @@
 *   **Ngày 9/6/2014**: Ban hành Nghị quyết Trung ương 9 khóa XI (Nghị quyết số 33-NQ/TW) về xây dựng và phát triển văn hóa, con người Việt Nam.
 *   **Năm 2016**: Đại hội XII và Hội nghị Trung ương 4 khóa XII nhấn mạnh chiến lược đại đoàn kết, 8 nhiệm vụ xây dựng văn hóa - con người và đấu tranh chống suy thoái, *"tự diễn biến"*, *"tự chuyển hóa"*.
 *   **Năm 2021**: Đại hội XIII của Đảng khẳng định kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh; phát triển con người toàn diện và nền văn hóa tiên tiến, đậm đà bản sắc dân tộc (cũng là năm xuất bản bộ giáo trình này vào tháng 6–10/2021).
-
-⚡ Với gần 70 mốc thời gian trải dài từ 1776 đến 2021 thế này, bạn có muốn mình tạo nhanh một bộ **Flashcards** chuyên về "Mốc thời gian & Sự kiện" để bạn lật thẻ ôn phản xạ cho phần thi trắc nghiệm không?
