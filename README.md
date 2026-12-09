@@ -161,7 +161,7 @@ Chính: thể hiện qua 3 mối quan hệ: “ĐỐI VỚI MÌNH - Chớ tự k
 “Cần tức là siêng năng, chăm chỉ, cố gắng dẻo dai... Muốn cho chữ Cần có nhiều kết quả hơn, thì phải có kế hoạch cho mọi công việc”.
 “Chế độ ta là chế độ dân chủ. Tức là nhân dân làm chủ”.
 “Chế độ thực dân, tự bản thân nó, đã là một hành động bạo lực của kẻ mạnh đối với kẻ yếu rồi”.
-“Chỉ có giai cấp công nhân là dũng cảm nhất, cách mạng nhất, luôn luôn gan góc đương đầu với bọn đế quốc thực dân”.
+“Chỉ có giai cấp công nhân là dũng cảm nhất, cách mạng nhất, luôn luôn gan góc đương đầu với bọn đế quốc thực dân”. (3o nam hđ của đảng)
 “Chính nghĩa là không tà, nghĩa là thẳng thắn, đúng đắn. Điều gì không đúng đắn, thẳng thắn, tức là tà”.
 “Chính phủ Việt Nam sẽ tha thứ hay trừng trị họ theo luật pháp tùy theo thái độ của họ hiện nay và về sau. Nhưng sẽ không có ai bị tàn sát”.
 “Chính tâm tu thân tức là cải tạo. Cải tạo cũng phải trường kỳ gian khổ, vì đó là một cuộc cách mạng trong bản thân của mỗi người...”.
