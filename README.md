@@ -1,4 +1,4 @@
-<img width="468" height="630" alt="image" src="https://github.com/user-attachments/assets/e0b3dcfa-71a0-49bd-8857-fae58b6e9211" />Bối cảnh trước năm 1911
+Bối cảnh trước năm 1911
 Năm 1776: Bản Tuyên ngôn độc lập của cách mạng Mỹ ra đời.
 Năm 1789: Đại Cách mạng Pháp nổ ra với khẩu hiệu nổi tiếng “Tự do - Bình đẳng - Bác ái”.
 Năm 1791: Bản Tuyên ngôn nhân quyền và dân quyền của Cách mạng Pháp ra đời.
