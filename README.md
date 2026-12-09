@@ -1,4 +1,4 @@
-Bối cảnh trước năm 1911
+<img width="468" height="630" alt="image" src="https://github.com/user-attachments/assets/e0b3dcfa-71a0-49bd-8857-fae58b6e9211" />Bối cảnh trước năm 1911
 Năm 1776: Bản Tuyên ngôn độc lập của cách mạng Mỹ ra đời.
 Năm 1789: Đại Cách mạng Pháp nổ ra với khẩu hiệu nổi tiếng “Tự do - Bình đẳng - Bác ái”.
 Năm 1791: Bản Tuyên ngôn nhân quyền và dân quyền của Cách mạng Pháp ra đời.
@@ -361,3 +361,37 @@ Khẳng định quan điểm chỉ đạo: “Kiên định và vận dụng, ph
 Nhiệm vụ xây dựng Đảng: “Tăng cường xây dựng, chỉnh đốn, tự đổi mới để Đảng ta thật sự là đạo đức, là văn minh”.
 Về đại đoàn kết & đối ngoại: “Tiếp tục coi trọng xây dựng và phát huy nền dân chủ xã hội chủ nghĩa; bảo đảm quyền làm chủ của Nhân dân; xây dựng và phát huy sức mạnh đại đoàn kết toàn dân tộc” và “Phát huy sức mạnh, bản lĩnh, trí tuệ của con người Việt Nam, khối đại đoàn kết toàn dân tộc và thế trận lòng dân; kết hợp sức mạnh dân tộc với sức mạnh thời đại; chủ động, kiên quyết, kiên trì đấu tranh bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ quốc gia; bảo vệ Tổ quốc từ sớm, từ xa”.
 Về văn hóa và con người: “Xây dựng và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, đồng bộ trên nền tảng hệ giá trị quốc gia, hệ giá trị văn hóa, hệ giá trị gia đình và chuẩn mực con người Việt Nam” và “Phát triển toàn diện con người Việt Nam về đạo đức, trí tuệ, ý thức dân tộc, trách nhiệm công dân, thượng tôn pháp luật, năng lực sáng tạo, thẩm mỹ, thể lực, kỹ năng sống, kỹ năng nghề nghiệp, kỹ năng số...”.
+
+Các Đại hội đại biểu toàn quốc của Đảng Cộng sản Việt Nam
+Đại hội II (tháng 2/1951): Khẳng định "Đường lối chính trị, nền nếp làm việc và đạo đức cách mạng của Đảng ta hiện nay là đường lối, tác phong và đạo đức Hồ Chủ tịch", đồng thời kêu gọi toàn Đảng ra sức học tập để Đảng mạnh và cách mạng mau thắng lợi. Tại đây, Hồ Chí Minh cũng trình bày Báo cáo chính trị, khẳng định Đảng Lao động Việt Nam vừa là đảng của giai cấp công nhân và nhân dân lao động, vừa là đảng của dân tộc Việt Nam.
+Đại hội IV (tháng 12/1976): Đánh giá thắng lợi vĩ đại của sự nghiệp chống Mỹ, cứu nước gắn liền với tên tuổi Chủ tịch Hồ Chí Minh; tôn vinh Người là vị lãnh tụ thiên tài, người anh hùng dân tộc vĩ đại và người chiến sĩ lỗi lạc của phong trào cộng sản và công nhân quốc tế.
+Đại hội V (tháng 3/1982): Nhấn mạnh yêu cầu tổ chức học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng.
+Đại hội VI (tháng 12/1986): Đề ra đường lối đổi mới toàn diện, đồng thời nhấn mạnh phải nắm vững bản chất cách mạng, khoa học của chủ nghĩa Mác – Lênin và kế thừa di sản quý báu về tư tưởng, lý luận cách mạng của Chủ tịch Hồ Chí Minh.
+Đại hội VII (năm 1991 – Mốc lớn): 
+Lần đầu tiên chính thức khẳng định: “Đảng lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động”.
+Thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (Cương lĩnh năm 1991).
+Về đối ngoại, nêu tuyên bố “muốn là bạn”.
+Đại hội VIII (tháng 6/1996): Đặt vấn đề đại đoàn kết toàn dân tộc ở tầm cao mới nhằm phát huy sức mạnh toàn dân trong thời kỳ công nghiệp hóa, hiện đại hóa; về đối ngoại, nâng lên tuyên bố “sẵn sàng là bạn”.
+Đại hội IX (tháng 4/2001): Nhận thức đầy đủ hơn về khái niệm Tư tưởng Hồ Chí Minh (là hệ thống quan điểm toàn diện, sâu sắc; kết quả vận dụng, phát triển sáng tạo chủ nghĩa Mác – Lênin; kế thừa truyền thống dân tộc và tiếp thu tinh hoa văn hóa nhân loại); về đối ngoại, khẳng định “là bạn và đối tác tin cậy”.
+Đại hội X (tháng 4/2006): Tổng kết 76 năm cách mạng, khẳng định tư tưởng Hồ Chí Minh cùng chủ nghĩa Mác – Lênin mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động, là tài sản tinh thần vô giá và ngọn cờ thắng lợi của cách mạng Việt Nam.
+Đại hội XI (năm 2011): 
+Nêu định nghĩa hoàn chỉnh về “Tư tưởng Hồ Chí Minh” (bổ sung vế khẳng định là "tài sản tinh thần vô cùng to lớn và quý giá... mãi mãi soi đường...").
+Thông qua Cương lĩnh xây dựng đất nước (bổ sung, phát triển năm 2011), rút ra bài học đầu tiên là nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội.
+Đại hội XII: Tổng kết 86 năm hoạt động của Đảng, tôn vinh toàn diện Chủ tịch Hồ Chí Minh (Anh hùng giải phóng dân tộc, Danh nhân văn hóa thế giới...); khẳng định đại đoàn kết dân tộc là đường lối chiến lược, là động lực và nguồn lực to lớn; đánh giá quan hệ đối ngoại, hội nhập quốc tế ngày càng sâu rộng, nâng cao vị thế đất nước.
+Đại hội XIII (năm 2021): 
+Khẳng định quan điểm chỉ đạo: "Kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh".
+Nhấn mạnh phát huy sức mạnh đại đoàn kết toàn dân tộc, dân chủ xã hội chủ nghĩa, quyền làm chủ của nhân dân, tăng cường pháp chế và kỷ cương xã hội; đổi mới hoạt động của Mặt trận Tổ quốc trong giám sát, phản biện xã hội.
+Khẳng định đất nước chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như hiện nay.
+Đại hội XIV (năm 2026 – Điểm mới cập nhật): 
+Tiếp tục khẳng định kiên định, vận dụng, phát triển sáng tạo chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh; đề ra nhiệm vụ “Tăng cường xây dựng, chỉnh đốn, tự đổi mới để Đảng ta thật sự là đạo đức, là văn minh”.
+Phát huy dân chủ XHCN, quyền làm chủ của Nhân dân, vai trò nòng cốt chính trị của Mặt trận Tổ quốc, “thế trận lòng dân”, kết hợp sức mạnh dân tộc với sức mạnh thời đại để bảo vệ Tổ quốc từ sớm, từ xa.
+Xác định công tác đối ngoại và hội nhập quốc tế là một mặt trận tiên phong tạo lập môi trường hòa bình, ổn định và nâng cao vị thế đất nước.
+Chỉ rõ hạn chế về nhận thức chưa đặt văn hóa ngang hàng với kinh tế, xã hội và tình trạng xuống cấp đạo đức, bạo lực học đường; từ đó xác định xây dựng nền văn hóa đồng bộ trên nền tảng 4 hệ giá trị (hệ giá trị quốc gia, văn hóa, gia đình, chuẩn mực con người Việt Nam) và phát triển toàn diện con người (bao gồm cả kỹ năng sống, kỹ năng nghề nghiệp, kỹ năng số).
+ 
+Các Đại hội quốc tế liên quan trong 
+Đại hội thành phố Tua (25 – 30/12/1920): Hồ Chí Minh cùng phái tả Đảng Xã hội Pháp bỏ phiếu tán thành Quốc tế Cộng sản và tham gia sáng lập Đảng Cộng sản Pháp, đánh dấu bước ngoặt trở thành người cộng sản Việt Nam đầu tiên.
+Đại hội II Quốc tế Cộng sản: Nơi V.I. Lênin trình bày Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa — văn kiện giúp Hồ Chí Minh tìm thấy con đường cứu nước theo cách mạng vô sản vào tháng 7/1920.
+Đại hội V Quốc tế Cộng sản (năm 1924): Tại phiên họp ngày 23/6/1924, Hồ Chí Minh phát biểu thức tỉnh về vấn đề thuộc địa (ví chủ nghĩa tư bản như "con rắn độc" có nọc độc tập trung ở thuộc địa) và đề xuất thành lập "Mặt trận thống nhất của nhân dân chính quốc và thuộc địa".
+Đại hội VI Quốc tế Cộng sản (năm 1928): Thông qua luận cương có quan điểm giáo điều tả khuynh cho rằng cách mạng giải phóng thuộc địa phải phụ thuộc vào thắng lợi của giai cấp vô sản ở chính quốc — nguyên nhân khiến Cương lĩnh năm 1930 của Hồ Chí Minh từng bị hiểu nhầm và phê phán.
+Khóa họp Đại hội đồng lần thứ 24 của UNESCO (20/10 – 20/11/1987): Thông qua Nghị quyết 24C/18.6.5, ghi nhận năm 1990 kỷ niệm 100 năm Ngày sinh Chủ tịch Hồ Chí Minh — Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam.
+
