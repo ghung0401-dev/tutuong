@@ -1,397 +1,349 @@
-Bối cảnh trước năm 1911
-Năm 1776: Bản Tuyên ngôn độc lập của cách mạng Mỹ ra đời.
-Năm 1789: Đại Cách mạng Pháp nổ ra với khẩu hiệu nổi tiếng “Tự do - Bình đẳng - Bác ái”.
-Năm 1791: Bản Tuyên ngôn nhân quyền và dân quyền của Cách mạng Pháp ra đời.
-Năm 1858 – cuối thế kỷ XIX: Thực dân Pháp bắt đầu xâm lược Việt Nam (1858); các cuộc khởi nghĩa vũ trang dưới ngọn cờ “Cần Vương” liên tục nổ ra ở ba miền (Trương Định, Nguyễn Trung Trực ở miền Nam; Trần Tấn, Đặng Như Mai, Phan Đình Phùng, Phạm Bành và Đinh Công Tráng ở miền Trung; Nguyễn Thiện Thuật, Nguyễn Quang Bích, Hoàng Hoa Thám ở miền Bắc) nhưng đều thất bại.
-Ngày 19/5/1890: Hồ Chí Minh (lúc nhỏ tên Nguyễn Sinh Cung, sau đổi thành Nguyễn Tất Thành) sinh ra tại Nghệ An.
-Năm 1905: Khi còn học ở Trường Tiểu học Pháp – bản xứ tại thành phố Vinh, Hồ Chí Minh đã quan tâm tới khẩu hiệu “Tự do - Bình đẳng - Bác ái”.
-Năm 1905 – 1909: Phong trào Đông Du do Phan Bội Châu khởi xướng.
-Năm 1906 – 1908: Phong trào Duy Tân do Phan Châu Trinh phát động.
-Tháng 3 – tháng 11/1907: Phong trào Đông Kinh nghĩa thục do Lương Văn Can, Nguyễn Quyền và một số nhân sĩ khác phát động.
-Năm 1908: Phong trào chống đi phu, chống sưu thuế ở Trung Kỳ diễn ra.
-
-Hành trình tìm đường cứu nước và thành lập Đảng (1911 – 1930)
-Ngày 5/6/1911: Hồ Chí Minh ra nước ngoài tìm con đường cứu nước, cứu dân.
-Năm 1911 – 1917: Từ Pháp, Người đi qua nhiều nước trên thế giới, nhận thức rõ bản chất bóc lột của thực dân và xác định nhân dân lao động các nước đều có thể là bạn, còn đế quốc thực dân ở đâu cũng là kẻ thù.
-Năm 1914 – 1918: Chiến tranh thế giới thứ nhất diễn ra; ngay trước cuộc chiến tranh này, công nhân Việt Nam đã phát triển thành một giai cấp.
-Năm 1917: 
-Hồ Chí Minh trở lại Pháp, tham gia phong trào công nhân Pháp đấu tranh chống chủ nghĩa thực dân.
-Cách mạng Tháng Mười Nga thành công, mở ra thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội trên phạm vi toàn thế giới.
-Ngày 2/3/1919: Quốc tế Cộng sản ra đời tại Mátxcơva.
-Năm 1919: Hồ Chí Minh gia nhập Đảng Xã hội của giai cấp công nhân Pháp.
-Ngày 18/6/1919: Lấy tên Nguyễn Ái Quốc, Người thay mặt những người Việt Nam yêu nước ở Pháp gửi Yêu sách của nhân dân An Nam (8 điểm) tới Hội nghị Vécxây.
-Tháng 8/1919: Đăng bài báo Vấn đề dân bản xứ trên báo L'Humanité.
-Năm 1920: Đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin, tìm thấy con đường cứu nước theo cách mạng vô sản.
-Ngày 4/11/1920: Đăng bài báo Ở Đông Dương trên báo L'Humanité.
-
-Những năm 20 của thế kỷ XX: 
-Đầu những năm 20, Người viết “Tiếng dân chính là truyền lại ý trời”; chỉ ra nhu cầu hợp tác giữa các dân tộc bị áp bức và tham gia sáng lập Hội Liên hiệp các dân tộc bị áp bức tại Trung Quốc.
-Cuối những năm 20, Người khẳng định chủ nghĩa Lênin là chủ nghĩa chân chính nhất, chắc chắn nhất, cách mạng nhất.
-Năm 1921: Tham gia sáng lập Hội Liên hiệp thuộc địa.
-Năm 1922: Được bầu làm Trưởng Tiểu ban Nghiên cứu vấn đề dân tộc thuộc địa của Đảng Cộng sản Pháp và sáng lập báo Le Paria.
-Năm 1924: Tại Đại hội V của Quốc tế Cộng sản, Người khẳng định sự gắn bó giữa vận mệnh giai cấp vô sản thế giới với giai cấp bị áp bức ở thuộc địa và nêu quan điểm thành lập “Mặt trận thống nhất của nhân dân chính quốc và thuộc địa”.
-Năm 1925: 
-Xuất bản tác phẩm Bản án chế độ thực dân Pháp.
-Tháng 6/1925: Sáng lập Hội Việt Nam Cách mạng Thanh niên, ra báo Thanh niên (từ năm 1925 trở đi, xu hướng cộng sản phát triển rõ nhất).
-Năm 1927: Xuất bản tác phẩm Đường cách mệnh ở Quảng Châu (Trung Quốc).
-Đầu năm 1930: Chủ trì Hội nghị hợp nhất các tổ chức cộng sản thành Đảng Cộng sản Việt Nam, thông qua Cương lĩnh chính trị đầu tiên (Chánh cương vắn tắt, Sách lược vắn tắt), chấm dứt cuộc khủng hoảng về đường lối cứu nước.
-Từ thử thách đường lối đến Cách mạng Tháng Tám (1930 – 1945)
-Tháng 10/1930: Hội nghị Trung ương Đảng phê phán Cương lĩnh của Nguyễn Ái Quốc, ra Án nghị quyết “Thủ tiêu Chánh cương, Sách lược và Điều lệ Đảng”, đổi tên thành Đảng Cộng sản Đông Dương.
-Tháng 11/1930: Thành lập Hội Phản đế đồng minh (tên gọi đầu tiên của Mặt trận dân tộc thống nhất).
-Năm 1934 – 1938: Thoát khỏi nhà tù của thực dân Anh ở Hồng Kông, năm 1934 Hồ Chí Minh trở lại Liên Xô học Trường quốc tế Lênin và làm nghiên cứu sinh tại Viện Nghiên cứu các vấn đề dân tộc và thuộc địa.
-Tháng 3/1935: Đổi tên Mặt trận thành Hội Phản đế liên minh.
-Tháng 10/1936: Thành lập Mặt trận Thống nhất nhân dân phản đế Đông Dương.
-Tháng 3/1938: Thành lập Mặt trận Dân chủ Đông Dương.
-Ngày 6/6/1938: Hồ Chí Minh gửi thư cho lãnh đạo Quốc tế Cộng sản đề nghị cho phép trở về nước hoạt động.
-Tháng 10/1938: Rời Liên Xô, qua Trung Quốc để trở về Việt Nam.
-Tháng 11/1939: Thành lập Mặt trận Dân tộc Thống nhất phản đế Đông Dương; Hội nghị Trung ương Đảng bắt đầu vạch ra sự chuyển hướng chiến lược và sách lược cách mạng.
-Tháng 12/1940: Về gần biên giới Việt Nam - Trung Quốc, liên lạc với Trung ương Đảng Cộng sản Đông Dương.
-Tháng 1/1941: Mở lớp huấn luyện cán bộ, viết sách Con đường giải phóng; cuối tháng 1/1941, Người trở về nước.
-Tháng 5/1941: Chủ trì Hội nghị Ban Chấp hành Trung ương Đảng tại Pác Bó (Cao Bằng), đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.
-Ngày 19/5/1941: Sáng lập Mặt trận Việt Nam Độc lập đồng minh (Việt Minh).
-Năm 1943: 
-Đảng ban hành Đề cương văn hóa Việt Nam với phương châm dân tộc, khoa học, đại chúng.
-Tháng 8/1943: Hồ Chí Minh đưa ra quan niệm về ý nghĩa của văn hóa và 5 nội dung xây dựng nền văn hóa dân tộc.
-Ngày 22/12/1944: Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.
-Ngày 18/8/1945: Ra Lời kêu gọi Tổng khởi nghĩa giành chính quyền; Cách mạng Tháng Tám năm 1945 thành công.
-Khai sinh nước Việt Nam mới và kháng chiến chống Pháp (1945 – 1954)
-Ngày 2/9/1945: Đọc bản Tuyên ngôn độc lập tại Quảng trường Ba Đình (Hà Nội), khai sinh nước Việt Nam Dân chủ Cộng hòa.
-Ngày 3/9/1945: Tại phiên họp đầu tiên của Chính phủ lâm thời, đề nghị tổ chức Tổng tuyển cử với chế độ phổ thông đầu phiếu và xây dựng Hiến pháp dân chủ.
-Tháng 9/1945: Viết Thư gửi học sinh nhân ngày khai trường đầu tiên của nước Việt Nam Dân chủ Cộng hòa.
-Từ 2/9/1945 đến 19/12/1946: Lãnh đạo Đảng và chính quyền cách mạng non trẻ vượt qua thử thách ngàn cân treo sợi tóc theo phương châm “Dĩ bất biến, ứng vạn biến”.
-Đầu năm 1946: Nêu quan điểm về đạo đức mới: “Phải trung với nước. Phải hiếu với toàn dân, với đồng bào”.
-Ngày 6/1/1946: Tổng tuyển cử đầu tiên bầu Quốc hội với chế độ phổ thông đầu phiếu, trực tiếp và bỏ phiếu kín.
-Ngày 26/1/1946: Ký lệnh quy định tội tham ô, trộm cắp đến mức cao nhất là tử hình.
-Ngày 2/3/1946: Quốc hội khóa I họp phiên đầu tiên, bầu Hồ Chí Minh làm Chủ tịch Chính phủ liên hiệp đầu tiên.
-Tháng 5/1946: Thành lập Hội Liên hiệp quốc dân Việt Nam (Hội Liên Việt).
-Năm 1946: Ban hành Hiến pháp năm 1946; viết Thư gửi đồng bào Nam Bộ và Lời kêu gọi Liên hợp quốc.
-Ngày 27/11/1946: Ký Sắc lệnh ấn định hình phạt tội đưa và nhận hối lộ (5–20 năm tù khổ sai và nộp phạt gấp đôi).
-Ngày 19/12/1946: Ra Lời kêu gọi toàn quốc kháng chiến.
-Năm 1947: Viết Thư gửi Hội Phật tử và tác phẩm Sửa đổi lối làm việc.
-Ngày 10/5/1950: Phát biểu tại Hội nghị Trung ương chuẩn bị cho Đại hội II về việc Đảng phải làm đầy tớ cho quần chúng.
-Tháng 2/1951: Đại hội II của Đảng họp, khẳng định đường lối, tác phong và đạo đức Hồ Chủ tịch.
-Ngày 3/3/1951: Tại buổi ra mắt Đảng Lao động Việt Nam, tuyên bố mục đích của Đảng trong 8 chữ: “ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC”; thành lập Mặt trận Liên hiệp quốc dân Việt Nam (Mặt trận Liên Việt).
-Năm 1954: Kháng chiến chống thực dân Pháp thắng lợi; Hiệp định Giơnevơ năm 1954 được ký kết, hòa bình lập lại ở miền Bắc và miền Bắc bước vào thời kỳ quá độ lên CNXH.
-Thực hiện hai nhiệm vụ chiến lược và Di chúc (1955 – 1969)
-Tháng 5/1955: Thành lập Mặt trận Tổ quốc Việt Nam ở miền Bắc.
-Năm 1955: Viết bài Người cán bộ cách mạng.
-Tháng 2/1958: Khẳng định “Nước Việt Nam là một, dân tộc Việt Nam là một”.
-Năm 1958: Viết tác phẩm Đạo đức cách mạng.
-Năm 1959: Ban hành Hiến pháp năm 1959.
-Năm 1960: 
-Tại Lễ kỷ niệm 30 năm Ngày thành lập Đảng, khẳng định “Đảng ta là đạo đức, là văn minh”.
-Tháng 12/1960: Thành lập Mặt trận Dân tộc giải phóng miền Nam Việt Nam.
-Năm 1965: Đế quốc Mỹ đưa quân vào miền Nam tiến hành chiến lược “Chiến tranh cục bộ” và phá hoại miền Bắc; Hồ Chí Minh viết Thư gửi thanh niên.
-Ngày 17/7/1966: Ra Lời kêu gọi đồng bào và chiến sĩ cả nước, nêu chân lý “Không có gì quý hơn độc lập, tự do”.
-Tháng 4/1968: Thành lập Liên minh các lực lượng dân tộc, dân chủ và hòa bình Việt Nam ở miền Nam.
-Ngày 3/2/1969: Đăng bài báo “Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân” trên báo Nhân dân số 5409.
-Ngày 2/9/1969: Chủ tịch Hồ Chí Minh qua đời, để lại bản Di chúc; Điếu văn của Ban Chấp hành Trung ương Đảng tôn vinh Người là “người anh hùng dân tộc vĩ đại”.
-Từ năm 1975 đến Đại hội XIV và xuất bản giáo trình (1975 – 2026)
-Năm 1975: Cả nước hòa bình, độc lập, thống nhất đi lên chủ nghĩa xã hội.
-Tháng 12/1976: Đại hội đại biểu toàn quốc lần thứ IV của Đảng.
-Từ năm 1977 đến nay: Mặt trận Tổ quốc Việt Nam thống nhất trên phạm vi cả nước.
-Tháng 3/1982: Đại hội đại biểu toàn quốc lần thứ V của Đảng.
-Tháng 12/1986: Đại hội đại biểu toàn quốc lần thứ VI của Đảng đề ra đường lối đổi mới toàn diện.
-Từ 20/10 đến 20/11/1987: Khóa họp Đại hội đồng lần thứ 24 của UNESCO tại Pari thông qua Nghị quyết số 24C/18.6.5, ghi nhận năm 1990 kỷ niệm 100 năm Ngày sinh của Chủ tịch Hồ Chí Minh — Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam.
-Năm 1991: Đại hội VII của Đảng khẳng định lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động; thông qua Cương lĩnh năm 1991.
-Năm 1992: Ban hành Hiến pháp năm 1992.
-Ngày 2/11/1993: Bộ Chính trị khóa VII ra Nghị quyết số 07-NQ/TW “Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất”.
-Tháng 6/1996: Đại hội đại biểu toàn quốc lần thứ VIII của Đảng.
-Tháng 7/1998: Hội nghị Trung ương 5 khóa VIII ra Nghị quyết về xây dựng và phát triển văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc.
-
-Tháng 4/2001: Đại hội đại biểu toàn quốc lần thứ IX của Đảng nhận thức đầy đủ hơn về tư tưởng Hồ Chí Minh và nêu chủ trương đối ngoại “là bạn và đối tác tin cậy”.
-Tháng 4/2006: Đại hội đại biểu toàn quốc lần thứ X của Đảng.
-Năm 2011: Đại hội XI của Đảng nêu định nghĩa hoàn chỉnh về “Tư tưởng Hồ Chí Minh” và thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011).
-Năm 2013: Sửa đổi, bổ sung Hiến pháp năm 1992 (Hiến pháp năm 2013).
-Ngày 28/3/2014: Ban Bí thư Trung ương Đảng ban hành Kết luận số 94-KL/TW về tiếp tục đổi mới việc học tập lý luận chính trị trong hệ thống giáo dục quốc dân.
-Đại hội XII: Đánh giá công lao Chủ tịch Hồ Chí Minh, khẳng định đại đoàn kết là đường lối chiến lược và vị thế đối ngoại hội nhập quốc tế.
-Năm 2021: Đại hội XIII của Đảng khẳng định kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh.
-Ngày 25/10/2021: Ban Chấp hành Trung ương Đảng khóa XIII ban hành Kết luận số 21-KL/TW về đẩy mạnh xây dựng, chỉnh đốn Đảng và hệ thống chính trị.
-Năm 2026: 
-Đại hội đại biểu toàn quốc lần thứ XIV của Đảng (2026): Tiếp tục khẳng định kiên định, vận dụng phát triển sáng tạo chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh; tăng cường xây dựng, chỉnh đốn, tự đổi mới Đảng; phát huy dân chủ XHCN và đại đoàn kết toàn dân tộc; phát triển toàn diện con người và văn hóa Việt Nam gắn với hệ giá trị quốc gia; đẩy mạnh đối ngoại và hội nhập quốc tế đi vào chiều sâu.
-Xuất bản Giáo trình Tư tưởng Hồ Chí Minh (tái bản có sửa chữa, bổ sung theo Văn kiện Đại hội lần thứ XIV của Đảng) tại Nhà xuất bản Chính trị quốc gia Sự thật, Hà Nội – 2026.
-
-
-Anatole France và Léon Tolstoi (qua nhận xét của Trần Dân Tiên)
-Hai nhà văn được nhận xét “có thể nói là những người đỡ đầu văn học” cho Hồ Chí Minh.
- 
-C. Mác (Các Mác)
-“Bạo lực là bà đỡ của một chế độ xã hội cũ đang thai nghén một chế độ mới” (Tư bản, quyển I, tập thứ nhất, năm 1867).
-Con đường cách mạng vô sản ở châu Âu (cùng Ph. Ăngghen) là đi từ giải phóng giai cấp – giải phóng dân tộc – giải phóng xã hội – giải phóng con người.
-“Sự sụp đổ của giai cấp tư sản và thắng lợi của giai cấp vô sản là tất yếu như nhau”.
-Về quyền tự giải phóng của giai cấp công nhân (được Hồ Chí Minh vận dụng trong Tuyên ngôn của Hội Liên hiệp thuộc địa): Khẳng định sự giải phóng chỉ có thể thực hiện được bằng sự nỗ lực của chính bản thân mình.
- 
-Đức Phật Thích Ca (Phật giáo)
-Đề cao tư tưởng từ bi, vị tha, yêu thương con người, khuyến khích làm điều thiện, chống lại điều ác, đề cao quyền bình đẳng của con người, chân lý và khuyên con người sống hòa đồng, gắn bó với đất nước.
- 
-Găngđi (Chủ nghĩa Găngđi)
-Trào lưu tư tưởng tiến bộ thời cận hiện đại ở Ấn Độ được Hồ Chí Minh chú ý tìm hiểu.
- 
-Hồ Chí Minh
-“Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ”.
-“Bao nhiêu lợi ích đều vì dân. Bao nhiêu quyền hạn đều của dân... Nói tóm lại, quyền hành và lực lượng đều ở nơi dân”.
-“Bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc” (Lời kêu gọi toàn quốc kháng chiến, tháng 12/1946).
-“Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mạng nhất là chủ nghĩa Lênin” (cuối những năm 20 của thế kỷ XX).
-“Bọn phong kiến ngày xưa nêu ra cần, kiệm, liêm, chính, nhưng không bao giờ làm mà lại bắt nhân dân phải tuân theo để phụng sự quyền lợi cho chúng. Ngày nay ta đề ra cần, kiệm, liêm, chính cho cán bộ thực hiện làm gương cho nhân dân theo để lợi cho nước cho dân”.
-“Các bạn là những người phụ trách thi hành pháp luật. Lẽ tất nhiên các bạn cần phải nêu cao cái gương “phụng công, thủ pháp, chí công vô tư” cho nhân dân noi theo” (Thư gửi Hội nghị Tư pháp toàn quốc).
-“Các công việc của Chính phủ làm phải nhằm vào một mục đích duy nhất là mưu tự do hạnh phúc cho mọi người. Cho nên Chính phủ nhân dân bao giờ cũng phải đặt quyền lợi dân lên trên hết thảy. Việc gì có lợi cho dân thì làm. Việc gì có hại cho dân thì phải tránh”.
-“Các đảng dù lớn dù nhỏ đều độc lập và bình đẳng, đồng thời đoàn kết nhất trí giúp đỡ lẫn nhau”.
-“Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình” (Di chúc, 1969).
-“Cách mạng Việt Nam là một bộ phận của lực lượng hòa bình dân chủ, xã hội chủ nghĩa trên thế giới”; “sự đoàn kết giữa lực lượng các nước xã hội chủ nghĩa và sự đoàn kết nhất trí giữa các đảng cộng sản và công nhân tất cả các nước có ý nghĩa quan trọng bậc nhất”.
-“Cách mệnh là việc chung cả dân chúng chứ không phải việc một hai người”.
-“Cách mệnh Pháp cũng như cách mệnh Mỹ, nghĩa là cách mệnh tư bản, cách mệnh không đến nơi, tiếng là cộng hòa và dân chủ, kỳ thực trong thì nó tước lục công nông, ngoài thì nó áp bức thuộc địa. Cách mệnh đã 4 lần rồi, mà nay công nông Pháp hằng còn phải mưu cách mệnh lần nữa mới hòng thoát khỏi vòng áp bức”.
-“Cách sản xuất và sức sản xuất phát triển và biến đổi mãi, do đó mà tư tưởng của người, chế độ xã hội, v.v., cũng phát triển và biến đổi...”.
-“Cách xa dân chúng, không liên hệ chặt chẽ với dân chúng, cũng như đứng lơ lửng giữa trời, nhất định thất bại”.
-“Cái mà tôi cần nhất trên đời là đồng bào tôi được tự do, Tổ quốc tôi được độc lập”.
-“Cán bộ các cơ quan, các đoàn thể, cấp cao thì quyền to, cấp thấp thì quyền nhỏ. Dù to hay nhỏ, có quyền mà thiếu lương tâm là có dịp đục khoét, có dịp ăn của đút, có dịp “dĩ công vi tư””.
-“Cần có sự lãnh đạo của một đảng cách mạng chân chính của giai cấp công nhân, toàn tâm toàn ý phục vụ nhân dân. Chỉ có sự lãnh đạo của một đảng biết vận dụng một cách sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước mình thì mới có thể đưa cách mạng giải phóng dân tộc và cách mạng xã hội chủ nghĩa đến thành công”.
-“Chính vì đã biết kết hợp phong trào cách mạng nước ta với phong trào cách mạng của giai cấp công nhân quốc tế và của các dân tộc bị áp bức, mà Đảng ta đã vượt qua được mọi khó khăn, đưa giai cấp công nhân và nhân dân ta đến những thắng lợi vẻ vang”.
-“Chở thuyền và lật thuyền cũng là dân” (tiếp nối truyền thống dân tộc).
-“Chữ LIÊM phải đi đối với chữ KIỆM. Cũng như chữ KIỆM phải đi với chữ CẦN. Có KIỆM mới LIÊM được”.
-“Chữ người, nghĩa hẹp là gia đình, anh em, họ hàng, bè bạn; nghĩa rộng là đồng bào cả nước; rộng hơn nữa là cả loài người”.
-“Chúng ta là những người lao động làm chủ nước nhà. Muốn làm chủ được tốt, phải có năng lực làm chủ”.
-“Chúng ta phải thực hiện ngay: 1. Làm cho dân có ăn. 2. Làm cho dân có mặc. 3. Làm cho dân có chỗ ở. 4. Làm cho dân có học hành” (sau thắng lợi Cách mạng Tháng Tám năm 1945).
-“Có đạo đức cách mạng thì khi gặp khó khăn, gian khổ, thất bại, cũng không sợ sệt, rụt rè, lùi bước... khi gặp thuận lợi và thành công vẫn giữ vững tinh thần gian khổ, chất phác, khiêm tốn”.
-“Cần, kiệm, liêm, chính” được giải thích cụ thể: 
-Cần: “là siêng năng, chăm chỉ, cố gắng dẻo dai... Muốn cho chữ Cần có nhiều kết quả hơn, thì phải có kế hoạch cho mọi công việc”.
-Kiệm: “là tiết kiệm, không xa xỉ, không hoang phí, không bừa bãi. CẦN với KIỆM phải đi đôi với nhau, như hai chân của con người”.
-Chính: thể hiện qua 3 mối quan hệ: “ĐỐI VỚI MÌNH - Chớ tự kiêu, tự đại... ĐỐI VỚI NGƯỜI... Chớ nịnh hót người trên. Chớ xem khinh người dưới. Thái độ phải chân thành, khiêm tốn... Phải thực hành chữ Bác - Ái... ĐỐI VỚI VIỆC... Phải để công việc nước lên trên, trước việc tư, việc nhà... việc thiện thì dù nhỏ mấy cũng làm. Việc ác thì dù nhỏ mấy cũng tránh”.
-“Cụ thể hóa chủ nghĩa Mác - Lênin cho thích hợp với điều kiện hoàn cảnh từng lúc và từng nơi” và phải không ngừng “học tập lập trường, quan điểm và phương pháp của chủ nghĩa Mác - Lênin”.
-“Cần kiệm xây dựng nước nhà”.
-“Cần tức là siêng năng, chăm chỉ, cố gắng dẻo dai... Muốn cho chữ Cần có nhiều kết quả hơn, thì phải có kế hoạch cho mọi công việc”.
-“Chế độ ta là chế độ dân chủ. Tức là nhân dân làm chủ”.
-“Chế độ thực dân, tự bản thân nó, đã là một hành động bạo lực của kẻ mạnh đối với kẻ yếu rồi”.
-“Chỉ có giai cấp công nhân là dũng cảm nhất, cách mạng nhất, luôn luôn gan góc đương đầu với bọn đế quốc thực dân”. (3o nam hđ của đảng)
-“Chính nghĩa là không tà, nghĩa là thẳng thắn, đúng đắn. Điều gì không đúng đắn, thẳng thắn, tức là tà”.
-“Chính phủ Việt Nam sẽ tha thứ hay trừng trị họ theo luật pháp tùy theo thái độ của họ hiện nay và về sau. Nhưng sẽ không có ai bị tàn sát”.
-“Chính tâm tu thân tức là cải tạo. Cải tạo cũng phải trường kỳ gian khổ, vì đó là một cuộc cách mạng trong bản thân của mỗi người...”.
-“Chính vì đã biết kết hợp phong trào cách mạng nước ta với phong trào cách mạng của giai cấp công nhân quốc tế và của các dân tộc bị áp bức, mà Đảng ta đã vượt qua được mọi khó khăn, đưa giai cấp công nhân và nhân dân ta đến những thắng lợi vẻ vang”.
-“Chính vì Đảng Lao động Việt Nam là đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là đảng của dân tộc Việt Nam” (Báo cáo chính trị tại Đại hội II của Đảng, năm 1951).
-“Chủ nghĩa tư bản là một con đỉa có một cái vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu muốn giết con vật ấy, người ta phải đồng thời cắt cả hai vòi...” (Bản án chế độ thực dân Pháp, năm 1925).
-“Chúng ta là những người lao động làm chủ nước nhà. Muốn làm chủ được tốt, phải có năng lực làm chủ”.
-“Chúng ta phải thực hiện ngay: 1. Làm cho dân có ăn. 2. Làm cho dân có mặc. 3. Làm cho dân có chỗ ở. 4. Làm cho dân có học hành” (sau thắng lợi của Cách mạng Tháng Tám năm 1945).
-“Chúng ta tranh được tự do, độc lập rồi mà dân cứ chết đói, chết rét, thì tự do, độc lập cũng không làm gì. Dân chỉ biết rõ giá trị của tự do, của độc lập khi mà dân được ăn no, mặc đủ”.
-“Chúng tôi giành được thắng lợi đó là do nhiều nhân tố, nhưng cần phải nhấn mạnh rằng - mà không phải chỉ nhân dịp kỷ niệm lần thứ 100 ngày sinh Lênin - chúng tôi giành được những thắng lợi đó trước hết là nhờ cái vũ khí không gì thay thế được là chủ nghĩa Mác - Lênin”.
-“Có kinh nghiệm mà không có lý luận, cũng như một mắt sáng, một mắt mờ”.
-“Công nông là người chủ cách mệnh... là gốc cách mệnh”; “công nông là tay không chân rồi, nếu thua thì chỉ mất một cái kiếp khổ, nếu được thì được cả thế giới, cho nên họ gan góc” (Đường cách mệnh, năm 1927).
-“Công việc của Đảng và Nhà nước ngày càng nhiều. Muốn hoàn thành tốt mọi việc, thì toàn thể đảng viên và cán bộ phải chấp hành nghiêm chỉnh đường lối và chính sách của Đảng...”.
-“Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân...” (Sửa đổi lối làm việc, năm 1947).
-“Dạy cũng như học phải biết chú trọng cả tài lẫn đức. Đức là đạo đức cách mạng. Đó là cái gốc, rất quan trọng. Nếu không có đạo đức cách mạng thì có tài cũng vô dụng”.
-“Dân chủ là của quý báu nhất của nhân dân”; “địa vị cao nhất là dân, vì dân là chủ”.
-“Dân ghét các ông chủ tịch, các ông ủy viên vì cái tật ngông nghênh, cậy thế, cậy quyền...”.
-“Dân làm chủ thì Chủ tịch, bộ trưởng, thứ trưởng, ủy viên này khác là làm gì? Làm đầy tớ. Làm đầy tớ cho nhân dân, chứ không phải là làm quan cách mạng”.
-“Dân tộc cách mệnh thì chưa phân giai cấp, nghĩa là sĩ, nông, công, thương đều nhất trí chống lại cường quyền”.
-“Dễ mười lần không dân cũng chịu, khó trăm lần dân liệu cũng xong”.
-“Dù khó khăn gian khổ đến mấy, nhân dân ta nhất định sẽ hoàn toàn thắng lợi. Đế quốc Mỹ nhất định phải cút khỏi nước ta. Tổ quốc ta nhất định sẽ thống nhất. Đồng bào Nam, Bắc nhất định sẽ sum họp một nhà” (Di chúc, 1969).
-“Dù xem được hàng ngàn hàng vạn quyển lý luận, nếu không biết đem ra thực hành, thì khác nào một cái hòm đựng sách... Lý luận cũng như cái tên (hoặc viên đạn). Thực hành cũng như cái đích để bắn. Có tên mà không bắn, hoặc bắn lung tung cũng như không có tên”.
-“Dân dĩ thực vi thiên”.
-“Dễ mười lần không dân cũng chịu, khó trăm lần dân liệu cũng xong” (câu chữ trong giáo trình 2026).
-“Đảng ta là một đảng cách mạng, một đảng vì dân, vì nước”.
-“Để phục vụ sự nghiệp cách mạng xã hội chủ nghĩa thì văn hóa phải xã hội chủ nghĩa về nội dung và dân tộc về hình thức”.
-“Đoàn kết thực sự nghĩa là mục đích phải nhất trí và lập trường cũng phải nhất trí. Đoàn kết thực sự nghĩa là vừa đoàn kết, vừa đấu tranh, học những cái tốt của nhau, phê bình những cái sai của nhau và phê bình trên lập trường thân ái, vì nước, vì dân”.
-“Đoàn kết là một truyền thống cực kỳ quý báu của Đảng và của dân tộc ta... Từ ngày thành lập đến nay, Đảng ta đã đoàn kết, tổ chức và lãnh đạo nhân dân ta hăng hái đấu tranh tiến từ thắng lợi này đến thắng lợi khác” (Di chúc, 1969).
-“Đoàn viên và thanh niên ta nói chung là tốt, mọi việc đều hăng hái xung phong, không ngại khó khăn, có chí tiến thủ. Đảng cần phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội vừa ‘hồng’ vừa ‘chuyên’. Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết” (Di chúc, 1969).
-“Đại đa số chiến sĩ cách mạng là người có đạo đức: Cả đời hết lòng hết sức phục vụ nhân dân, sinh hoạt ngày thường thì làm gương mẫu: gian khổ, chất phác, kính trọng của công...”.
-“Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân là công nhân, nông dân và các tầng lớp nhân dân lao động khác. Đó là nền gốc của đại đoàn kết...”.
-“Đảng có vững, cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy” (Đường cách mệnh, năm 1927).
-“Đảng Cộng sản Việt Nam “không phải trên trời sa xuống. Nó ở trong xã hội mà ra””; “Đảng không phải là một tổ chức để làm quan phát tài...””; “Ngoài lợi ích của dân tộc, của Tổ quốc, thì Đảng không có lợi ích gì khác”.
-“Đảng không phải làm quan, sai khiến quần chúng mà phải làm đầy tớ cho quần chúng và phải làm cho ra trò, nếu không quần chúng sẽ đá đít” (ngày 10/5/1950).
-“Đảng muốn vững thì phải có chủ nghĩa làm cốt, trong đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy. Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có bàn chỉ nam...” (Đường cách mệnh, năm 1927).
-“Đảng phải chọn lựa những người rất trung thành và rất hăng hái, đoàn kết họ thành nhóm trung kiên lãnh đạo” (Điều 9) và “Đảng phải luôn luôn tẩy bỏ những phần tử hủ hóa ra ngoài” (Điều 10, Sửa đổi lối làm việc, năm 1947).
-“Đảng ta là một Đảng cầm quyền. Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư...” (Di chúc, 1969).
-“Đạo đức cách mạng không phải trên trời sa xuống. Nó do đấu tranh, rèn luyện bền bỉ hằng ngày mà phát triển và củng cố. Cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong”.
-“Đạo đức cũ như người đầu ngược xuống đất chân chống lên trời. Đạo đức mới như người hai chân đứng vững được dưới đất, đầu ngẩng lên trời”.
-“Đạo đức, ngày trước thì chỉ trung với vua, hiếu với cha mẹ. Ngày nay, thời đại mới, đạo đức cũng phải mới. Phải trung với nước. Phải hiếu với toàn dân, với đồng bào” (đầu năm 1946).
-“Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến. Làm cho nước Nam được hoàn toàn độc lập” (Chánh cương vắn tắt, năm 1930).
-“Đấu tranh chống chủ nghĩa cá nhân không phải là “giày xéo lên lợi ích cá nhân””.
-“Đem lòng chí công vô tư mà đối với người, đối với việc”; “khi làm bất cứ việc gì cũng đừng nghĩ đến mình trước... khi hưởng thụ thì mình nên đi sau”.
-“Đến ngày thắng lợi, nhân dân ta sẽ xây dựng lại đất nước ta đàng hoàng hơn, to đẹp hơn!” (Lời kêu gọi đồng bào và chiến sĩ cả nước, ngày 17/7/1966).
-“Đoàn kết, đoàn kết, đại đoàn kết / Thành công, thành công, đại thành công”.
-“Đoàn kết là một truyền thống cực kỳ quý báu của Đảng và của dân tộc ta...” (Di chúc, 1969).
-“Đoàn kết thực sự nghĩa là mục đích phải nhất trí và lập trường cũng phải nhất trí. Đoàn kết thực sự nghĩa là vừa đoàn kết, vừa đấu tranh, học những cái tốt của nhau, phê bình những cái sai của nhau và phê bình trên lập trường thân ái, vì nước, vì dân”.
-“Độc lập nghĩa là chúng tôi điều khiển lấy mọi công việc của chúng tôi, không có sự can thiệp ở ngoài vào”.
-“Đối với thanh niên trí thức như các cháu ở đây thì cần đặt lại câu hỏi: Học để làm gì? Học để phục vụ ai? đó là hai câu hỏi cần phải trả lời dứt khoát thì mới có phương hướng để sửa chữa khuyết điểm của mình”.
-“Đồng bào Nam Bộ là dân nước Việt Nam. Sông có thể cạn, núi có thể mòn, song chân lý đó không bao giờ thay đổi” (Thư gửi đồng bào Nam Bộ, năm 1946).
-“Đức Phật là đại từ đại bi, cứu khổ cứu nạn, muốn cứu chúng sinh ra khỏi khổ nạn, Người phải hy sinh tranh đấu, diệt lũ ác ma...” (Thư gửi Hội Phật tử, năm 1947).
-“Hiền, dữ phải đâu là tính sẵn. Phần nhiều do giáo dục mà nên”.
-“Học thuyết Khổng Tử có ưu điểm là sự tu dưỡng đạo đức cá nhân. Tôn giáo Giêsu có ưu điểm là lòng nhân ái cao cả. Chủ nghĩa Mác có ưu điểm là phương pháp làm việc biện chứng. Chủ nghĩa Tôn Dật Tiên có ưu điểm là chính sách của nó phù hợp với điều kiện nước ta... Tôi cố gắng làm học trò nhỏ của các vị ấy”.
-“Hỡi anh em ở các thuộc địa!... công cuộc giải phóng anh em chỉ có thể thực hiện được bằng sự nỗ lực của bản thân anh em” (Tuyên ngôn của Hội Liên hiệp thuộc địa).
-“Hỡi đồng bào bị đọa đày đau khổ! Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta!” (Con đường dẫn tôi đến chủ nghĩa Lênin).
-“Không có gì quý hơn độc lập, tự do” (Lời kêu gọi đồng bào và chiến sĩ cả nước, ngày 17/7/1966).
-“Không! Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ” (Lời kêu gọi toàn quốc kháng chiến, ngày 19/12/1946).
-“Kiệm là thế nào? Là tiết kiệm, không xa xỉ, không hoang phí, không bừa bãi. CẦN với KIỆM phải đi đôi với nhau, như hai chân của con người”.
-“Kháng chiến hóa văn hóa, văn hóa hóa kháng chiến” (tinh thần văn nghệ theo Hồ Chí Minh).
-“Khéo kiểm soát” (nhấn mạnh trong kiểm soát quyền lực nhà nước).
-“Kinh tế quốc doanh là hình thức sở hữu của toàn dân, nó lãnh đạo nền kinh tế quốc dân và Nhà nước phải bảo đảm cho nó phát triển ưu tiên... Kinh tế hợp tác xã là hình thức sở hữu tập thể của nhân dân lao động; Nhà nước đặc biệt khuyến khích, hướng dẫn và giúp đỡ cho nó phát triển”.
-“Làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai” (trả lời nhà báo Mỹ S. Êli Mâyşi, tháng 9/1947).
-“Làm cách mạng để cải tạo xã hội cũ thành xã hội mới là một sự nghiệp rất vẻ vang... Người cách mạng phải có đạo đức cách mạng làm nền tảng, mới hoàn thành được nhiệm vụ cách mạng vẻ vang” (Đạo đức cách mạng, năm 1958).
-“Làm sao cho nhân dân biết hưởng quyền dân chủ, biết dùng quyền dân chủ của mình, dám nói, dám làm”.
-“Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản” (Chánh cương vắn tắt, năm 1930).
-“Lao động là nghĩa vụ thiêng liêng, là nguồn sống, nguồn hạnh phúc của chúng ta”.
-“Lấy gương người tốt, việc tốt để hằng ngày giáo dục lẫn nhau là một trong những cách tốt nhất để xây dựng Đảng, xây dựng các tổ chức cách mạng, xây dựng con người mới, cuộc sống mới”.
-“Liêm là trong sạch, không tham lam...”; “Liêm là không tham địa vị. Không tham tiền tài. Không tham sung sướng. Không ham người tâng bốc mình... Chỉ có một thứ ham là ham học, ham làm, ham tiến bộ”.
-“Lực lượng chủ yếu trong khối đoàn kết dân tộc là công nông, cho nên liên minh công nông là nền tảng của Mặt trận dân tộc thống nhất”.
-“Lý luận là đem thực tế trong lịch sử, trong kinh nghiệm, trong các cuộc tranh đấu, xem xét, so sánh thật kỹ lưỡng rõ ràng, làm thành kết luận... Lý luận như cái kim chỉ nam, nó chỉ phương hướng cho chúng ta trong công việc thực tế. Không có lý luận thì lúng túng như nhắm mắt mà đi”.
-“Lấy của công dùng vào việc tư, quên cả thanh liêm, đạo đức” (phê bình tệ tham ô).
-“Lo trước thiên hạ, vui sau thiên hạ” (nói về chí công vô tư).
-“Lực lượng chủ yếu trong khối đoàn kết dân tộc là công nông, cho nên liên minh công nông là nền tảng của Mặt trận dân tộc thống nhất” — vì “họ là người trực tiếp sản xuất tất cả mọi tài phú làm cho xã hội sống. Vì họ đông hơn hết, mà cũng bị áp bức bóc lột nặng nề hơn hết. Vì chí khí cách mạng của họ chắc chắn, bền bỉ hơn của mọi tầng lớp khác”.
-“Mặt trận dân tộc thống nhất vẫn là một trong những lực lượng to lớn của cách mạng Việt Nam... Phải đoàn kết tốt các đảng phái, các đoàn thể, các nhân sĩ trong Mặt trận Tổ quốc Việt Nam...”.
-“Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần, kiệm, liêm, chính, chí công vô tư. Phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân” (Di chúc, 1969).
-“Một dân tộc biết cần, kiệm, biết liêm, là một dân tộc giàu về vật chất, mạnh về tinh thần, là một dân tộc văn minh tiến bộ”.
-“Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.
-“Một dân tộc, một đảng và mỗi con người, ngày hôm qua là vĩ đại, có sức hấp dẫn lớn, không nhất định hôm nay và ngày mai vẫn được mọi người yêu mến và ca ngợi, nếu lòng dạ không trong sáng nữa, nếu sa vào chủ nghĩa cá nhân”.
-“Mục đích của Đảng Lao động Việt Nam có thể gồm trong 8 chữ là: ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC” (ngày 3/3/1951).
-“Muốn cải tạo thế giới và cải tạo xã hội thì trước hết phải tự cải tạo bản thân chúng ta”.
-“Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản”.
-“Muốn xây dựng chủ nghĩa xã hội, trước hết cần phải có những con người xã hội chủ nghĩa”.
-“Mọi công việc của Đảng và Nhà nước...”, “mọi công tác phải dựa hẳn vào quần chúng, hoan nghênh quần chúng đôn đốc và kiểm tra”.
-“Mọi việc đều do người làm ra”.
-“Mong đồng bào giúp đỡ, đôn đốc, kiểm soát và phê bình để làm trọn nhiệm vụ của mình là: người đầy tớ trung thành tận tụy của nhân dân”.
-“Một nền hòa bình chân chính xây trên công bình và lý tưởng dân chủ”.
-“Muốn hướng dẫn nhân dân, mình phải làm mực thước cho người ta bắt chước”.
-“Muốn tiến lên chủ nghĩa xã hội phải phát triển kinh tế và văn hóa. Vì sao không nói phát triển văn hóa và kinh tế? Tục ngữ ta có câu: Có thực mới vực được đạo; vì thế kinh tế phải đi trước”.
-“Ngày mà hàng trăm triệu nhân dân châu Á bị tàn sát và áp bức thức tỉnh để gạt bỏ sự bóc lột dã man của một bọn thực dân lòng tham không đáy, họ sẽ hình thành một lực lượng khổng lồ, và trong khi thủ tiêu một trong những điều kiện tồn tại của chủ nghĩa tư bản là chủ nghĩa đế quốc, họ có thể giúp đỡ những người anh em mình ở phương Tây trong nhiệm vụ giải phóng hoàn toàn”.
-“Nhân dân có quyền bãi miễn đại biểu Quốc hội và đại biểu Hội đồng nhân dân nếu những đại biểu ấy tỏ ra không xứng đáng với sự tín nhiệm của nhân dân”.
-“Nước lấy dân làm gốc; gốc có vững cây mới bền; xây lầu thắng lợi trên nền nhân dân”.
-“Năm ngón tay cũng có ngón vắn ngón dài. Nhưng vắn dài đều hợp nhau lại nơi bàn tay... Đối với những đồng bào lạc lối lầm đường, ta phải lấy tinh thần ái quốc mà cảm hóa họ...”.
-“Ngày mà hàng trăm triệu nhân dân châu Á bị tàn sát và áp bức thức tỉnh để gạt bỏ sự bóc lột dã man của một bọn thực dân lòng tham không đáy, họ sẽ hình thành một lực lượng khổng lồ...”.
-“Người cán bộ cách mạng phải có đạo đức cách mạng... Mọi việc thành hay là bại, chủ chốt là do cán bộ có thấm nhuần đạo đức cách mạng, hay là không” (Người cán bộ cách mạng, năm 1955).
-“Nhân dân có quyền bãi miễn đại biểu Quốc hội và đại biểu Hội đồng nhân dân nếu những đại biểu ấy tỏ ra không xứng đáng với sự tín nhiệm của nhân dân”; “nếu Chính phủ làm hại dân thì dân có quyền đuổi Chính phủ”.
-“Nhân dân chúng tôi thành thật mong muốn hòa bình. Nhưng nhân dân chúng tôi cũng kiên quyết chiến đấu đến cùng để bảo vệ những quyền thiêng liêng nhất: Toàn vẹn lãnh thổ cho Tổ quốc và độc lập cho đất nước” (Lời kêu gọi Liên hợp quốc, năm 1946).
-“Những đoàn thể ấy là tổ chức của dân, phấn đấu cho dân, bênh vực quyền của dân, liên lạc mật thiết nhân dân với Chính phủ”.
-“Nọc độc và sức sống của con rắn độc tư bản chủ nghĩa đang tập trung ở các thuộc địa hơn là ở chính quốc”; nếu thờ ơ thì như “đánh chết rắn đằng đuôi” (ngày 23/6/1924).
-“Nói chung thì các dân tộc phương Đông đều giàu tình cảm, và đối với họ một tấm gương sống còn có giá trị hơn một trăm bài diễn văn tuyên truyền”.
-“Nói thì phải làm” (Đường cách mệnh, năm 1927) và “đảng viên đi trước, làng nước theo sau” (Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân, ngày 3/2/1969).
-“Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì”.
-“Nước ta là nước dân chủ, địa vị cao nhất là dân, vì dân là chủ”.
-“Nước ta là nước dân chủ, nghĩa là nước nhà do nhân dân làm chủ. Nhân dân có quyền lợi làm chủ, thì phải có nghĩa vụ làm tròn bổn phận công dân, giữ đúng đạo đức công dân”.
-“Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thực đã thành một nước tự do và độc lập. Toàn thể dân Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy” (Tuyên ngôn độc lập, ngày 2/9/1945).
-“Nước Việt Nam là một, dân tộc Việt Nam là một” (tháng 2/1958).
-“Phải kiên quyết quét sạch chủ nghĩa cá nhân, nâng cao đạo đức cách mạng, bồi dưỡng tư tưởng tập thể, tinh thần đoàn kết, tính tổ chức và tính kỷ luật” (Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân, ngày 3/2/1969).
-“Phải lấy kết quả thiết thực đã góp sức bao nhiêu cho sản xuất và lãnh đạo sản xuất mà đo ý chí cách mạng của mình. Hãy kiên quyết chống bệnh nói suông, thói phô trương hình thức...”.
-“Phải luôn luôn nâng cao chí khí cách mạng “trung với nước, hiếu với dân, nhiệm vụ nào cũng hoàn thành, khó khăn nào cũng vượt qua, kẻ thù nào cũng đánh thắng”” (Thư gửi thanh niên, năm 1965).
-“Phải tổ chức sự kiểm soát, mà muốn kiểm soát đúng thì cũng phải có quần chúng giúp mới được”.
-“Phải yêu kính nhân dân. Phải thật sự tôn trọng quyền làm chủ của nhân dân. Tuyệt đối không được lên mặt “quan cách mạng” ra lệnh ra oai”.
-“Pháp luật Việt Nam tuy khoan hồng với những người biết cải tà quy chính, nhưng sẽ thẳng tay trừng trị những tên Việt gian đầu sỏ đã bán nước buôn dân”.
-“Phải có tình đồng chí thương yêu lẫn nhau” (Di chúc, 1969).
-“Phải triệt để tẩy trừ mọi di tích thuộc địa và ảnh hưởng nô dịch của văn hóa đế quốc. Đồng thời, phát triển những truyền thống tốt đẹp của văn hóa dân tộc và hấp thụ những cái mới của văn hóa tiến bộ thế giới, để xây dựng một nền văn hóa Việt Nam có tính chất dân tộc, khoa học và đại chúng”.
-“Phò chính trừ tà” (sứ mệnh ngòi bút của chiến sĩ văn nghệ).
-“Quan sơn muôn dặm một nhà, Bốn phương vô sản đều là anh em!”.
-“Ta không thể giống Liên Xô, vì Liên Xô có phong tục tập quán khác, có lịch sử địa lý khác... ta có thể đi con đường khác để tiến lên chủ nghĩa xã hội”.
-“Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng; dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do... Đó là những lẽ phải không ai chối cãi được”.
-“Tham ô, lãng phí và bệnh quan liêu, dù cố ý hay không, cũng là bạn đồng minh của thực dân và phong kiến... Tội lỗi ấy cũng nặng như tội lỗi Việt gian, mật thám”.
-“Thanh niên là người tiếp sức cách mạng cho thế hệ thanh niên già, đồng thời là người phụ trách, dìu dắt thế hệ thanh niên tương lai” và “người chủ tương lai của nước nhà... nước nhà thịnh hay suy, yếu hay mạnh một phần lớn là do các thanh niên”.
-“Thanh niên phải có đức, có tài”.
-“Thiếu một đức, thì không thành người” (nói về cần, kiệm, liêm, chính).
-“Thực lực mạnh, ngoại giao sẽ thắng lợi. Thực lực là cái chiêng mà ngoại giao là cái tiếng. Chiêng có to tiếng mới lớn”.
-“Tiếng dân chính là truyền lại ý trời” (đầu những năm 20 của thế kỷ XX).
-“Tiết kiệm không phải là bủn xỉn... Việc đáng tiêu mà không tiêu, là bủn xỉn, chứ không phải là kiệm”.
-“Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành”.
-“Tôi muốn đi ra nước ngoài, xem nước Pháp và các nước khác. Sau khi xem xét họ làm như thế nào, tôi sẽ trở về giúp đồng bào chúng ta”.
-“Trong bầu trời không gì quý bằng nhân dân. Trong thế giới không gì mạnh bằng sức mạnh đoàn kết của nhân dân”.
-“Trong cuộc đấu tranh gian khổ chống kẻ thù của giai cấp và dân tộc, cần dùng bạo lực cách mạng chống lại bạo lực phản cách mạng, giành lấy chính quyền và bảo vệ chính quyền”.
-“Trong lúc này quyền lợi dân tộc giải phóng cao hơn hết thảy. Chúng ta phải đoàn kết lại đánh đổ bọn đế quốc và bọn Việt gian đặng cứu giống nòi ra khỏi nước sôi lửa nóng” (tháng 5/1941).
-“Trong nước Việt Nam Dân chủ Cộng hòa của chúng ta, tất cả mọi quyền lực đều là của nhân dân”.
-“Trong thế giới bây giờ chỉ có cách mệnh Nga là đã thành công, và thành công đến nơi... Nói tóm lại là phải theo chủ nghĩa Mã Khắc Tư và Lênin”.
-“Trong xã hội có giai cấp bóc lột thống trị, chỉ có lợi ích cá nhân của một số rất ít người thuộc giai cấp thống trị là được thỏa mãn... Cho nên lợi ích cá nhân là nằm trong lợi ích của tập thể, là một bộ phận của lợi ích tập thể...”.
-“Trước hết, mình phải làm gương, gắng làm gương trong anh em, và khi đi công tác, gắng làm gương cho dân. Làm gương về cả ba mặt: Tinh thần, vật chất và văn hóa”.
-“Trước mặt quần chúng, không phải ta cứ viết lên trán chữ “cộng sản” mà ta được họ yêu mến. Quần chúng chỉ quý mến những người có tư cách, đạo đức”.
-“Tùy hoàn cảnh, mà các dân tộc phát triển theo con đường khác nhau. Có nước thì đi thẳng đến chủ nghĩa xã hội như Liên Xô. Có nước thì phải kinh qua chế độ dân chủ mới, rồi tiến lên chủ nghĩa xã hội như các nước Đông Âu, Trung Quốc, Việt Nam ta” (năm 1953).
-“Tùy tình hình cụ thể mà quyết định những hình thức đấu tranh cách mạng thích hợp, sử dụng đúng và khéo kết hợp các hình thức đấu tranh vũ trang và đấu tranh chính trị để giành thắng lợi cho cách mạng”.
-“Vận mệnh của giai cấp vô sản thế giới và đặc biệt là vận mệnh của giai cấp vô sản ở các nước đi xâm lược thuộc địa gắn chặt với vận mệnh của giai cấp bị áp bức ở các thuộc địa” (Đại hội V Quốc tế Cộng sản, năm 1924).
-“Vì lẽ sinh tồn cũng như mục đích của cuộc sống, loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hằng ngày về mặc, ăn, ở và các phương thức sử dụng. Toàn bộ những sáng tạo và phát minh đó tức là văn hóa...” (tháng 8/1943).
-“Vì lợi ích trăm năm thì phải “trồng người””.
-“Vì đồng bào ủy thác thì tôi phải gắng sức làm, cũng như một người lính vâng mệnh lệnh của quốc dân ra trước mặt trận. Bao giờ đồng bào cho tôi lui, thì tôi rất vui lòng lui”.
-“Việc cần phải làm trước tiên là chỉnh đốn lại Đảng, làm cho mỗi đảng viên, mỗi đoàn viên, mỗi chi bộ đều ra sức làm tròn nhiệm vụ đảng giao phó cho mình, toàn tâm toàn ý phục vụ nhân dân...” (Di chúc, 1969).
-“Việc nước lấy Đoàn thể làm cốt cán. Việc Đoàn thể lấy cán bộ làm cốt cán. Cán bộ lấy đạo đức làm cốt cán”.
-“Xin đồng chí giúp đỡ tôi thay đổi tình cảnh đau buồn này… Đừng để tôi sống quá lâu trong tình trạng không hoạt động và giống như là sống ở bên cạnh, ở bên ngoài của Đảng” (Thư gửi lãnh đạo Quốc tế Cộng sản, ngày 6/6/1938).
-“Sẽ ra sức hoạt động, góp phần đắc lực vào việc khôi phục lại khối đoàn kết giữa các đảng anh em trên nền tảng chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản, có lý có tình” (Di chúc, 1969).
-“Chỉ có chủ nghĩa xã hội mới chú ý xem xét những lợi ích cá nhân đúng đắn và bảo đảm cho nó được thỏa mãn”; “chỉ ở trong chế độ xã hội chủ nghĩa thì mỗi người mới có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách riêng và sở trường riêng của mình”.
-“Tiên trách kỷ, hậu trách nhân” (nhắc lại trong biện pháp xây dựng con người).
-“Trăm đều phải có thần linh pháp quyền”.
-“Trình độ văn hóa của nhân dân nâng cao sẽ giúp chúng ta đẩy mạnh công cuộc khôi phục kinh tế, phát triển dân chủ. Nâng cao trình độ văn hóa của nhân dân cũng là một việc làm cần thiết để xây dựng nước ta thành một nước hòa bình, thống nhất độc lập, dân chủ và giàu mạnh”.
-“Trong bộ máy cách mạng, từ người quét nhà, nấu ăn cho đến Chủ tịch một nước đều là phân công làm đầy tớ cho dân”.
-“Từ trong quần chúng ra. Về sâu trong quần chúng” (phương châm hoạt động văn hóa).
-“Tuy Khổng Tử là phong kiến và tuy trong học thuyết của Khổng Tử có nhiều điều không đúng song những điều hay trong đó thì chúng ta nên học. ‘Chỉ có những người cách mạng chân chính mới thu thái được những điều hiểu biết quý báu của các đời trước để lại’. Lênin dạy chúng ta như vậy”.
-“Vì kém lý luận, cho nên gặp mọi việc không biết xem xét cho rõ, cân nhắc cho đúng, xử trí cho khéo. Không biết nhận rõ điều kiện hoàn cảnh khách quan, ý mình nghĩ thế nào làm thế ấy. Kết quả thường thất bại”.
-“Vẽ xanh thì xanh, vẽ đỏ thì đỏ” (ví các cháu mẫu giáo, tiểu học như tờ giấy trắng).
-“Ý dân là ý trời”.
- 
-Khổng Tử (Nho giáo)
-“Chính tâm, tu thân”; “tề gia, trị quốc, bình thiên hạ”.
-Quan niệm dùng nhân trị, đức trị để quản lý xã hội và xây dựng xã hội lý tưởng công bằng, bác ái, nhân, nghĩa, trí, dũng, tín, liêm hướng tới thế giới đại đồng hòa bình.
- 
-Lão Tử (Lão giáo / Đạo giáo)
-Khuyên con người sống gắn bó, hòa đồng với thiên nhiên, bảo vệ môi trường sống, thoát mọi ràng buộc của vòng danh lợi và hành động đúng quy luật tự nhiên, xã hội.
- 
-Mặc Tử, Hàn Phi Tử, Quản Tử
-Các nhà tư tưởng phương Đông cổ đại có nhiều ý tưởng được Hồ Chí Minh kế thừa, phát triển vào thực tiễn cách mạng Việt Nam.
- 
-Nguyễn Sinh Sắc (Thân sinh Hồ Chí Minh)
-“Đừng lấy phong cách nhà quan làm phong cách nhà ta”.
-“Quan trường là nô lệ trong những người nô lệ, lại càng nô lệ hơn”.
- 
-Ph. Ăngghen
-“Bạo lực còn đóng một vai trò khác trong lịch sử, vai trò cách mạng; nói theo Mác, bạo lực còn là bà đỡ cho mọi xã hội cũ đang thai nghén một xã hội mới; bạo lực là công cụ mà sự vận động xã hội dùng để tự mở đường cho mình và đập tan những hình thức chính trị đã hóa đá và chết cứng” (Chống Đuyrinh, năm 1878).
- 
-Tôn Trung Sơn
-Học thuyết “Tam dân”: dân tộc độc lập, dân quyền tự do và dân sinh hạnh phúc.
- 
-V.I. Lênin
-“Không có sự đồng tình ủng hộ của đại đa số nhân dân lao động đối với đội tiên phong của mình, tức là đối với giai cấp vô sản, thì cách mạng vô sản không thể thực hiện được”.
-“Người ta chỉ có thể trở thành người cộng sản khi biết làm giàu trí óc của mình bằng sự hiểu biết tất cả những kho tàng tri thức mà nhân loại đã tạo ra”.
-Quan điểm về bạo lực cách mạng: không có bạo lực cách mạng thì không thể thay thế nhà nước tư sản bằng nhà nước vô sản.
-Quan điểm về đảng kiểu mới: Đảng Cộng sản phải tiêu biểu cho trí tuệ, danh dự, lương tâm của dân tộc và thời đại.
-“Chỉ có những người cách mạng chân chính mới thu thái được những điều hiểu biết quý báu của các đời trước để lại” (được Hồ Chí Minh dẫn lại khi bàn về Nho giáo).
-Đảng Cộng sản phải tiêu biểu cho trí tuệ, danh dự, lương tâm của dân tộc và thời đại (được Hồ Chí Minh thường nhắc lại).
-Vônte, Rútxô, Môngtétxkiơ
-Các nhà khai sáng phương Tây với tư tưởng nhân văn, dân chủ và nhà nước pháp quyền.
-Chúa Giêsu (qua nhận định của Hồ Chí Minh)
-Có ưu điểm là “lòng nhân ái cao cả” và cùng chung mục đích “mưu hạnh phúc cho loài người, mưu phúc lợi cho xã hội”.
-Đại tướng Võ Nguyên Giáp (trích gián tiếp)
-Đánh giá Hồ Chí Minh “là tấm gương sáng, là hiện thân của nền đạo đức cách mạng Việt Nam, mãi mãi là ngọn đèn pha chiếu rọi con đường rèn luyện, phấn đấu để trở nên ‘tốt’ hơn, đạt đến ‘chân thiện mỹ’ của con người Việt Nam ngày nay và mai sau”.
-Henvêtiuýt (Helvétius) (qua trích dẫn của C. Mác)
-Mỗi thời đại xã hội đều cần những con người vĩ đại của nó, và nếu không tìm ra những con người như thế thì thời đại sẽ “nặn ra họ”.
-Các văn kiện Đảng mới cập nhật trong giáo trình 2026
-Đại hội X (tháng 4/2006): “Sự nghiệp cách mạng của Đảng và của nhân dân ta 76 năm qua đã khẳng định rằng, tư tưởng vĩ đại của Người cùng với chủ nghĩa Mác – Lênin mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam...”.
-Đại hội XII: Khẳng định “Đại đoàn kết dân tộc là đường lối chiến lược của cách mạng Việt Nam, là động lực và nguồn lực to lớn trong xây dựng và bảo vệ Tổ quốc” và tôn vinh Chủ tịch Hồ Chí Minh là “Anh hùng giải phóng dân tộc, Danh nhân văn hóa thế giới...”.
-Đại hội XIII (2021): Khẳng định “Phát huy sức mạnh đại đoàn kết toàn dân tộc, dân chủ xã hội chủ nghĩa, quyền làm chủ của nhân dân; tăng cường pháp chế, bảo đảm kỷ cương xã hội”.
-Đại hội XIV (2026 - điểm mới cập nhật): 
-Khẳng định quan điểm chỉ đạo: “Kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh”.
-Nhiệm vụ xây dựng Đảng: “Tăng cường xây dựng, chỉnh đốn, tự đổi mới để Đảng ta thật sự là đạo đức, là văn minh”.
-Về đại đoàn kết & đối ngoại: “Tiếp tục coi trọng xây dựng và phát huy nền dân chủ xã hội chủ nghĩa; bảo đảm quyền làm chủ của Nhân dân; xây dựng và phát huy sức mạnh đại đoàn kết toàn dân tộc” và “Phát huy sức mạnh, bản lĩnh, trí tuệ của con người Việt Nam, khối đại đoàn kết toàn dân tộc và thế trận lòng dân; kết hợp sức mạnh dân tộc với sức mạnh thời đại; chủ động, kiên quyết, kiên trì đấu tranh bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ quốc gia; bảo vệ Tổ quốc từ sớm, từ xa”.
-Về văn hóa và con người: “Xây dựng và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, đồng bộ trên nền tảng hệ giá trị quốc gia, hệ giá trị văn hóa, hệ giá trị gia đình và chuẩn mực con người Việt Nam” và “Phát triển toàn diện con người Việt Nam về đạo đức, trí tuệ, ý thức dân tộc, trách nhiệm công dân, thượng tôn pháp luật, năng lực sáng tạo, thẩm mỹ, thể lực, kỹ năng sống, kỹ năng nghề nghiệp, kỹ năng số...”.
-
-Các Đại hội đại biểu toàn quốc của Đảng Cộng sản Việt Nam
-Đại hội II (tháng 2/1951): Khẳng định "Đường lối chính trị, nền nếp làm việc và đạo đức cách mạng của Đảng ta hiện nay là đường lối, tác phong và đạo đức Hồ Chủ tịch", đồng thời kêu gọi toàn Đảng ra sức học tập để Đảng mạnh và cách mạng mau thắng lợi. Tại đây, Hồ Chí Minh cũng trình bày Báo cáo chính trị, khẳng định Đảng Lao động Việt Nam vừa là đảng của giai cấp công nhân và nhân dân lao động, vừa là đảng của dân tộc Việt Nam.
-Đại hội IV (tháng 12/1976): Đánh giá thắng lợi vĩ đại của sự nghiệp chống Mỹ, cứu nước gắn liền với tên tuổi Chủ tịch Hồ Chí Minh; tôn vinh Người là vị lãnh tụ thiên tài, người anh hùng dân tộc vĩ đại và người chiến sĩ lỗi lạc của phong trào cộng sản và công nhân quốc tế.
-Đại hội V (tháng 3/1982): Nhấn mạnh yêu cầu tổ chức học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng.
-Đại hội VI (tháng 12/1986): Đề ra đường lối đổi mới toàn diện, đồng thời nhấn mạnh phải nắm vững bản chất cách mạng, khoa học của chủ nghĩa Mác – Lênin và kế thừa di sản quý báu về tư tưởng, lý luận cách mạng của Chủ tịch Hồ Chí Minh.
-Đại hội VII (năm 1991 – Mốc lớn): 
-Lần đầu tiên chính thức khẳng định: “Đảng lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động”.
-Thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (Cương lĩnh năm 1991).
-Về đối ngoại, nêu tuyên bố “muốn là bạn”.
-Đại hội VIII (tháng 6/1996): Đặt vấn đề đại đoàn kết toàn dân tộc ở tầm cao mới nhằm phát huy sức mạnh toàn dân trong thời kỳ công nghiệp hóa, hiện đại hóa; về đối ngoại, nâng lên tuyên bố “sẵn sàng là bạn”.
-Đại hội IX (tháng 4/2001): Nhận thức đầy đủ hơn về khái niệm Tư tưởng Hồ Chí Minh (là hệ thống quan điểm toàn diện, sâu sắc; kết quả vận dụng, phát triển sáng tạo chủ nghĩa Mác – Lênin; kế thừa truyền thống dân tộc và tiếp thu tinh hoa văn hóa nhân loại); về đối ngoại, khẳng định “là bạn và đối tác tin cậy”.
-Đại hội X (tháng 4/2006): Tổng kết 76 năm cách mạng, khẳng định tư tưởng Hồ Chí Minh cùng chủ nghĩa Mác – Lênin mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động, là tài sản tinh thần vô giá và ngọn cờ thắng lợi của cách mạng Việt Nam.
-Đại hội XI (năm 2011): 
-Nêu định nghĩa hoàn chỉnh về “Tư tưởng Hồ Chí Minh” (bổ sung vế khẳng định là "tài sản tinh thần vô cùng to lớn và quý giá... mãi mãi soi đường...").
-Thông qua Cương lĩnh xây dựng đất nước (bổ sung, phát triển năm 2011), rút ra bài học đầu tiên là nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội.
-Đại hội XII: Tổng kết 86 năm hoạt động của Đảng, tôn vinh toàn diện Chủ tịch Hồ Chí Minh (Anh hùng giải phóng dân tộc, Danh nhân văn hóa thế giới...); khẳng định đại đoàn kết dân tộc là đường lối chiến lược, là động lực và nguồn lực to lớn; đánh giá quan hệ đối ngoại, hội nhập quốc tế ngày càng sâu rộng, nâng cao vị thế đất nước.
-Đại hội XIII (năm 2021): 
-Khẳng định quan điểm chỉ đạo: "Kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh".
-Nhấn mạnh phát huy sức mạnh đại đoàn kết toàn dân tộc, dân chủ xã hội chủ nghĩa, quyền làm chủ của nhân dân, tăng cường pháp chế và kỷ cương xã hội; đổi mới hoạt động của Mặt trận Tổ quốc trong giám sát, phản biện xã hội.
-Khẳng định đất nước chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như hiện nay.
-Đại hội XIV (năm 2026 – Điểm mới cập nhật): 
-Tiếp tục khẳng định kiên định, vận dụng, phát triển sáng tạo chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh; đề ra nhiệm vụ “Tăng cường xây dựng, chỉnh đốn, tự đổi mới để Đảng ta thật sự là đạo đức, là văn minh”.
-Phát huy dân chủ XHCN, quyền làm chủ của Nhân dân, vai trò nòng cốt chính trị của Mặt trận Tổ quốc, “thế trận lòng dân”, kết hợp sức mạnh dân tộc với sức mạnh thời đại để bảo vệ Tổ quốc từ sớm, từ xa.
-Xác định công tác đối ngoại và hội nhập quốc tế là một mặt trận tiên phong tạo lập môi trường hòa bình, ổn định và nâng cao vị thế đất nước.
-Chỉ rõ hạn chế về nhận thức chưa đặt văn hóa ngang hàng với kinh tế, xã hội và tình trạng xuống cấp đạo đức, bạo lực học đường; từ đó xác định xây dựng nền văn hóa đồng bộ trên nền tảng 4 hệ giá trị (hệ giá trị quốc gia, văn hóa, gia đình, chuẩn mực con người Việt Nam) và phát triển toàn diện con người (bao gồm cả kỹ năng sống, kỹ năng nghề nghiệp, kỹ năng số).
- 
-Các Đại hội quốc tế liên quan trong 
-Đại hội thành phố Tua (25 – 30/12/1920): Hồ Chí Minh cùng phái tả Đảng Xã hội Pháp bỏ phiếu tán thành Quốc tế Cộng sản và tham gia sáng lập Đảng Cộng sản Pháp, đánh dấu bước ngoặt trở thành người cộng sản Việt Nam đầu tiên.
-Đại hội II Quốc tế Cộng sản: Nơi V.I. Lênin trình bày Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa — văn kiện giúp Hồ Chí Minh tìm thấy con đường cứu nước theo cách mạng vô sản vào tháng 7/1920.
-Đại hội V Quốc tế Cộng sản (năm 1924): Tại phiên họp ngày 23/6/1924, Hồ Chí Minh phát biểu thức tỉnh về vấn đề thuộc địa (ví chủ nghĩa tư bản như "con rắn độc" có nọc độc tập trung ở thuộc địa) và đề xuất thành lập "Mặt trận thống nhất của nhân dân chính quốc và thuộc địa".
-Đại hội VI Quốc tế Cộng sản (năm 1928): Thông qua luận cương có quan điểm giáo điều tả khuynh cho rằng cách mạng giải phóng thuộc địa phải phụ thuộc vào thắng lợi của giai cấp vô sản ở chính quốc — nguyên nhân khiến Cương lĩnh năm 1930 của Hồ Chí Minh từng bị hiểu nhầm và phê phán.
-Khóa họp Đại hội đồng lần thứ 24 của UNESCO (20/10 – 20/11/1987): Thông qua Nghị quyết 24C/18.6.5, ghi nhận năm 1990 kỷ niệm 100 năm Ngày sinh Chủ tịch Hồ Chí Minh — Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam.
-
+Chương 1. Lý thuyết cấu trúc tài chính và các tổ chức tài chính trung gian
+1.1. Những vấn đề cơ bản về cấu trúc tài chính
+Hệ thống tài chính gồm các tổ chức tài chính (ngân hàng và phi ngân hàng) và các thị trường tài chính. Cả hai có vai trò dịch chuyển vốn từ những người có tiền tiết kiệm sang những người có cơ hội đầu tư sinh lời. Cấu trúc tài chính nghiên cứu xem các doanh nghiệp phi tài chính huy động vốn bằng những kênh nào và vì sao lại như vậy. Có bốn nhận định cơ bản về cấu trúc tài chính.
+Nhận định thứ nhất: cổ phiếu và trái phiếu không phải là nguồn tài chính quan trọng nhất của doanh nghiệp. Nguồn quan trọng nhất là vay qua các trung gian tài chính, chủ yếu là tín dụng ngân hàng. Nguyên nhân là chi phí giao dịch cao và ưu thế về thông tin của các trung gian tài chính.
+Nhận định thứ hai: hoạt động tài chính gián tiếp, tức là đi qua các trung gian tài chính, quan trọng hơn nhiều lần so với tài chính trực tiếp. Phần lớn cổ phiếu và trái phiếu phát hành ra thực chất cũng được các trung gian tài chính như công ty bảo hiểm, quỹ hưu trí, quỹ đầu tư mua lại. Chỉ những công ty lớn, có uy tín và hoạt động vững chắc mới huy động được vốn trực tiếp trên thị trường chứng khoán, vì thông tin về các công ty này minh bạch và dễ thu thập hơn.
+Nhận định thứ ba: hệ thống tài chính là bộ phận trọng yếu của nền kinh tế quốc dân nên được kiểm soát chặt chẽ nhất. Các trung gian tài chính và thị trường tài chính được ví như mạch máu của nền kinh tế. Một sự đổ vỡ ở đây có thể lan ra toàn bộ nền kinh tế.
+Nhận định thứ tư: vật thế chấp là đặc trưng của các hợp đồng vay nợ. Hợp đồng vay nợ là loại hợp đồng pháp lý điển hình và phức tạp, đặt ra nhiều hạn chế đối với hành vi của người đi vay. Vật thế chấp là nguyên tắc quan trọng và được quy định chặt chẽ. Đa số các khoản nợ của hộ gia đình ở Mỹ là vay có thế chấp.
+1.2. Chi phí giao dịch và cấu trúc tài chính
+Chi phí giao dịch là toàn bộ thời gian và tiền bạc mà các bên phải bỏ ra để thực hiện một giao dịch tài chính, tức là để người cần vốn tiếp cận được nguồn vốn. Ví dụ gồm phí soạn thảo hợp đồng, hoa hồng môi giới, phí tìm kiếm thông tin, phí ủy quyền, phí thực hiện và phí giám sát.
+Chi phí giao dịch cao cản trở những nhà đầu tư nhỏ tham gia thị trường. Họ không thể đa dạng hóa danh mục và phải trả một tỷ lệ phí rất lớn so với số vốn ít ỏi. Điều đó làm giảm hiệu quả của hệ thống tài chính.
+Các trung gian tài chính ra đời để giảm chi phí giao dịch và mở rộng cơ hội đầu tư theo năm cách. Cách thứ nhất là tiết kiệm theo quy mô: trung gian gom nhiều khoản vốn nhỏ thành khoản vốn lớn, nhờ đó chi phí giao dịch tính trên mỗi đồng vốn giảm xuống khi quy mô tăng lên. Cách thứ hai là mạng lưới: các trung gian có mạng lưới rộng và linh hoạt nên tiếp cận khách hàng với chi phí thấp. Cách thứ ba là đa dạng hóa danh mục đầu tư: một cá nhân tự đa dạng hóa sẽ rất tốn kém, trong khi trung gian đã có sẵn danh mục đa dạng. Cách thứ tư là chuyên môn hóa: trung gian có đội ngũ chuyên gia trình độ cao, có kinh nghiệm thẩm định, nên giảm chi phí cho từng giao dịch. Cách thứ năm là cung cấp dịch vụ thanh toán, giúp giao dịch trở nên dễ dàng và tiết kiệm chi phí.
+1.3. Rủi ro và cấu trúc tài chính
+1.3.1. Thông tin không cân xứng
+Thông tin không cân xứng là tình trạng một bên trong giao dịch nắm thông tin nhiều hơn bên kia, hoặc cố tình che giấu thông tin, khiến bên còn lại đưa ra quyết định không chính xác. Ví dụ, khi người mua thiếu thông tin, họ chỉ dám trả giá thấp, làm giảm động lực của người bán hàng tốt và chất lượng hàng trên thị trường đi xuống. Ví dụ khác là ban giám đốc che giấu thông tin làm ăn kém hiệu quả, khiến nhà đầu tư mua cổ phiếu với giá cao hơn giá trị thực.
+Lý thuyết kinh điển về thông tin không cân xứng là lý thuyết “quả chanh” của George Akerlof, minh họa bằng thị trường xe cũ. Người bán biết rõ xe của mình tốt hay xấu, còn người mua không biết. Vì vậy người mua chỉ chấp nhận trả mức giá trung bình giữa xe tốt và xe xấu. Với mức giá đó, người có xe tốt không muốn bán vì bị thiệt, còn người có xe xấu thì rất muốn bán. Kết quả là xe tốt rút dần khỏi thị trường, chỉ còn lại xe kém chất lượng, và thị trường có thể thất bại hoàn toàn. Áp dụng vào thị trường chứng khoán và tín dụng, khi nhà đầu tư không phân biệt được doanh nghiệp tốt và xấu, họ chỉ trả giá trung bình, doanh nghiệp tốt không muốn phát hành, thị trường hoạt động kém hiệu quả.
+Thông tin không cân xứng gây ra hai loại rủi ro: lựa chọn đối nghịch (xảy ra trước giao dịch) và rủi ro đạo đức (xảy ra sau giao dịch).
+1.3.2. Lựa chọn đối nghịch
+Lựa chọn đối nghịch là rủi ro do thông tin không cân xứng trước khi giao dịch diễn ra. Những người tích cực tìm kiếm khoản vay nhất lại thường là những người có rủi ro cao, ít khả năng trả nợ nhất, và chính họ lại dễ được chọn. Khi biết điều này, người cho vay trở nên dè dặt, giảm cho vay, kể cả với những người vay tốt, làm giảm hiệu quả của hệ thống tài chính.
+Giải pháp thứ nhất là tìm kiếm và mua bán thông tin. Các công ty chuyên thu thập và bán thông tin về doanh nghiệp giúp giảm bất cân xứng thông tin. Tuy nhiên giải pháp này không triệt để do vấn đề “kẻ ăn theo” (kẻ ăn không). Khi một nhà đầu tư bỏ tiền mua thông tin rồi mua cổ phiếu tốt, những người khác quan sát và mua theo mà không phải trả tiền. Giá cổ phiếu nhanh chóng tăng sát giá trị thực, người mua thông tin không thu được lợi nhuận như mong muốn, nên dần không ai muốn trả tiền mua thông tin nữa. Thông tin trở nên khan hiếm.
+Giải pháp thứ hai là sự can thiệp của Chính phủ, chẳng hạn bắt buộc doanh nghiệp công khai thông tin, áp dụng chuẩn mực kế toán và kiểm toán. Giải pháp này cũng không triệt để vì nhà quản lý vẫn có thể che giấu thông tin xấu hoặc cung cấp thông tin ảo để lách luật.
+Giải pháp thứ ba là phát triển các trung gian tài chính, đặc biệt là ngân hàng. Ngân hàng chuyên sản xuất thông tin về người vay và cho vay bằng các khoản vay riêng, không giao dịch trên thị trường, nên tránh được vấn đề kẻ ăn theo. Đây là lý do ngân hàng giữ vai trò chủ yếu trong việc tài trợ cho doanh nghiệp. Ngoài ra, yêu cầu tài sản thế chấp và giá trị tài sản ròng cao cũng giúp giảm lựa chọn đối nghịch, vì nếu người vay vỡ nợ thì người cho vay vẫn thu hồi được vốn.
+Kết luận là không thể loại bỏ hoàn toàn lựa chọn đối nghịch, vì vậy cần tập trung nâng cao chất lượng hoạt động của các trung gian tài chính. Lựa chọn đối nghịch cũng giải thích vì sao hệ thống tài chính bị quản lý chặt chẽ.
+1.3.3. Rủi ro đạo đức
+Rủi ro đạo đức là rủi ro do thông tin không cân xứng sau khi giao dịch đã diễn ra. Người nhận vốn có thể không trung thực, sử dụng vốn sai mục đích hoặc theo đuổi những hoạt động mà người cấp vốn không mong muốn, làm tăng khả năng không trả được nợ. Khi lường trước điều này, người cấp vốn giảm cấp vốn và hệ thống tài chính kém hiệu quả.
+Rủi ro đạo đức trong hợp đồng vốn cổ phần được gọi là vấn đề người đại diện (vấn đề ủy thác và nhận ủy thác). Nó xảy ra khi có sự tách biệt giữa người sở hữu (cổ đông) và người quản lý (ban giám đốc). Người quản lý chỉ sở hữu một phần nhỏ công ty nên có thể hành động vì lợi ích riêng thay vì lợi ích của chủ sở hữu, chẳng hạn chi tiêu xa hoa, đầu tư vào dự án mang lại danh tiếng cá nhân, thậm chí biển thủ. Các giải pháp gồm: tăng cường thu thập thông tin và giám sát (kiểm toán, kiểm tra hoạt động quản lý); giảm sự tách biệt giữa sở hữu và quản lý; sự can thiệp của Chính phủ bằng luật pháp về chuẩn mực kế toán và chế tài gian lận; phát triển các trung gian tài chính như hãng đầu tư mạo hiểm (hãng vốn kinh doanh), vốn góp vốn và đưa người của mình vào hội đồng quản trị; và sử dụng hợp đồng nợ thay cho hợp đồng cổ phần. Nếu chủ sở hữu có đầy đủ thông tin về người quản lý thì sẽ không có vấn đề người đại diện.
+Hợp đồng nợ ít chịu rủi ro đạo đức hơn vì người cho vay chỉ cần nhận đủ khoản thanh toán cố định, không cần quan tâm đến lợi nhuận của doanh nghiệp, nên chi phí giám sát thấp hơn. Tuy nhiên rủi ro đạo đức trong hợp đồng nợ vẫn tồn tại: người vay có thể dùng vốn vào các dự án rủi ro hơn mức người cho vay chấp nhận. Giải pháp gồm: nâng giá trị tài sản ròng (vốn chủ sở hữu) của người vay, vì khi bản thân có nhiều thứ để mất thì người vay sẽ không mạo hiểm sử dụng vốn sai mục đích; tăng cường giám sát và đưa vào hợp đồng các điều khoản hạn chế (ràng buộc mục đích sử dụng vốn, yêu cầu duy trì tài sản thế chấp, yêu cầu cung cấp thông tin định kỳ). Các điều khoản hạn chế chỉ có hiệu lực khi người cho vay thực sự giám sát và cưỡng chế thực hiện. Không thể loại bỏ triệt để rủi ro đạo đức trong hợp đồng nợ vì người vay luôn có thể tìm cách lách điều khoản.
+1.3.4. Kết luận về rủi ro và cấu trúc tài chính
+Không thể loại bỏ triệt để các rủi ro do thông tin không cân xứng. Các trung gian tài chính có khả năng giảm những rủi ro này xuống mức thấp nhất nhờ lợi thế về sản xuất thông tin, giám sát và quy mô, nên có vai trò rất quan trọng trong hệ thống tài chính. Điều này giải thích vì sao ở mọi quốc gia, ưu thế của các trung gian tài chính so với thị trường tài chính đều rõ rệt.
+Để bảo đảm sự lành mạnh của các trung gian tài chính, các cơ quan quản lý thực hiện nhiều biện pháp: hạn chế gia nhập ngành bằng cấp phép; yêu cầu công khai thông tin; hạn chế loại tài sản và hoạt động được phép; yêu cầu vốn tối thiểu và tỷ lệ an toàn; bảo hiểm tiền gửi; giới hạn cạnh tranh và lãi suất trong một số trường hợp; thanh tra và giám sát thường xuyên. Mục tiêu là bảo vệ người gửi tiền và ngăn chặn hiệu ứng lây lan, khi sự phá sản của một trung gian kéo theo sự phá sản của các trung gian khác.
+1.4. Các tổ chức trung gian tài chính chủ yếu
+Trung gian nhận tiền gửi huy động vốn chủ yếu bằng tiền gửi và dùng vốn đó để cho vay. Nhóm này gồm ngân hàng thương mại, hiệp hội tiết kiệm và cho vay, ngân hàng tiết kiệm tương hỗ và liên hiệp tín dụng.
+Trung gian đầu tư gồm ngân hàng đầu tư, công ty tài chính, quỹ đầu tư tương hỗ (quỹ đầu tư chung) và công ty đầu tư mạo hiểm. Quỹ đầu tư chung bán chứng chỉ quỹ cho nhiều cá nhân rồi dùng tiền đó mua danh mục cổ phiếu, trái phiếu đa dạng.
+Tổ chức tiết kiệm theo hợp đồng nhận vốn định kỳ trên cơ sở hợp đồng dài hạn, gồm công ty bảo hiểm và quỹ hưu trí. Vì dòng tiền phải chi trả có thể dự đoán khá chính xác, các tổ chức này đầu tư chủ yếu vào tài sản dài hạn như trái phiếu và cổ phiếu doanh nghiệp.
+Theo pháp luật Việt Nam, tổ chức tín dụng gồm: các ngân hàng (ngân hàng thương mại, ngân hàng chính sách, ngân hàng hợp tác xã); tổ chức tín dụng phi ngân hàng (công ty tài chính, công ty cho thuê tài chính); tổ chức tài chính vi mô; và quỹ tín dụng nhân dân.
+1.5. Một số trung gian tài chính phi ngân hàng
+1.5.1. Công ty bảo hiểm
+Công ty bảo hiểm huy động vốn bằng phí bảo hiểm thu được từ các hợp đồng, rồi dùng nguồn vốn đó để đầu tư vào chứng khoán, cho vay và gửi tiền. Hoạt động bảo hiểm cũng chịu lựa chọn đối nghịch (người có rủi ro cao tích cực mua bảo hiểm nhất) và rủi ro đạo đức (người đã được bảo hiểm có thể bất cẩn hơn). Vì vậy công ty bảo hiểm áp dụng các nguyên tắc quản lý sau: sàng lọc người mua bảo hiểm; tính phí bảo hiểm theo mức độ rủi ro; đưa vào những điều khoản hạn chế; phòng ngừa gian lận; hủy bỏ hợp đồng khi người được bảo hiểm vi phạm; áp dụng khoản khấu trừ, tức là phần thiệt hại người được bảo hiểm tự chịu, giúp giảm rủi ro đạo đức; áp dụng đồng bảo hiểm, tức là người được bảo hiểm cùng chịu một tỷ lệ thiệt hại; và giới hạn số tiền bảo hiểm.
+1.5.2. Quỹ đầu tư
+Quỹ đầu tư thu hút tiền nhàn rỗi của nhiều nhà đầu tư để đầu tư vào cổ phiếu, trái phiếu, công cụ tiền tệ và các loại tài sản khác. Ưu điểm của quỹ là giảm thiểu rủi ro nhờ đa dạng hóa danh mục, tiết kiệm chi phí, được quản lý chuyên nghiệp, giám sát chặt chẽ và năng động.
+1.5.3. Công ty tài chính
+Công ty tài chính thu hút vốn bằng cách phát hành thương phiếu, cổ phiếu, trái phiếu, rồi dùng tiền thu được để cho vay doanh nghiệp và người tiêu dùng. Ngược với ngân hàng thương mại, công ty tài chính vay những món tiền lớn và cho vay những món tiền nhỏ. Công ty tài chính không được nhận tiền gửi và không cung cấp dịch vụ thanh toán. Vì vốn chủ yếu huy động từ thị trường và nội bộ tập đoàn chứ không từ tiền gửi của dân chúng, khi rủi ro xảy ra thì ít ảnh hưởng tới cộng đồng, nên công ty tài chính ít chịu sự quản lý chặt chẽ của cơ quan nhà nước về hoạt động sử dụng vốn. Công ty tài chính thường là công cụ điều tiết vốn của các tập đoàn lớn.
+1.5.4. Công ty chứng khoán
+Công ty chứng khoán có hai loại hình là công ty trách nhiệm hữu hạn và công ty cổ phần. Các nghiệp vụ chính gồm: môi giới chứng khoán (giao dịch hộ khách hàng, cung cấp báo cáo nghiên cứu và khuyến nghị đầu tư); tự doanh chứng khoán (mua bán chứng khoán cho chính công ty); bảo lãnh phát hành chứng khoán (mua, chào bán, phân phối và bình ổn giá chứng khoán cho tổ chức phát hành, hưởng phí bảo lãnh và hoa hồng); tư vấn đầu tư (phải khách quan, không được bảo đảm chắc chắn giá trị chứng khoán, không được dụ dỗ khách hàng); và quản lý danh mục đầu tư (đầu tư hộ khách hàng). Cho vay không phải là nghiệp vụ trung gian chính của công ty chứng khoán.
+1.5.5. So sánh ngân hàng thương mại và ngân hàng đầu tư
+Ngân hàng thương mại là trung gian nhận tiền gửi: huy động tiền gửi của dân chúng và doanh nghiệp, cho vay, cung cấp dịch vụ thanh toán và có khả năng tạo tiền gửi. Ngân hàng đầu tư không nhận tiền gửi và không cho vay theo kiểu ngân hàng thương mại. Hoạt động chủ yếu của ngân hàng đầu tư là bảo lãnh phát hành chứng khoán, tư vấn mua bán và sáp nhập doanh nghiệp, giúp doanh nghiệp huy động vốn trực tiếp trên thị trường. Ngân hàng thương mại thuộc kênh tài chính gián tiếp, còn ngân hàng đầu tư hỗ trợ kênh tài chính trực tiếp. Lưu ý rằng các trung gian tài chính nói chung không chỉ hoạt động gián tiếp mà còn tham gia cả kênh trực tiếp thông qua bảo lãnh phát hành và môi giới.
+Chương 2. Ngân hàng thương mại
+2.1. Sự ra đời và bản chất của ngân hàng thương mại
+Ngân hàng thương mại ra đời từ hoạt động giữ hộ tiền, vàng và đổi tiền của các thợ kim hoàn, thương nhân. Dần dần, những người giữ hộ nhận thấy chỉ một phần nhỏ tiền gửi bị rút ra cùng lúc, nên họ đem phần còn lại cho vay để kiếm lời. Từ đó hình thành hoạt động nhận tiền gửi và cho vay, là nền tảng của ngân hàng thương mại hiện đại.
+Ngân hàng thương mại hiện đại được quan niệm là một loại hình trung gian tài chính. Điểm khác biệt căn bản giữa ngân hàng thương mại và các trung gian tài chính khác là ngân hàng thương mại nhận tiền gửi thanh toán (có thể phát hành séc), cung cấp dịch vụ thanh toán và nhờ đó có khả năng tạo ra tiền gửi cho cả hệ thống. Nhiều tổ chức khác cũng nhận tiền gửi và cho vay, nên riêng việc nhận tiền gửi và cho vay chưa đủ để phân biệt ngân hàng thương mại.
+2.2. Vai trò của ngân hàng thương mại
+Vai trò thứ nhất là trung gian tín dụng. Ngân hàng thương mại huy động vốn nhàn rỗi trong nền kinh tế rồi cho những người thiếu vốn vay, nối liền người tiết kiệm với người đầu tư.
+Vai trò thứ hai là tạo tiền. Khi một ngân hàng nhận tiền gửi, nó chỉ giữ lại một phần làm dự trữ và cho vay phần còn lại. Khoản cho vay đó lại quay về hệ thống dưới dạng tiền gửi ở ngân hàng khác, và quá trình lặp lại. Nhờ vậy, hệ thống ngân hàng thương mại tạo ra một lượng tiền gửi gấp nhiều lần so với lượng dự trữ ban đầu. Cơ chế này được trình bày chi tiết ở Chương 3.
+Vai trò thứ ba là trung gian thanh toán. Ngân hàng thương mại mở tài khoản và thực hiện thanh toán cho khách hàng, đóng vai trò thủ quỹ của doanh nghiệp, giúp giảm lượng tiền mặt lưu thông và tiết kiệm chi phí giao dịch cho xã hội.
+2.3. Bảng cân đối tài sản của ngân hàng thương mại
+Bảng cân đối của ngân hàng thương mại có hai bên. Bên tài sản gồm dự trữ, tiền cho vay, chứng khoán và tài sản khác. Bên nguồn vốn gồm tiền gửi giao dịch (thanh toán), tiền gửi phi giao dịch (tiết kiệm và có kỳ hạn), tiền vay và vốn chủ sở hữu. Tổng tài sản luôn bằng tổng nguồn vốn.
+2.3.1. Nguồn vốn
+Tiền gửi giao dịch (tiền gửi thanh toán, tiền gửi không kỳ hạn, tiền gửi có thể viết séc) là khoản tiền khách hàng gửi để phục vụ thanh toán và có thể rút bất cứ lúc nào. Đây là nguồn có chi phí thấp nhất vì lãi suất rất thấp, nhưng cũng biến động mạnh nhất nên khó quản lý nhất. Ngân hàng thương mại đóng vai trò thủ quỹ của doanh nghiệp thông qua loại tiền gửi này.
+Tiền gửi phi giao dịch gồm tiền gửi tiết kiệm và tiền gửi có kỳ hạn, kể cả chứng chỉ tiền gửi. Đây là nguồn vốn quan trọng nhất của ngân hàng thương mại vì quy mô lớn và ổn định. Về nguyên tắc tiền gửi có kỳ hạn không được rút trước hạn, nhưng do cạnh tranh nên hiện nay ngân hàng thường cho phép rút trước hạn với lãi suất thấp hơn. Chứng chỉ tiền gửi là một khoản nợ của ngân hàng, không làm tăng vốn chủ sở hữu.
+Tiền vay gồm vay của ngân hàng trung ương (vay chiết khấu, tái cấp vốn), vay của các ngân hàng khác trên thị trường liên ngân hàng và vay qua phát hành giấy tờ có giá. Tiền vay chiếm tỷ trọng nhỏ trong tổng nguồn vốn và có chi phí cao.
+Vốn chủ sở hữu và các quỹ gồm vốn điều lệ, vốn huy động thêm qua phát hành cổ phiếu, lợi nhuận giữ lại và các quỹ dự trữ. Vốn pháp định chỉ là mức vốn tối thiểu theo luật định để được thành lập ngân hàng, không phải một bộ phận cấu thành vốn chủ sở hữu. Vốn chủ sở hữu là tấm lá chắn cuối cùng chống lại sự sụp đổ của ngân hàng: khi tài sản bị tổn thất, vốn chủ sở hữu hấp thụ tổn thất trước, và khi vốn chủ sở hữu về không thì ngân hàng mất khả năng thanh toán. Theo các hiệp ước Basel, ngân hàng phải duy trì hệ số an toàn vốn, tức là tỷ lệ giữa vốn tự có và tổng tài sản có rủi ro (tài sản đã điều chỉnh theo hệ số rủi ro), tối thiểu là 8%. Việt Nam từng áp dụng mức 9% theo quy định riêng trước khi chuyển sang chuẩn Basel II.
+2.3.2. Tài sản
+Dự trữ gồm tiền mặt tại quỹ của ngân hàng và tiền gửi của ngân hàng tại ngân hàng trung ương (một số tài liệu tính cả tiền gửi tại các ngân hàng khác). Dự trữ chia làm hai phần. Dự trữ bắt buộc là phần ngân hàng phải giữ theo tỷ lệ do ngân hàng trung ương quy định, tính trên số dư tiền gửi huy động. Dự trữ vượt mức là phần dự trữ ngân hàng tự nguyện giữ thêm ngoài mức bắt buộc, tùy theo nhu cầu thanh khoản và điều kiện kinh doanh của từng ngân hàng. Dự trữ có tính thanh khoản cao nhất nhưng không sinh lời hoặc sinh lời rất thấp. Việc ngân hàng rút tiền từ tài khoản ở ngân hàng trung ương về quỹ, hoặc nộp tiền mặt vào tài khoản đó, chỉ thay đổi hình thức chứ không thay đổi tổng dự trữ.
+Tiền cho vay là tài sản lớn nhất và mang lại thu nhập chủ yếu cho ngân hàng, gồm cho vay thương mại và công nghiệp, cho vay bất động sản, cho vay tiêu dùng và cho vay liên ngân hàng. Tiền cho vay có tính thanh khoản thấp và chịu rủi ro vỡ nợ. Sự khác biệt giữa các tổ chức nhận tiền gửi chủ yếu nằm ở việc chuyên môn hóa vào những loại cho vay khác nhau.
+Chứng khoán gồm chứng khoán Chính phủ và chứng khoán khác. Chứng khoán Chính phủ ngắn hạn như tín phiếu kho bạc có thanh khoản cao, rủi ro thấp, có thể bán nhanh khi cần tiền, nên được gọi là dự trữ thứ cấp (dự trữ cấp hai).
+Tài sản khác gồm trụ sở, máy móc, thiết bị mà ngân hàng sở hữu.
+2.4. Hoạt động cơ bản của ngân hàng thương mại
+Hoạt động huy động vốn gồm nhận tiền gửi, đi vay và phát hành giấy tờ có giá. Ngân hàng thương mại nhà nước có vốn chủ sở hữu thuộc nhà nước.
+Hoạt động sử dụng vốn chủ yếu là cho vay, ngoài ra là đầu tư chứng khoán và góp vốn.
+Hoạt động cung cấp dịch vụ gồm dịch vụ thanh toán trong nước và quốc tế, dịch vụ thẻ, ngân hàng điện tử, kinh doanh ngoại hối, dịch vụ ủy thác (cả thực hiện ủy thác và nhận ủy thác), bảo lãnh và tư vấn. Ngân hàng lớn còn làm ngân hàng đại lý, cung cấp cho các ngân hàng nhỏ những dịch vụ như giao dịch ngoại hối và thanh toán.
+2.5. Quản lý hoạt động ngân hàng thương mại
+Nhà quản lý ngân hàng có bốn mối quan tâm chính: quản lý thanh khoản, quản lý tài sản, quản lý nguồn vốn và quản lý vốn chủ sở hữu, bên cạnh đó là quản lý rủi ro lãi suất. Trong đó quản lý thanh khoản là ưu tiên hàng đầu, vì ngân hàng phải luôn có đủ tiền để đáp ứng yêu cầu rút tiền của người gửi.
+2.5.1. Quản lý thanh khoản
+Quản lý thanh khoản là bảo đảm ngân hàng luôn có khả năng chi trả kịp thời, đồng thời cân nhắc giữa khả năng thanh khoản và khả năng sinh lời, vì tài sản càng thanh khoản cao thì càng sinh lời thấp. Cầu thanh khoản của ngân hàng gồm nhu cầu rút tiền gửi, nhu cầu vay vốn của khách hàng mà ngân hàng đã cam kết, các khoản vay đến hạn phải trả, chi phí hoạt động và thuế. Hai nhu cầu đầu là quan trọng nhất.
+Dự trữ có vai trò đáp ứng dòng tiền rút ra và giúp ngân hàng tránh chi phí điều chỉnh bảng cân đối. Khi có dòng tiền rút ra mà dự trữ vượt mức không đủ, ngân hàng có bốn cách xử lý: bán chứng khoán, vay ngân hàng trung ương, vay các ngân hàng khác, hoặc thu hồi các khoản cho vay. Mỗi cách đều phát sinh chi phí: phí môi giới khi bán chứng khoán, lãi suất chiết khấu khi vay ngân hàng trung ương, lãi suất liên ngân hàng, hoặc tổn thất khi bán khoản vay với giá thấp và làm mất lòng khách hàng. Vì vậy các ngân hàng duy trì dự trữ vượt mức, dự trữ thứ cấp và vốn tự có để phòng ngừa. Chi phí điều chỉnh càng cao, ví dụ phí môi giới bán trái phiếu tăng, thì ngân hàng càng muốn giữ nhiều dự trữ vượt mức hơn.
+Ví dụ tính toán: một ngân hàng có tiền gửi 100.000, dự trữ 40.000, tỷ lệ dự trữ bắt buộc 20%. Gọi X là số tiền gửi bị rút. Ngân hàng vẫn đủ dự trữ bắt buộc khi 40.000 trừ X không nhỏ hơn 20% nhân (100.000 trừ X), tức là X không vượt quá 25.000.
+2.5.2. Quản lý tài sản
+Quản lý tài sản nhằm tối đa hóa lợi nhuận bằng cách tìm những khoản cho vay có lãi suất cao và rủi ro thấp, mua chứng khoán có thu nhập cao và rủi ro thấp, đa dạng hóa danh mục, đồng thời quản lý trạng thái thanh khoản.
+Quản lý tiền cho vay dựa trên các nguyên tắc nhằm giảm lựa chọn đối nghịch và rủi ro đạo đức. Thứ nhất là sàng lọc và thu thập thông tin về người vay, sử dụng trung tâm thông tin tín dụng. Thứ hai là chuyên môn hóa cho vay theo ngành hoặc vùng để hiểu rõ khách hàng. Thứ ba là giám sát và đưa vào hợp đồng các điều khoản hạn chế. Thứ tư là thiết lập quan hệ khách hàng lâu dài. Thứ năm là cam kết cho vay. Thứ sáu là yêu cầu tài sản đảm bảo. Thứ bảy là số dư bù, tức số tiền tối thiểu người vay phải duy trì trong tài khoản tiền gửi tại ngân hàng; số dư bù vừa là một dạng tài sản đảm bảo, vừa giúp ngân hàng theo dõi dòng tiền thanh toán của người vay. Thứ tám là hạn chế tín dụng. Khi xét cho vay, điều kiện quan trọng nhất là khả năng trả nợ của khách hàng từ phương án kinh doanh; tài sản đảm bảo chỉ là nguồn trả nợ thứ hai.
+Quản lý các tài sản khác gồm đa dạng hóa danh mục đầu tư, nắm giữ chứng khoán có thanh khoản cao và rủi ro thấp.
+2.5.3. Quản lý nguồn vốn
+Quản lý nguồn vốn nhằm bảo đảm ngân hàng có đủ vốn để duy trì và phát triển hoạt động kinh doanh với chi phí hợp lý, chủ động và linh hoạt trong việc sử dụng vốn. Trước đây ngân hàng chủ yếu thụ động chờ tiền gửi; ngày nay ngân hàng chủ động huy động qua chứng chỉ tiền gửi, vay liên ngân hàng và các công cụ khác khi có cơ hội cho vay tốt.
+2.5.4. Quản lý vốn chủ sở hữu
+Quản lý vốn chủ sở hữu nhằm giữ vốn chủ sở hữu ổn định ở mức phù hợp. Vốn chủ sở hữu cao giúp ngân hàng an toàn hơn, giảm khả năng phá sản, nhưng làm giảm thu nhập của chủ sở hữu tính trên mỗi đồng vốn. Mối quan hệ này thể hiện qua công thức ROE = ROA × (Tổng tài sản / Vốn chủ sở hữu), trong đó ROE là tỷ suất lợi nhuận trên vốn chủ sở hữu, ROA là tỷ suất lợi nhuận trên tổng tài sản, và tỷ lệ tài sản trên vốn gọi là hệ số nhân vốn. Với một mức ROA nhất định, vốn càng cao thì hệ số nhân vốn càng thấp và ROE càng thấp. Đây là sự đánh đổi giữa an toàn và lợi nhuận. Ngoài yêu cầu tối thiểu của cơ quan quản lý, ngân hàng có thể tăng vốn bằng cách phát hành cổ phiếu, giảm chia cổ tức, hoặc giảm vốn bằng cách mua lại cổ phiếu, tăng chia cổ tức, thu hẹp tài sản.
+2.5.5. Quản lý rủi ro lãi suất
+Rủi ro lãi suất là rủi ro thu nhập và giá trị tài sản của ngân hàng thay đổi khi lãi suất biến động. Nếu ngân hàng có nhiều nguồn vốn nhạy cảm với lãi suất hơn tài sản nhạy cảm với lãi suất, thì khi lãi suất tăng, chi phí trả lãi tăng nhanh hơn thu nhập lãi, lợi nhuận giảm; ngược lại khi lãi suất giảm thì lợi nhuận tăng. Ngân hàng thương mại thường ở tình trạng này vì huy động ngắn hạn và cho vay dài hạn, và lãi suất tăng còn làm giảm giá trị các tài sản có lãi suất cố định.
+Phương pháp phân tích khoảng cách (phân tích độ nhạy cảm) đo lường rủi ro này. Khoảng cách bằng tài sản nhạy cảm với lãi suất trừ nguồn vốn nhạy cảm với lãi suất. Thay đổi lợi nhuận bằng khoảng cách nhân với mức thay đổi lãi suất. Khoảng cách âm nghĩa là lãi suất tăng sẽ làm lợi nhuận giảm. Phương pháp phân tích thời gian tồn tại (kỳ hạn hoàn vốn bình quân) bổ sung bằng cách đo mức thay đổi giá trị thị trường của tài sản và nguồn vốn khi lãi suất thay đổi.
+Các chiến lược quản lý rủi ro lãi suất gồm: điều chỉnh lại cấu trúc bảng cân đối theo hướng có lợi khi lãi suất thay đổi; sử dụng hợp đồng hoán đổi lãi suất, trong đó một bên có tài sản nhạy cảm nhiều hơn nguồn vốn nhạy cảm và bên kia ngược lại, hai bên trao đổi dòng tiền thanh toán lãi để cùng giảm rủi ro mà không cần điều chỉnh bảng cân đối; và sử dụng các công cụ tài chính phái sinh như hợp đồng tương lai, quyền chọn lãi suất.
+2.6. Phá sản ngân hàng
+Sự phá sản ngân hàng nghiêm trọng hơn phá sản doanh nghiệp thông thường vì nó có thể gây hoảng loạn, khiến người gửi tiền ồ ạt rút tiền ở các ngân hàng khác (hiệu ứng lây lan), làm sụp đổ hàng loạt ngân hàng và thu hẹp mạnh lượng tiền cung ứng. Vì vậy ngân hàng trung ương đóng vai trò người cho vay cuối cùng và các nước thiết lập cơ chế bảo hiểm tiền gửi, thanh tra và giám sát ngân hàng.
+Chương 3. Quá trình cung ứng tiền tệ
+3.1. Lượng tiền cung ứng
+Lượng tiền cung ứng là tổng giá trị các phương tiện thanh toán trong nền kinh tế tại một thời điểm nhất định. Theo mức độ thanh khoản giảm dần, các khối tiền được định nghĩa như sau. Khối M1 gồm tiền mặt lưu hành và tiền gửi không kỳ hạn (tiền gửi có thể viết séc). Khối M2 gồm M1 cộng với tiền gửi tiết kiệm không kỳ hạn. Khối M3 gồm M2 cộng với tiền gửi có kỳ hạn. Khối L gồm M3 cộng với các loại giấy tờ có giá. Quá trình cung ứng tiền tệ trong chương này được nghiên cứu trên khối tiền M1.
+3.2. Các tác nhân tham gia vào quá trình cung ứng tiền tệ
+Có bốn tác nhân tham gia vào quá trình cung ứng tiền tệ. Tác nhân thứ nhất là ngân hàng trung ương, cơ quan phát hành tiền. Tiền do ngân hàng trung ương phát hành nếu nằm trong hệ thống ngân hàng thì gọi là tiền dự trữ, nếu ra ngoài hệ thống ngân hàng thì gọi là tiền lưu hành. Tác nhân thứ hai là hệ thống ngân hàng thương mại, nơi nhận tiền gửi và cho vay. Tác nhân thứ ba là người gửi tiền, quyết định giữ bao nhiêu tiền mặt và bao nhiêu tiền gửi. Tác nhân thứ tư là người vay tiền, những người vay vốn từ ngân hàng.
+Ngân hàng trung ương là tác nhân quan trọng nhất vì trực tiếp tạo ra cơ số tiền tệ, nền tảng của toàn bộ lượng tiền cung ứng.
+3.3. Ngân hàng trung ương và quá trình cung cấp tiền dự trữ cho các ngân hàng thương mại
+3.3.1. Bảng cân đối tài sản tóm tắt của ngân hàng trung ương
+Bên tài sản có của ngân hàng trung ương gồm chứng khoán và tiền cho vay (cho vay chiết khấu đối với ngân hàng thương mại). Bên tài sản nợ gồm tiền lưu hành và tiền dự trữ.
+Tài sản nợ được gọi là các khoản nợ về tiền tệ của ngân hàng trung ương. Tổng của tiền lưu hành và tiền dự trữ bằng cơ số tiền tệ, ký hiệu MB (tiền gửi của kho bạc nhà nước chiếm tỷ lệ nhỏ nên được bỏ qua). Tiền lưu hành là tiền do ngân hàng trung ương phát hành đang lưu thông bên ngoài hệ thống ngân hàng. Giấy bạc ngân hàng trung ương là phương tiện thanh toán hợp pháp; về hình thức nó là giấy nhận nợ của ngân hàng trung ương, nhưng chỉ có thể được “trả nợ” bằng chính các giấy bạc khác.
+Tiền dự trữ là tài sản của ngân hàng thương mại nhưng là khoản nợ của ngân hàng trung ương. Tiền dự trữ gồm tiền gửi của ngân hàng thương mại tại ngân hàng trung ương và tiền mặt đang nằm tại quỹ của các ngân hàng thương mại. Tiền dự trữ chia thành dự trữ bắt buộc và dự trữ vượt mức. Dự trữ bắt buộc vừa là công cụ điều tiết lượng tiền cung ứng, vừa góp phần bảo đảm an toàn cho hệ thống ngân hàng. Dự trữ vượt mức giúp bảo đảm khả năng thanh khoản của từng ngân hàng.
+Tài sản có của ngân hàng trung ương gồm chứng khoán (trái phiếu kho bạc, tín phiếu kho bạc, trong đó tín phiếu kho bạc chiếm chủ yếu vì rủi ro thấp nhất và thanh khoản cao nhất) và tiền cho vay đối với các ngân hàng thương mại. Tiền cho vay làm tăng dự trữ của ngân hàng thương mại. Tài sản có mang lại thu nhập lớn cho ngân hàng trung ương, trong khi tài sản nợ hầu như không phát sinh chi phí; thu nhập của ngân hàng trung ương sau khi trừ chi phí được nộp vào ngân sách nhà nước.
+3.3.2. Quá trình ngân hàng trung ương cung cấp tiền dự trữ cho các ngân hàng thương mại
+Cách thứ nhất là ngân hàng trung ương cho ngân hàng thương mại vay (cho vay chiết khấu). Trên bảng cân đối của ngân hàng thương mại, tiền dự trữ tăng ở bên tài sản và tiền vay tăng ở bên nguồn vốn. Trên bảng cân đối của ngân hàng trung ương, tiền cho vay tăng ở bên tài sản có và tiền dự trữ tăng ở bên tài sản nợ. Cơ số tiền tệ tăng.
+Cách thứ hai là ngân hàng trung ương mua chứng khoán (nghiệp vụ thị trường mở). Nếu mua của ngân hàng thương mại, trên bảng cân đối của ngân hàng thương mại tiền dự trữ tăng và chứng khoán giảm, tổng tài sản không đổi; trên bảng cân đối của ngân hàng trung ương chứng khoán tăng ở bên tài sản có và tiền dự trữ tăng ở bên tài sản nợ. Nếu mua của công chúng hoặc tổ chức phi ngân hàng, người bán nhận séc và gửi vào ngân hàng thì dự trữ tăng; nếu người bán đổi lấy tiền mặt thì tiền lưu hành tăng. Trong cả hai trường hợp, cơ số tiền tệ đều tăng đúng bằng giá trị chứng khoán được mua. Khi ngân hàng trung ương bán chứng khoán thì diễn biến ngược lại và cơ số tiền tệ giảm.
+Ngân hàng trung ương kiểm soát cơ số tiền tệ tốt hơn kiểm soát dự trữ, vì việc công chúng chuyển giữa tiền mặt và tiền gửi làm dự trữ thay đổi nhưng không làm thay đổi cơ số tiền tệ. Tuy nhiên ngân hàng trung ương cũng không kiểm soát hoàn toàn cơ số tiền tệ, vì phần dự trữ đi vay (vay chiết khấu) phụ thuộc vào quyết định của ngân hàng thương mại. Vì vậy cơ số tiền tệ được tách thành hai phần: MB = MBn + DL, trong đó MBn là cơ số tiền tệ không vay (ngân hàng trung ương kiểm soát được qua nghiệp vụ thị trường mở) và DL là các khoản vay chiết khấu.
+Những giao dịch chỉ chuyển tiền giữa các chủ thể trong công chúng, như doanh nghiệp phát hành trái phiếu, người dân mua cổ phiếu, mua vàng hay ngoại tệ của nhau, hoặc ngân hàng thương mại phát hành cổ phiếu, không làm thay đổi cơ số tiền tệ. Ngược lại, khi tiền chuyển vào tài khoản của kho bạc nhà nước tại ngân hàng trung ương, ví dụ doanh nghiệp nộp thuế hoặc công chúng mua trái phiếu Chính phủ mới phát hành, thì dự trữ của hệ thống ngân hàng thương mại giảm cho tới khi Chính phủ chi tiêu số tiền đó.
+3.4. Quá trình tạo tiền gửi của hệ thống ngân hàng thương mại
+3.4.1. Quá trình tạo tiền gửi của một ngân hàng thương mại độc lập
+Khi một ngân hàng có thêm dự trữ vượt mức, nó có thể cho vay đúng bằng số dự trữ vượt mức đó. Khi cho khách hàng vay, ngân hàng mở cho khách hàng một tài khoản tiền gửi có thể viết séc và chuyển tiền vay vào đó: tiền cho vay tăng ở bên tài sản và tiền gửi có thể viết séc tăng ở bên nguồn vốn. Khi người vay chi tiêu, tiền gửi này chuyển sang ngân hàng khác. Một ngân hàng đơn lẻ không thể cho vay nhiều hơn dự trữ vượt mức của nó.
+3.4.2. Quá trình tạo tiền gửi của hệ thống ngân hàng thương mại theo mô hình đơn giản
+Mô hình đơn giản giả định các ngân hàng cho vay hết dự trữ vượt mức, công chúng không giữ thêm tiền mặt, và mọi khoản tiền vay đều quay lại hệ thống dưới dạng tiền gửi. Ví dụ ngân hàng A nhận thêm 100 đơn vị dự trữ, tỷ lệ dự trữ bắt buộc là 10%. Ngân hàng A cho vay 100 đơn vị. Số tiền này được gửi vào ngân hàng B, ngân hàng B giữ 10 đơn vị dự trữ bắt buộc và cho vay 90 đơn vị. Số tiền 90 lại được gửi vào ngân hàng C, ngân hàng C giữ 9 và cho vay 81, và cứ thế tiếp tục. Tổng tiền gửi tạo ra trong toàn hệ thống là 100 + 90 + 81 + ... = 1.000 đơn vị. Việc ngân hàng mua chứng khoán thay vì cho vay cũng dẫn tới kết quả tương tự.
+Công thức của mô hình đơn giản: ΔD = ΔR / rd, trong đó ΔD là mức thay đổi tổng tiền gửi có thể viết séc trong hệ thống, ΔR là mức thay đổi dự trữ và rd là tỷ lệ dự trữ bắt buộc. Lượng tiền gửi tạo ra tỷ lệ thuận với lượng dự trữ tăng thêm và tỷ lệ nghịch với tỷ lệ dự trữ bắt buộc.
+3.5. Quá trình thu hẹp bội số tiền gửi
+Khi dự trữ của hệ thống ngân hàng giảm, ví dụ ngân hàng trung ương bán chứng khoán hoặc thu hồi khoản vay chiết khấu, các ngân hàng thiếu dự trữ bắt buộc phải thu hẹp cho vay. Quá trình diễn ra ngược lại với quá trình tạo tiền: từ ngân hàng này sang ngân hàng khác, tiền gửi giảm theo bội số. Trong công thức trên, ΔR mang dấu âm. Ví dụ ngân hàng trung ương bán 150 tỷ đồng chứng khoán khi tỷ lệ dự trữ bắt buộc là 5% thì tiền gửi giảm 150 / 0,05 = 3.000 tỷ đồng.
+3.6. Hệ số nhân tiền và hạn chế của mô hình đơn giản
+Hệ số nhân tiền là tỷ số giữa mức thay đổi của lượng tiền cung ứng và mức thay đổi của dự trữ (hoặc cơ số tiền tệ). Trong mô hình đơn giản, hệ số nhân tiền m = 1 / rd. Ví dụ tỷ lệ dự trữ bắt buộc là 10% thì m = 10; tỷ lệ 15% thì m ≈ 6,67; tỷ lệ 20% thì m = 5.
+Mô hình đơn giản chỉ mang tính lý thuyết. Trên thực tế, các ngân hàng thường giữ lại một phần dự trữ vượt mức để bảo đảm thanh khoản, và công chúng giữ một phần tiền dưới dạng tiền mặt nên không phải toàn bộ tiền vay đều quay lại hệ thống ngân hàng. Những khoản “rò rỉ” này làm hệ số nhân thực tế nhỏ hơn 1 / rd. Vì vậy hệ số nhân của mô hình đơn giản là hệ số nhân lớn nhất có thể đạt được.
+3.7. Mô hình lượng tiền cung ứng đầy đủ
+Mô hình đầy đủ đưa thêm hành vi của công chúng và ngân hàng vào. Ký hiệu c = C/D là tỷ lệ tiền mặt so với tiền gửi (do người gửi tiền quyết định), e = ER/D là tỷ lệ dự trữ vượt mức so với tiền gửi (do ngân hàng thương mại quyết định) và rd là tỷ lệ dự trữ bắt buộc (do ngân hàng trung ương quyết định).
+Hệ số nhân tiền đầy đủ là m = (1 + c) / (rd + e + c). Lượng tiền cung ứng là M = m × MB = [(1 + c) / (rd + e + c)] × (MBn + DL).
+Ví dụ: nếu rd = 10%, c = 40% và e = 0 thì m = 1,4 / 0,5 = 2,8, nhỏ hơn nhiều so với hệ số nhân đơn giản bằng 10.
+3.8. Các nhân tố ảnh hưởng tới lượng tiền cung ứng
+Tỷ lệ dự trữ bắt buộc rd có quan hệ ngược chiều với hệ số nhân tiền và lượng tiền cung ứng: rd tăng thì mỗi đồng dự trữ chỉ hỗ trợ được ít tiền gửi hơn, nên m và M giảm.
+Tỷ lệ tiền mặt so với tiền gửi c có quan hệ ngược chiều với hệ số nhân tiền và lượng tiền cung ứng: khi công chúng giữ nhiều tiền mặt hơn, ví dụ khi có tin đồn ngân hàng gặp khó khăn và người dân rút tiền ồ ạt, phần dự trữ chuyển thành tiền mặt không còn tham gia quá trình tạo tiền nữa, nên m và M giảm.
+Tỷ lệ dự trữ vượt mức e có quan hệ ngược chiều với hệ số nhân tiền và lượng tiền cung ứng: ngân hàng giữ nhiều dự trữ vượt mức hơn thì cho vay ít hơn. Tỷ lệ dự trữ vượt mức tăng khi lãi suất thị trường giảm (chi phí cơ hội của việc giữ dự trữ giảm) hoặc khi ngân hàng dự kiến dòng tiền gửi rút ra tăng.
+Cơ số tiền tệ không vay MBn có quan hệ cùng chiều với lượng tiền cung ứng. Ngân hàng trung ương mua chứng khoán thì MBn và M tăng; bán chứng khoán thì MBn và M giảm.
+Các khoản vay chiết khấu DL có quan hệ cùng chiều với lượng tiền cung ứng. Khi lãi suất chiết khấu giảm hoặc lãi suất thị trường tăng, ngân hàng thương mại vay chiết khấu nhiều hơn, DL và M tăng.
+3.9. Hành vi của các tác nhân
+Ngân hàng trung ương tác động tới lượng tiền cung ứng thông qua MBn (nghiệp vụ thị trường mở), DL (lãi suất chiết khấu và điều kiện cho vay) và rd (tỷ lệ dự trữ bắt buộc). Ngân hàng thương mại tác động thông qua tỷ lệ dự trữ vượt mức e và thông qua quyết định vay chiết khấu. Người gửi tiền tác động thông qua tỷ lệ tiền mặt so với tiền gửi c. Người vay tiền tác động gián tiếp tới e và DL thông qua nhu cầu vay vốn của mình.
+Như vậy, lượng tiền cung ứng không do riêng ngân hàng trung ương quyết định mà là kết quả hành vi của cả bốn tác nhân. Ngân hàng trung ương có thể kiểm soát tốt cơ số tiền tệ nhưng không kiểm soát được hoàn toàn hệ số nhân tiền.
+Chương 4. Ngân hàng trung ương và chính sách tiền tệ
+4.1. Lịch sử hình thành ngân hàng trung ương
+Ban đầu nhiều ngân hàng thương mại cùng được phát hành giấy bạc, dẫn tới tình trạng lưu thông tiền tệ hỗn loạn và các cuộc hoảng loạn ngân hàng. Nhà nước dần tập trung quyền phát hành vào một ngân hàng duy nhất. Ngân hàng trung ương ra đời để thống nhất phát hành tiền, quản lý hệ thống ngân hàng và đóng vai trò “người cho vay cuối cùng”, cứu các ngân hàng khỏi tình trạng mất khả năng thanh toán tạm thời.
+4.2. Mô hình tổ chức của ngân hàng trung ương
+Mô hình tổ chức ngân hàng trung ương ở mỗi nước gắn với đặc điểm riêng của quốc gia đó về thể chế chính trị, trình độ phát triển và văn hóa. Có hai mô hình cơ bản.
+4.2.1. Ngân hàng trung ương trực thuộc Chính phủ
+Ở mô hình này ngân hàng trung ương là một cơ quan của Chính phủ và chịu sự chỉ đạo trực tiếp của Chính phủ. Ngân hàng Nhà nước Việt Nam theo mô hình này: là cơ quan ngang bộ, trực thuộc Chính phủ. Ý kiến ủng hộ cho rằng Chính phủ là cơ quan hành pháp, chịu trách nhiệm thực hiện toàn bộ các chính sách kinh tế vĩ mô, nên cần quản lý ngân hàng trung ương để phối hợp đồng bộ chính sách tiền tệ với các chính sách khác và bảo đảm độ tập quyền cần thiết của bộ máy nhà nước. Nhược điểm là ngân hàng trung ương thiếu độc lập và có nguy cơ bị Chính phủ lợi dụng để phát hành tiền bù đắp thâm hụt ngân sách hoặc giải quyết các vấn đề ngắn hạn, gây lạm phát.
+4.2.2. Ngân hàng trung ương độc lập với Chính phủ
+Ở mô hình này ngân hàng trung ương độc lập với Chính phủ và chịu sự giám sát, kiểm soát trực tiếp của Quốc hội. Cục Dự trữ Liên bang Mỹ (Fed) là ví dụ tiêu biểu. Lý do cơ bản của sự độc lập là một trong những mục tiêu cuối cùng của chính sách tiền tệ là ổn định giá trị đồng tiền; ngân hàng trung ương độc lập không bị Chính phủ buộc phải in tiền tài trợ cho chi tiêu. Thực tiễn cho thấy mô hình độc lập thực thi chính sách tiền tệ hiệu quả hơn trong việc kiềm chế lạm phát.
+4.3. Chức năng của ngân hàng trung ương
+4.3.1. Phát hành tiền và điều tiết lượng tiền cung ứng
+Ngân hàng trung ương là cơ quan duy nhất được phát hành đồng tiền quốc gia. Giấy bạc do ngân hàng trung ương phát hành là phương tiện thanh toán hợp pháp.
+Việc phát hành tiền dựa trên các nguyên tắc sau. Nguyên tắc thứ nhất là phát hành tiền có vàng bảo đảm; mức vàng bảo đảm khác nhau giữa các quốc gia. Nguyên tắc thứ hai là căn cứ vào tốc độ tăng trưởng GDP: theo kinh tế học tân cổ điển, GDP tăng 1% thì mức cung tiền tăng tương ứng 1%, còn theo Friedman thì cung tiền có thể tăng nhanh hơn 1% vì tính đến yếu tố lạm phát. Nguyên tắc thứ ba là căn cứ vào lượng tài sản ròng di chuyển từ nước ngoài vào, nhằm ổn định thị trường ngoại hối. Ngoài ra tiền còn được phát hành trên cơ sở tín dụng (cho các ngân hàng vay) và trên cơ sở cho ngân sách nhà nước vay.
+Các kênh ngân hàng trung ương bơm tiền vào nền kinh tế gồm: kênh ngân sách nhà nước, kênh tín dụng (cho ngân hàng thương mại vay), kênh thị trường mở và kênh thị trường vàng, ngoại tệ. Tiền phát hành qua kênh tín dụng mang tính tạm thời vì sẽ được thu về khi khoản vay đáo hạn.
+Về điều tiết lượng tiền cung ứng, ngân hàng trung ương sử dụng các công cụ truyền thống (tỷ lệ dự trữ bắt buộc, lãi suất chiết khấu, nghiệp vụ thị trường mở) và các công cụ bổ sung (hạn mức tín dụng, kiểm soát lãi suất, chính sách tỷ giá).
+4.3.2. Ngân hàng của các ngân hàng
+Ngân hàng trung ương mở tài khoản và nhận tiền gửi của các ngân hàng thương mại (bao gồm tiền dự trữ bắt buộc), cho các ngân hàng thương mại và tổ chức tín dụng vay (tái cấp vốn, chiết khấu, cho vay qua đêm), và thực hiện thanh toán bù trừ giữa các ngân hàng. Ngân hàng trung ương chỉ mở tài khoản cho các ngân hàng, tổ chức tín dụng và kho bạc, không mở tài khoản và không cho vay đối với doanh nghiệp hay cá nhân.
+4.3.3. Ngân hàng của Chính phủ (ngân hàng của Nhà nước)
+Ngân hàng trung ương làm đại lý phát hành trái phiếu Chính phủ, mở tài khoản và nhận ủy thác thu chi cho kho bạc, bảo quản dự trữ quốc gia về vàng và ngoại tệ, có thể cho ngân sách tạm ứng hoặc vay trong giới hạn luật định. Ngân hàng trung ương còn thay mặt Chính phủ thực hiện quản lý nhà nước về tiền tệ và hoạt động ngân hàng: cấp và thu hồi giấy phép hoạt động của tổ chức tín dụng, thanh tra và giám sát ngân hàng. Ngoài ra ngân hàng trung ương đại diện cho Chính phủ trong các quan hệ tài chính, tiền tệ quốc tế và các tổ chức tài chính quốc tế.
+4.3.4. So sánh ngân hàng trung ương với ngân hàng thương mại
+Về mục tiêu, ngân hàng thương mại hoạt động vì lợi nhuận, còn ngân hàng trung ương hoạt động vì mục tiêu ổn định tiền tệ và an toàn hệ thống, không vì lợi nhuận. Về đối tượng phục vụ, ngân hàng thương mại phục vụ doanh nghiệp và cá nhân, còn ngân hàng trung ương phục vụ các ngân hàng và Chính phủ. Về quyền phát hành, chỉ ngân hàng trung ương được phát hành tiền mặt, còn ngân hàng thương mại chỉ tạo ra tiền gửi thông qua cho vay. Về vị thế, ngân hàng trung ương là cơ quan quản lý nhà nước và quản lý hoạt động của ngân hàng thương mại; ngân hàng thương mại là doanh nghiệp kinh doanh tiền tệ chịu sự quản lý đó. Về chính sách, ngân hàng trung ương hoạch định và thực thi chính sách tiền tệ, ngân hàng thương mại là kênh truyền dẫn chính sách đó tới nền kinh tế.
+4.4. Chính sách tiền tệ
+Chính sách tiền tệ là tổng thể các biện pháp ngân hàng trung ương sử dụng để điều tiết lượng tiền cung ứng và lãi suất, nhằm đạt các mục tiêu kinh tế vĩ mô. Chính sách tiền tệ là một trong những chính sách quản lý kinh tế vĩ mô quan trọng nhất và là linh hồn xuyên suốt mọi hoạt động của ngân hàng trung ương. Chính sách tài khóa cùng với chính sách tiền tệ hợp thành chính sách tài chính quốc gia. Cần phân biệt: chính sách tài khóa (thuế, chi tiêu ngân sách) do Chính phủ và Bộ Tài chính thực hiện, còn chính sách tiền tệ do ngân hàng trung ương thực hiện.
+Chính sách tiền tệ mở rộng là việc tăng lượng tiền cung ứng, hạ lãi suất để khuyến khích đầu tư, mở rộng sản xuất, tạo việc làm, đồng thời có thể làm lạm phát tăng. Chính sách tiền tệ thắt chặt là việc giảm lượng tiền cung ứng, tăng lãi suất để hạn chế đầu tư và tiêu dùng, kiềm chế lạm phát.
+Nhiệm vụ của chính sách tiền tệ là cung cấp đủ phương tiện thanh toán cho nền kinh tế và ổn định giá trị đồng bản tệ. Việc thực thi chính sách tiền tệ có thể gây tranh cãi trong ngắn hạn vì các mục tiêu có thể xung đột.
+4.5. Mục tiêu của chính sách tiền tệ
+4.5.1. Mục tiêu cuối cùng
+Mục tiêu cuối cùng của chính sách tiền tệ là ổn định và tăng trưởng. Nhóm mục tiêu ổn định gồm ổn định giá trị đồng tiền, ổn định giá cả, ổn định lãi suất, ổn định tỷ giá và ổn định thị trường tài chính. Nhóm mục tiêu tăng trưởng gồm tạo công ăn việc làm và tăng trưởng kinh tế.
+Ổn định giá cả và giá trị đồng tiền: lạm phát luôn tiềm tàng, gây ra bất ổn trong nền kinh tế, khiến việc hoạch định kế hoạch tương lai trở nên khó khăn. Giá cả tăng còn hình thành tâm lý đầu cơ làm lạm phát càng mạnh. Tuy vậy mục tiêu không phải là lạm phát bằng 0 mà là lạm phát thấp và ổn định, thường khoảng 2% đến 3%. Trong dài hạn, ổn định giá cả và kiềm chế lạm phát là mục tiêu chủ yếu, ưu tiên hàng đầu của chính sách tiền tệ.
+Ổn định lãi suất: lãi suất bất ổn làm hệ thống tài chính bất ổn và gây khó khăn cho doanh nghiệp trong việc lập kế hoạch đầu tư. Ổn định tỷ giá: phục vụ hoạt động thương mại và đầu tư quốc tế. Ổn định thị trường tài chính: liên quan tới tất cả các mục tiêu ổn định nói trên.
+Tạo việc làm: thất nghiệp cao làm sản lượng giảm sút vì nguồn lực bị lãng phí, và tạo điều kiện cho tệ nạn xã hội. Không thể loại bỏ hoàn toàn thất nghiệp vì luôn có thất nghiệp tạm thời và thất nghiệp cơ cấu; mục tiêu của chính sách tiền tệ là đưa tỷ lệ thất nghiệp về mức tự nhiên. Tăng trưởng kinh tế gắn chặt với mục tiêu việc làm cao, hai mục tiêu này bổ sung cho nhau.
+Mối quan hệ giữa các mục tiêu: về dài hạn, các mục tiêu có quan hệ chặt chẽ, hỗ trợ và thúc đẩy lẫn nhau; một nền kinh tế có giá cả ổn định là nền tảng cho tăng trưởng bền vững và việc làm ở mức tự nhiên. Trong ngắn hạn, các mục tiêu có thể mâu thuẫn: để tạo nhiều việc làm, ngân hàng trung ương phải nới lỏng tiền tệ và điều này có thể gây lạm phát; ngược lại, chống lạm phát bằng thắt chặt tiền tệ có thể làm tăng thất nghiệp. Ý nghĩa của việc nghiên cứu mối quan hệ này là ngân hàng trung ương phải xác định thứ tự ưu tiên trong từng thời kỳ, lựa chọn liều lượng chính sách phù hợp và phối hợp chặt chẽ với chính sách tài khóa, chính sách phân phối thu nhập và chính sách kinh tế đối ngoại.
+4.5.2. Mục tiêu trung gian
+Vì ngân hàng trung ương không tác động trực tiếp được tới các mục tiêu cuối cùng, nó chọn các mục tiêu trung gian có thể đo lường, kiểm soát được và có liên hệ chặt chẽ với mục tiêu cuối cùng. Hai mục tiêu trung gian là lượng tiền cung ứng và lãi suất thị trường. Hai mục tiêu này mâu thuẫn nhau, không thể theo đuổi cùng lúc: nếu ngân hàng trung ương giữ cố định lượng tiền cung ứng thì lãi suất sẽ biến động theo cầu tiền, còn nếu giữ cố định lãi suất thì phải điều chỉnh lượng tiền theo cầu tiền. Ngân hàng trung ương cũng không chủ động hoàn toàn với mục tiêu trung gian vì chúng còn chịu tác động của các yếu tố kinh tế vĩ mô khác.
+4.5.3. Mục tiêu hoạt động
+Mục tiêu hoạt động là những biến số phản ứng trực tiếp và nhanh chóng với các công cụ của ngân hàng trung ương, gồm dự trữ của các ngân hàng thương mại (hoặc cơ số tiền tệ) và lãi suất ngắn hạn trên thị trường tiền tệ liên ngân hàng.
+4.6. Công cụ thực thi chính sách tiền tệ
+4.6.1. Cung cầu trên thị trường dự trữ
+Thị trường dự trữ là nơi các ngân hàng vay mượn dự trữ của nhau; giá của dự trữ là lãi suất liên ngân hàng (ở Mỹ là lãi suất quỹ liên bang).
+Đường cầu dự trữ dốc xuống: lãi suất liên ngân hàng càng cao thì chi phí cơ hội của việc giữ dự trữ vượt mức càng lớn, ngân hàng càng giữ ít dự trữ vượt mức và đem cho vay trên thị trường liên ngân hàng. Khi lãi suất liên ngân hàng giảm xuống bằng lãi suất ngân hàng trung ương trả cho dự trữ vượt mức (ier), ngân hàng không còn động lực cho vay vì chỉ cần giữ dự trữ cũng nhận được lãi ier, nên tại mức ier đường cầu nằm ngang (hoàn toàn co giãn). Lãi suất liên ngân hàng không thể xuống dưới ier.
+Đường cung dự trữ gồm hai phần: lượng dự trữ không vay do nghiệp vụ thị trường mở tạo ra (đoạn thẳng đứng) và dự trữ đi vay từ ngân hàng trung ương. Ngân hàng trung ương sẵn sàng cho vay bất kỳ lượng nào ở lãi suất chiết khấu id, nên tại mức id đường cung nằm ngang (hoàn toàn co giãn). Lãi suất liên ngân hàng không thể vượt quá id vì khi đó ngân hàng sẽ vay ngân hàng trung ương thay vì vay nhau. Như vậy lãi suất liên ngân hàng dao động trong hành lang giữa ier (sàn) và id (trần).
+4.6.2. Nghiệp vụ thị trường mở
+Nghiệp vụ thị trường mở là việc ngân hàng trung ương mua bán các giấy tờ có giá ngắn hạn, chủ yếu là trái phiếu Chính phủ và tín phiếu kho bạc, với các ngân hàng thương mại và tổ chức tín dụng. Khi ngân hàng trung ương mua vào, dự trữ không vay tăng, đường cung dự trữ dịch sang phải, lãi suất liên ngân hàng giảm, cơ số tiền tệ và lượng tiền cung ứng tăng. Khi bán ra, diễn biến ngược lại. Để kiểm soát lạm phát, ngân hàng trung ương bán chứng khoán để hút tiền về.
+Nghiệp vụ thị trường mở là công cụ quan trọng nhất và hiệu quả nhất vì các ưu điểm: ngân hàng trung ương hoàn toàn chủ động và kiểm soát được khối lượng giao dịch; linh hoạt và chính xác, có thể sử dụng ở bất kỳ quy mô nào; dễ dàng đảo ngược khi có sai sót; thực hiện nhanh chóng và ít tốn kém. Điều kiện để công cụ này phát huy tác dụng là thị trường tiền tệ phát triển và có đủ hàng hóa giao dịch.
+4.6.3. Lãi suất chiết khấu (chính sách chiết khấu)
+Lãi suất chiết khấu là lãi suất ngân hàng trung ương áp dụng khi cho các ngân hàng thương mại vay, thường dưới hình thức chiết khấu hoặc cầm cố giấy tờ có giá. Ngân hàng trung ương tác động tới cơ số tiền tệ thông qua số tiền cho ngân hàng thương mại vay. Hạ lãi suất chiết khấu khuyến khích ngân hàng vay nhiều hơn, cơ số tiền tệ và lượng tiền cung ứng có thể tăng; tăng lãi suất chiết khấu thì ngược lại.
+Ưu điểm lớn nhất của chính sách chiết khấu là giúp ngân hàng trung ương đóng vai trò người cho vay cuối cùng, cứu các ngân hàng khỏi mất khả năng thanh toán và ngăn chặn các cuộc hoảng loạn tài chính. Thay đổi lãi suất chiết khấu còn có tác dụng thông báo về định hướng chính sách.
+Nhược điểm: đây là công cụ mang tính bị động, ngân hàng trung ương chỉ thay đổi được lãi suất chiết khấu chứ không buộc được ngân hàng thương mại đi vay, nên không kiểm soát được khối lượng; tín hiệu từ việc thay đổi lãi suất chiết khấu có thể bị hiểu sai; và không dễ đảo ngược như nghiệp vụ thị trường mở. Các khoản vay chiết khấu có giấy tờ có giá làm tài sản bảo đảm nên rủi ro thu hồi không phải là nhược điểm của công cụ này.
+4.6.4. Tỷ lệ dự trữ bắt buộc
+Tỷ lệ dự trữ bắt buộc là tỷ lệ phần trăm trên số dư tiền gửi mà ngân hàng thương mại bắt buộc phải giữ lại dưới dạng dự trữ. Thay đổi tỷ lệ dự trữ bắt buộc tác động đến hệ số nhân tiền và qua đó tới lượng tiền cung ứng, chứ không trực tiếp làm thay đổi cơ số tiền tệ. Tăng tỷ lệ dự trữ bắt buộc làm hệ số nhân giảm, khả năng tạo tiền của hệ thống giảm và lượng tiền cung ứng giảm; trên thị trường dự trữ, cầu dự trữ tăng và lãi suất liên ngân hàng tăng. Giảm tỷ lệ dự trữ bắt buộc có tác động ngược lại.
+Tỷ lệ dự trữ bắt buộc còn tác động đến lãi suất cho vay, vì ngân hàng thương mại không được hưởng lãi (hoặc hưởng lãi rất thấp) trên dự trữ bắt buộc nhưng vẫn phải trả lãi cho người gửi tiền. Khi tỷ lệ này tăng, ngân hàng phải tăng lãi suất cho vay để bù đắp, làm giảm cho vay và giảm lượng tiền cung ứng.
+Nhược điểm của công cụ này là tác động rất mạnh và khó điều chỉnh nhỏ, kém linh hoạt, phức tạp, có thể gây vấn đề thanh khoản cho ngân hàng có ít dự trữ vượt mức và ảnh hưởng tới lợi nhuận của các ngân hàng. Vì vậy các nước phát triển ít dùng công cụ này.
+4.6.5. Các công cụ phi truyền thống (trực tiếp)
+Các công cụ này thường được dùng ở các nước chưa phát triển, khi thị trường tài chính chưa đủ phát triển để các công cụ gián tiếp phát huy hiệu quả.
+Hạn mức tín dụng là việc ngân hàng trung ương quy định mức dư nợ tối đa mà ngân hàng thương mại được cho vay trong một thời kỳ. Công cụ này có tác dụng nhanh nhưng có thể đẩy lãi suất tăng, sinh ra thị trường tín dụng ngầm và gây khó khăn về vốn cho doanh nghiệp nhỏ.
+Kiểm soát lãi suất là việc ngân hàng trung ương quy định khung lãi suất kinh doanh của ngân hàng thương mại, ví dụ lãi suất trần cho tiền gửi và lãi suất trần hoặc sàn cho tiền vay. Công cụ này có thể triệt tiêu cạnh tranh giữa các ngân hàng.
+Chính sách tỷ giá gồm việc ngân hàng trung ương mua bán ngoại tệ và điều chỉnh biên độ dao động tỷ giá.
+4.7. Cơ chế truyền dẫn tác động của chính sách tiền tệ
+Kênh lãi suất: lượng tiền cung ứng thay đổi làm lãi suất thay đổi, dẫn tới chi phí sử dụng vốn thay đổi, đầu tư và tiêu dùng thay đổi, cuối cùng là sản lượng thay đổi. Ví dụ chính sách mở rộng làm lãi suất giảm, đầu tư tăng và sản lượng tăng.
+Kênh tín dụng: chính sách tiền tệ tác động tới nguồn vốn cho vay của ngân hàng thương mại (kênh cho vay ngân hàng) và tới bảng cân đối của người vay (kênh bảng cân đối). Khi chính sách mở rộng, dự trữ và tiền gửi của ngân hàng tăng nên ngân hàng cho vay nhiều hơn; đồng thời giá cổ phiếu tăng làm giá trị ròng của doanh nghiệp tăng, giảm lựa chọn đối nghịch và rủi ro đạo đức, nên cho vay và đầu tư tăng.
+Kênh giá các tài sản khác: lượng tiền cung ứng thay đổi làm lãi suất thay đổi, giá các tài sản tài chính như cổ phiếu và bất động sản thay đổi, tác động tới lợi nhuận kỳ vọng, quyết định đầu tư (thông qua hệ số q của Tobin) và tiêu dùng (thông qua hiệu ứng của cải), rồi tới sản lượng.
+Kênh tỷ giá: chính sách thắt chặt làm lãi suất trong nước tăng, thu hút vốn nước ngoài vào, đồng nội tệ lên giá. Hàng trong nước trở nên đắt hơn so với hàng nước ngoài, xuất khẩu giảm, nhập khẩu tăng, xuất khẩu ròng giảm và sản lượng giảm. Chính sách mở rộng có tác động ngược lại. Kênh tỷ giá tác động lên cả tổng cầu (qua xuất khẩu ròng) và tổng cung (qua giá nguyên liệu nhập khẩu).
+4.8. Quy tắc Taylor
+Quy tắc Taylor là công thức gợi ý mức lãi suất mục tiêu mà ngân hàng trung ương nên đặt ra. Mục tiêu lãi suất danh nghĩa bằng tỷ lệ lạm phát cộng lãi suất thực cân bằng, cộng một nửa chênh lệch lạm phát (lạm phát thực tế trừ lạm phát mục tiêu), cộng một nửa chênh lệch sản lượng (tốc độ tăng GDP thực tế trừ tốc độ tăng GDP mục tiêu hoặc tiềm năng). Viết gọn: i = π + r* + 0,5 × (π − π*) + 0,5 × (chênh lệch sản lượng).
+Ví dụ: lạm phát thực tế 3%, lãi suất thực cân bằng 2%, lạm phát mục tiêu 2%, tăng trưởng vượt mục tiêu 1%. Lãi suất mục tiêu bằng 3% + 2% + 0,5 × 1% + 0,5 × 1% = 6%. Quy tắc cho thấy khi lạm phát tăng 1 điểm phần trăm thì lãi suất danh nghĩa phải tăng nhiều hơn 1 điểm (1,5 điểm) để lãi suất thực tăng, từ đó kiềm chế lạm phát (nguyên tắc Taylor).
+Chương 5. Tài chính quốc tế
+5.1. Thị trường ngoại hối
+Thị trường ngoại hối là nơi mua bán đồng tiền của các quốc gia khác nhau, và cũng là nơi tỷ giá được xác định. Mặc dù thường được nói là nơi mua bán tiền tệ, nhưng phần lớn giao dịch trên thị trường ngoại hối là mua bán các khoản tiền gửi ngân hàng được ghi bằng các đồng tiền khác nhau, chứ không phải trao đổi tiền mặt.
+Các chủ thể tham gia thị trường ngoại hối gồm: ngân hàng trung ương các nước, tham gia với mục tiêu can thiệp tỷ giá và có ảnh hưởng rất lớn tới thị trường; các ngân hàng thương mại và tổ chức tài chính, đóng vai trò nhà tạo lập thị trường và đại lý cho khách hàng; các doanh nghiệp xuất nhập khẩu và đầu tư quốc tế, tham gia để thanh toán và phòng ngừa rủi ro biến động tỷ giá; và các nhà đầu cơ tiền tệ, tham gia để tìm kiếm lợi nhuận từ chênh lệch tỷ giá.
+Quản lý thị trường ngoại hối là nhiệm vụ của ngân hàng trung ương, thông qua việc quy định cơ chế tỷ giá (cố định, thả nổi hoặc thả nổi có quản lý), biên độ dao động, quy định về đối tượng được kinh doanh ngoại tệ, trạng thái ngoại tệ của ngân hàng, và trực tiếp mua bán ngoại tệ để can thiệp.
+5.2. Tỷ giá
+Tỷ giá là giá của một đơn vị tiền tệ nước này được tính bằng tiền tệ của nước khác. Ví dụ 1 USD đổi được 0,75 EUR thì 1 EUR đổi được 1 / 0,75 ≈ 1,33 USD.
+Có hai phương pháp niêm yết tỷ giá. Trong một cặp tỷ giá, đồng tiền đứng trước là đồng yết giá (có số lượng cố định là 1 đơn vị), đồng tiền đứng sau là đồng định giá. Phương pháp yết giá trực tiếp biểu thị 1 đơn vị ngoại tệ bằng bao nhiêu đơn vị nội tệ; ở Việt Nam, tỷ giá USD/VND theo cách yết trực tiếp, USD là đồng yết giá và VND là đồng định giá. Theo cách yết này, tỷ giá tăng nghĩa là nội tệ mất giá. Phương pháp yết giá gián tiếp biểu thị 1 đơn vị nội tệ bằng bao nhiêu đơn vị ngoại tệ. Cách yết gián tiếp được dùng trong phân tích cung cầu tỷ giá của chương này: ký hiệu E là số ngoại tệ đổi được 1 đơn vị nội tệ, và E tăng nghĩa là nội tệ lên giá. Khi đọc một câu hỏi cần xác định rõ đang dùng cách yết nào.
+Tỷ giá có vai trò quan trọng vì tác động đến giá cả tương đối giữa hàng hóa trong nước và hàng hóa nước ngoài. Khi đồng tiền của một nước tăng giá, hàng hóa của nước đó bán ở nước ngoài trở nên đắt hơn và hàng nước ngoài bán tại nước đó trở nên rẻ hơn; xuất khẩu khó khăn hơn và nhập khẩu tăng. Khi đồng tiền giảm giá thì ngược lại: hàng xuất khẩu rẻ hơn ở nước ngoài, hàng nhập khẩu đắt hơn trong nước. Ví dụ khi đồng USD mất giá so với đồng Euro, quần áo châu Âu bán ở Mỹ trở nên đắt hơn và máy tính Mỹ bán ở châu Âu trở nên rẻ hơn. Khi đồng Euro tăng giá, hàng hóa của các quốc gia khác sẽ được ưa chuộng hơn vì trở nên rẻ hơn tương đối so với hàng châu Âu.
+5.3. Tỷ giá dài hạn
+5.3.1. Quy luật một giá và thuyết ngang giá sức mua
+Quy luật một giá phát biểu rằng nếu hai quốc gia sản xuất một mặt hàng giống hệt nhau và chi phí vận chuyển, rào cản thương mại thấp, thì giá của mặt hàng đó phải như nhau trên toàn thế giới, bất kể quốc gia nào sản xuất ra nó. Tỷ giá được xác định sao cho một hàng hóa được bán với giá như nhau ở hai nước. Nếu tỷ giá thực tế lệch khỏi mức đó thì hoạt động mua ở nơi rẻ, bán ở nơi đắt sẽ đưa tỷ giá trở về mức cân bằng theo quy luật một giá. Ví dụ cà phê Colombia có giá 100 peso mỗi cân và cà phê Braxin giống hệt có giá 4 real mỗi cân, thì theo quy luật một giá tỷ giá là 100 / 4 = 25 peso đổi 1 real.
+Thuyết ngang giá sức mua (PPP) là việc áp dụng quy luật một giá cho mức giá chung, tức là cho cả một giỏ hàng hóa, thay vì một mặt hàng riêng lẻ. PPP tuyệt đối cho rằng tỷ giá bằng tỷ lệ mức giá giữa hai nước. PPP tương đối cho rằng tỷ giá thay đổi để phản ánh sự thay đổi trong mức giá ở hai nước: nếu mức giá của một nước tăng tương đối so với nước khác thì đồng tiền của nước đó sẽ giảm giá, với mức giảm xấp xỉ bằng chênh lệch lạm phát. Ví dụ nếu lạm phát của nước A cao hơn nước B 5% thì đồng tiền nước A sẽ mất giá khoảng 5% so với đồng tiền nước B. Nếu mức giá ở Nhật Bản tăng 5% so với Mỹ thì đồng Yên mất giá khoảng 5% so với USD. Nếu mức giá ở Mỹ tăng 5% còn ở Mexico tăng 6% thì USD tăng giá khoảng 1% so với đồng peso.
+Thuyết ngang giá sức mua không thể giải thích đầy đủ sự thay đổi của tỷ giá vì hai lý do. Thứ nhất, hàng hóa của các nước không giống hệt nhau; ví dụ ô tô Nhật và ô tô Mỹ khác nhau về chất lượng và thương hiệu, nên giá có thể khác nhau mà không bị kinh doanh chênh lệch. Thứ hai, nhiều hàng hóa và dịch vụ không được giao dịch giữa các quốc gia (nhà ở, đất đai, dịch vụ cắt tóc, nhà hàng…) nhưng vẫn nằm trong mức giá chung; giá của chúng tăng làm mức giá tăng mà không nhất thiết tác động tới tỷ giá. Ngoài ra còn chi phí vận chuyển, thuế quan, hạn ngạch và các yếu tố khác như năng suất, sở thích.
+5.3.2. Nguyên tắc xác định tỷ giá dài hạn
+Tỷ giá dài hạn được xác định bằng cung và cầu đối với một đồng tiền trên thị trường ngoại hối; mức giá cân bằng của đồng tiền chính là tỷ giá.
+Cầu nội tệ xuất phát từ nhu cầu xuất khẩu: người nước ngoài muốn mua hàng hóa trong nước phải có nội tệ để thanh toán, nên cầu nội tệ tăng. Cung nội tệ xuất phát từ nhu cầu nhập khẩu: người trong nước muốn mua hàng nước ngoài phải đổi nội tệ lấy ngoại tệ, nên cung nội tệ tăng. Do đó cầu ngoại tệ tương đương với cung nội tệ, và cầu nội tệ tương đương với cung ngoại tệ. Ví dụ khi quốc gia A tăng mạnh xuất khẩu sang B, cầu đối với đồng tiền A tăng (cũng có thể nói cung ngoại tệ tại A tăng vì nhà xuất khẩu bán ngoại tệ thu được), nên đồng tiền A lên giá. Khi nhập khẩu tăng, cầu ngoại tệ tăng (cung nội tệ tăng).
+Đồ thị cầu nội tệ có trục tung là tỷ giá E (yết gián tiếp) và trục hoành là lượng nội tệ. Đường cầu dốc xuống: khi E giảm, nội tệ giảm giá, hàng trong nước rẻ hơn đối với người nước ngoài, họ mua nhiều hơn nên lượng cầu nội tệ tăng. Đường cung nội tệ dốc lên: khi E tăng, nội tệ tăng giá, hàng nước ngoài rẻ hơn đối với người trong nước, họ nhập khẩu nhiều hơn nên lượng cung nội tệ tăng. Tỷ giá cân bằng được xác định tại giao điểm của đường cung và đường cầu, giống như cân bằng thị trường trong kinh tế vi mô.
+5.3.3. Các yếu tố làm thay đổi tỷ giá dài hạn
+Nguyên tắc chung: bất kỳ yếu tố nào làm tăng cầu hàng hóa trong nước so với hàng nhập khẩu đều làm nội tệ lên giá (E dài hạn tăng), và ngược lại.
+Mức giá tương đối: khi mức giá trong nước tăng so với nước ngoài, hàng trong nước trở nên đắt hơn, cầu hàng nước ngoài tăng, cung nội tệ tăng, nội tệ giảm giá và E dài hạn giảm. Khi mức giá nước ngoài tăng so với trong nước, hàng trong nước trở nên rẻ hơn, cầu hàng trong nước tăng, cầu nội tệ tăng, E dài hạn tăng. Ví dụ lạm phát dự kiến ở Mỹ là 2%, Canada 3%, Mexico 4%, Braxin 5% thì theo PPP đồng tiền của Braxin sẽ giảm giá so với USD.
+Thuế quan và hạn ngạch nhập khẩu: tăng thuế nhập khẩu hoặc giảm hạn ngạch nhập khẩu làm hàng nhập khẩu đắt hơn hoặc khan hiếm hơn, cầu hàng nhập khẩu giảm, cung nội tệ giảm, nội tệ tăng giá trong dài hạn. Giảm thuế nhập khẩu hoặc tăng hạn ngạch thì ngược lại, nội tệ giảm giá trong dài hạn.
+Sự ưa thích hàng nội so với hàng ngoại: khi người trong nước ưa thích hàng nước ngoài hơn, cầu hàng ngoại tăng, cung nội tệ tăng, nội tệ giảm giá. Khi người nước ngoài ưa thích hàng trong nước hơn, cầu hàng trong nước tăng, cầu nội tệ tăng, nội tệ tăng giá.
+Năng suất lao động: khi năng suất lao động trong nước tăng nhanh hơn nước ngoài, doanh nghiệp trong nước sản xuất được hàng hóa với giá thấp hơn, cầu hàng xuất khẩu tăng, cầu nội tệ tăng, nội tệ tăng giá. Khi năng suất nước ngoài tăng nhanh hơn thì hàng nhập khẩu rẻ đi, nội tệ giảm giá.
+Khi hai yếu tố cùng tác động một chiều thì kết luận rõ ràng; khi tác động ngược chiều thì không xác định được xu hướng. Ví dụ Mỹ tăng thuế nhập khẩu quần áo Nhật (làm USD lên giá) nhưng cùng lúc người Mỹ chuộng hàng Nhật hơn (làm USD giảm giá) thì đồng Yên có thể tăng giá, giảm giá hoặc giữ nguyên so với USD.
+5.4. Tỷ giá ngắn hạn
+5.4.1. Xác định tỷ giá ngắn hạn
+Trong ngắn hạn, giao dịch trên thị trường ngoại hối chủ yếu là mua bán tài sản (tiền gửi) chứ không phải hàng hóa, nên tỷ giá ngắn hạn được xác định theo cách tiếp cận tài sản: tỷ giá ngắn hạn được xác định để làm cân bằng lãi suất dự tính của tiền gửi nội tệ với lãi suất dự tính tương đương của tiền gửi ngoại tệ (điều kiện ngang giá lãi suất). Người nắm giữ tiền sẽ chọn loại tiền gửi có lợi tức dự tính cao hơn.
+Ký hiệu: iD là lãi suất tiền gửi nội tệ, iF là lãi suất tiền gửi ngoại tệ, Et là tỷ giá hiện tại (ngắn hạn), Ee(t+1) là tỷ giá dự tính trong kỳ tới (phản ánh tỷ giá dài hạn dự tính).
+Lãi suất dự tính của tiền gửi nội tệ tính bằng nội tệ là RD = iD.
+Lãi suất dự tính tương đương của tiền gửi ngoại tệ, tính bằng nội tệ, là RF = iF − (Ee(t+1) − Et) / Et. Phần (Ee(t+1) − Et) / Et là mức tăng giá dự tính của nội tệ: nếu nội tệ dự kiến lên giá thì người gửi ngoại tệ sẽ bị thiệt khi đổi về nội tệ, nên lợi tức của tiền gửi ngoại tệ giảm đi tương ứng.
+Ví dụ tính toán (theo cách đặt số trong sách bài tập): iF = 5%, Ee(t+1) = 1,20, Et = 1,15. Mức tăng giá dự tính bằng (1,20 − 1,15) / 1,15 ≈ 4,35%. Lãi suất dự tính tương đương RF ≈ 5% − 4,35% ≈ 0,65%. Với iF = 7%, Ee(t+1) = 1,17, Et = 1,15 thì mức tăng giá dự tính ≈ 1,74% và RF ≈ 5,26%.
+5.4.2. Cân bằng trên thị trường ngoại hối ngắn hạn
+Trên đồ thị, trục tung là tỷ giá Et, trục hoành là lãi suất dự tính. Đường RD là đường thẳng đứng vì iD không phụ thuộc Et. Đường RF dốc lên: Et càng cao (nội tệ hiện đang đắt) thì mức tăng giá dự tính của nội tệ càng thấp, nên RF càng cao. Tỷ giá cân bằng tại giao điểm RD = RF.
+Nếu tỷ giá cao hơn mức cân bằng thì RF > RD, mọi người bán nội tệ để mua ngoại tệ nhằm hưởng lợi tức cao hơn, cung nội tệ tăng và tỷ giá giảm về mức cân bằng. Nếu tỷ giá thấp hơn mức cân bằng thì RF < RD, mọi người bán ngoại tệ để mua nội tệ, cầu nội tệ tăng và tỷ giá tăng về mức cân bằng.
+5.4.3. Các yếu tố làm thay đổi tỷ giá ngắn hạn
+Lãi suất tiền gửi ngoại tệ: khi iF tăng, RF tăng, đường RF dịch sang phải, tỷ giá ngắn hạn giảm (nội tệ giảm giá). Khi iF giảm thì RF dịch trái và tỷ giá ngắn hạn tăng. Lãi suất nước ngoài tăng cũng làm tăng cầu ngoại tệ trong ngắn hạn vì nhà đầu tư muốn gửi tiền hoặc đầu tư ra nước ngoài.
+Tỷ giá dự tính trong tương lai: khi Ee(t+1) tăng, mức tăng giá dự tính của nội tệ tăng, RF giảm, đường RF dịch trái, tỷ giá ngắn hạn tăng. Khi Ee(t+1) giảm, mức tăng giá dự tính của nội tệ giảm, RF tăng, đường RF dịch phải, tỷ giá ngắn hạn giảm. Vì Ee(t+1) phản ánh tỷ giá dài hạn dự tính, mọi yếu tố tác động đến tỷ giá dài hạn (mức giá tương đối, thuế quan, hạn ngạch, sở thích, năng suất) đều tác động đến tỷ giá ngắn hạn. Tỷ giá dài hạn dự tính thay đổi chắc chắn làm tỷ giá ngắn hạn thay đổi, còn ngược lại thì chưa chắc. Trong ngắn hạn, thay đổi kỳ vọng về tỷ giá có thể tác động mạnh hơn thay đổi thực trong lãi suất; đây là lý do tỷ giá ngắn hạn biến động rất mạnh.
+Lãi suất tiền gửi nội tệ: theo phương trình Fisher, lãi suất danh nghĩa bằng lãi suất thực cộng tỷ lệ lạm phát dự tính. Tác động của việc iD thay đổi phụ thuộc vào nguyên nhân của sự thay đổi đó.
+Nếu iD tăng do lãi suất thực tăng thì RD tăng, đường RD dịch sang phải, tỷ giá tăng (nội tệ lên giá). Nếu iD giảm do lãi suất thực giảm thì RD dịch trái, tỷ giá giảm (nội tệ giảm giá).
+Nếu iD tăng do lạm phát dự tính tăng thì xảy ra hai tác động. Một mặt, lãi suất danh nghĩa tăng làm RD dịch phải. Mặt khác, lạm phát dự tính tăng làm người ta dự đoán nội tệ sẽ mất giá trong tương lai (Ee(t+1) giảm), mức tăng giá dự tính của nội tệ giảm, RF tăng và đường RF dịch phải. Vì RF dịch phải nhiều hơn RD, tỷ giá ngắn hạn giảm và nội tệ giảm giá. Khi lạm phát dự tính giảm thì ngược lại: RF dịch trái nhiều hơn RD và tỷ giá ngắn hạn tăng.
+Lượng tiền cung ứng: khi lượng tiền cung ứng tăng, lãi suất nội tệ giảm làm RD dịch sang trái; đồng thời mức giá dài hạn và lạm phát dự tính tăng làm Ee(t+1) giảm, RF tăng và dịch sang phải. Cả hai tác động đều làm tỷ giá ngắn hạn giảm mạnh, nội tệ mất giá (theo cách yết trực tiếp thì tỷ giá tăng). Về dài hạn, khi mức giá đã điều chỉnh tăng, lãi suất nội tệ quay lại mức ban đầu, RD dịch trở lại, tỷ giá tăng lên một phần nhưng vẫn thấp hơn mức ban đầu. Hiện tượng tỷ giá ngắn hạn giảm nhiều hơn mức giảm dài hạn được gọi là tỷ giá vượt quá mức (overshooting), giúp giải thích vì sao tỷ giá biến động mạnh.
+Các yếu tố khác trong ngắn hạn: ngân hàng trung ương bán ngoại tệ dự trữ làm cung ngoại tệ tăng và nội tệ lên giá; kỳ vọng nội tệ lên giá làm cầu nội tệ tăng; một cú sốc bên ngoài làm cầu ngoại tệ tăng mạnh sẽ làm tỷ giá (yết trực tiếp) tăng, tức ngoại tệ lên giá. Lãi suất nội tệ tăng thu hút vốn nước ngoài vào, làm cung ngoại tệ tăng (đường cung ngoại tệ dịch phải) và cầu ngoại tệ của nhà đầu tư trong nước giảm.
+5.5. Can thiệp của ngân hàng trung ương vào tỷ giá
+5.5.1. Dự trữ quốc tế của ngân hàng trung ương
+Dự trữ quốc tế là tài sản của ngân hàng trung ương có mệnh giá bằng ngoại tệ hoặc vàng tiêu chuẩn. Khi ngân hàng trung ương bán dự trữ quốc tế ra thị trường và thu về tiền mặt, dự trữ quốc tế (tài sản có) giảm và tiền lưu hành (tài sản nợ) giảm. Nếu người mua thanh toán bằng séc rút từ ngân hàng thương mại thì dự trữ của ngân hàng thương mại giảm. Trong cả hai trường hợp, cơ số tiền tệ giảm đúng bằng số dự trữ quốc tế bán ra và lượng tiền cung ứng giảm. Khi ngân hàng trung ương mua ngoại tệ bằng nội tệ thì dự trữ quốc tế tăng, cơ số tiền tệ và lượng tiền cung ứng tăng. Ví dụ khi Mỹ thâm hụt tài khoản vãng lai với Anh 1 triệu USD và Ngân hàng Anh bán bảng Anh trị giá 1 triệu USD để mua USD, dự trữ quốc tế và cơ số tiền tệ của Anh cùng tăng 1 triệu USD.
+5.5.2. Can thiệp hữu hiệu và can thiệp vô hiệu
+Can thiệp vô hiệu (can thiệp được trung hòa) là việc ngân hàng trung ương mua bán dự trữ quốc tế nhưng đồng thời thực hiện một nghiệp vụ thị trường mở đối ứng để trung hòa, kết quả là cơ số tiền tệ và lượng tiền cung ứng không thay đổi. Ví dụ ngân hàng trung ương bán dự trữ quốc tế và đồng thời mua trái phiếu Chính phủ cùng giá trị. Vì lượng tiền không đổi nên lãi suất và kỳ vọng không đổi, can thiệp vô hiệu hầu như không tác động tới tỷ giá.
+Can thiệp hữu hiệu là việc mua bán dự trữ quốc tế làm thay đổi cơ số tiền tệ và lượng tiền cung ứng. Khi ngân hàng trung ương mua ngoại tệ, lượng tiền cung ứng tăng: lãi suất nội tệ giảm (RD dịch trái) và lạm phát dự tính tăng (Ee(t+1) giảm, RF dịch phải), nên nội tệ giảm giá trong ngắn hạn; về dài hạn, lãi suất quay lại mức cũ nên tỷ giá hồi phục một phần nhưng nội tệ vẫn yếu hơn ban đầu. Khi ngân hàng trung ương bán ngoại tệ, lượng tiền cung ứng giảm: lãi suất nội tệ tăng (RD dịch phải) và lạm phát dự tính giảm (RF dịch trái), nên nội tệ tăng giá trong ngắn hạn, sau đó điều chỉnh lại một phần trong dài hạn.
+5.6. Cán cân thanh toán quốc tế
+Cán cân thanh toán là hệ thống sổ sách ghi chép các giao dịch kinh tế giữa người cư trú của một nước với phần còn lại của thế giới. Dòng tiền chảy vào được ghi Có (dấu cộng), dòng tiền chảy ra được ghi Nợ (dấu trừ).
+Cán cân thanh toán gồm: tài khoản vãng lai, ghi chép cán cân thương mại hàng hóa, dịch vụ, thu nhập và chuyển giao vãng lai một chiều; tài khoản vốn, ghi chép các chuyển giao vốn; tài khoản tài chính, ghi chép đầu tư trực tiếp, đầu tư gián tiếp và đầu tư khác. Tổng số dư của các tài khoản này (cùng mục sai sót) cho biết cán cân thanh toán thặng dư hay thâm hụt. Phần tài trợ cán cân thanh toán, chủ yếu là thay đổi dự trữ quốc tế của ngân hàng trung ương, điều chỉnh để đưa cán cân về trạng thái cân bằng.
+Bất kỳ sự thặng dư hay thâm hụt nào của cán cân thanh toán cũng ảnh hưởng tới tỷ giá ngắn hạn và dài hạn. Khi cán cân thanh toán thặng dư liên tục, ngoại tệ chảy vào nhiều, nếu ngân hàng trung ương không can thiệp thì nội tệ có xu hướng lên giá. Khi tài khoản vãng lai thâm hụt, cầu ngoại tệ vượt cung và nội tệ chịu áp lực giảm giá.
+5.7. Sự phát triển của hệ thống tài chính quốc tế
+5.7.1. Chế độ bản vị vàng
+Chế độ bản vị vàng tồn tại từ thế kỷ 19 đến trước Chiến tranh thế giới thứ nhất. Tiền tệ của các nước có thể đổi trực tiếp ra một lượng vàng cố định, nên tỷ giá giữa các đồng tiền được cố định, giảm rủi ro biến động tỷ giá. Bất kỳ sự chênh lệch nào của tỷ giá so với tỷ giá vàng cố định đều dẫn tới sự di chuyển của vàng giữa các nước, làm thay đổi lượng tiền cung ứng và mức giá, từ đó khôi phục tỷ giá cố định. Khi đồng tiền một nước yếu đi so với mức cố định, vàng chảy ra nước ngoài, lượng tiền trong nước giảm, giá cả giảm và đồng tiền mạnh trở lại; khi đồng tiền mạnh lên thì ngược lại. Hạn chế của chế độ này là quốc gia mất quyền kiểm soát chính sách tiền tệ: lượng tiền cung ứng phụ thuộc vào lượng vàng di chuyển và tốc độ khai thác vàng.
+5.7.2. Hệ thống Bretton Woods và Quỹ Tiền tệ Quốc tế
+Sau Chiến tranh thế giới thứ hai, năm 1944 các nước đồng minh lập ra hệ thống Bretton Woods nhằm khôi phục thương mại và ổn định tài chính quốc tế. Bản chất của hệ thống là chế độ tỷ giá cố định dựa trên cam kết của Mỹ chuyển đổi đồng USD ra vàng theo tỷ lệ 35 USD một ounce vàng; các đồng tiền khác cố định tỷ giá với USD. USD trở thành đồng tiền dự trữ của thế giới. Quỹ Tiền tệ Quốc tế (IMF) và Ngân hàng Thế giới (WB) được thành lập theo hiệp ước này.
+Trong chế độ tỷ giá cố định, nếu đồng nội tệ bị định giá thấp (tỷ giá cố định Epar thấp hơn tỷ giá cân bằng thị trường), hàng trong nước rẻ, xuất khẩu tăng, cán cân thanh toán thặng dư và nội tệ có áp lực tăng giá. Để giữ tỷ giá cố định, ngân hàng trung ương phải mua dự trữ quốc tế (bán nội tệ). Lượng tiền cung ứng tăng, lãi suất nội tệ giảm, RD dịch trái và tỷ giá bị kéo về Epar, nhưng đồng thời lạm phát có xu hướng tăng.
+Nếu đồng nội tệ bị định giá cao (Epar cao hơn tỷ giá cân bằng), hàng trong nước đắt, nhập khẩu tăng, cán cân thanh toán thâm hụt và nội tệ có áp lực giảm giá. Ngân hàng trung ương phải bán dự trữ quốc tế (mua nội tệ). Lượng tiền cung ứng giảm, lãi suất nội tệ tăng, RD dịch phải và tỷ giá được giữ ở Epar. Tuy nhiên dự trữ quốc tế có hạn, nên nếu tình trạng kéo dài, quốc gia buộc phải phá giá đồng tiền.
+5.8. Sự sụp đổ của hệ thống Bretton Woods
+Khủng hoảng đồng bảng Anh năm 1967 là ví dụ về đồng tiền bị định giá cao. Nước Anh thâm hụt cán cân thanh toán dai dẳng và phải bán dự trữ quốc tế để giữ tỷ giá. Các nhà đầu cơ tin rằng Anh sẽ phá giá nên liên tục bán bảng Anh, buộc Ngân hàng Anh phải mua vào một lượng lớn bảng Anh bằng dự trữ quốc tế. Cuối cùng Anh không thể tiếp tục giữ tỷ giá và phải phá giá đồng bảng khoảng 14%.
+Khủng hoảng đồng Mác Đức năm 1971 là ví dụ về đồng tiền bị định giá thấp. Nước Đức thặng dư liên tục và phải mua vào rất nhiều dự trữ quốc tế (chủ yếu là USD) để giữ tỷ giá, khiến lượng tiền trong nước tăng và lạm phát tăng. Ngân hàng trung ương Đức không còn đủ khả năng tiếp tục và đã thả nổi đồng Mác, khiến đồng Mác tăng giá. Tháng 8 năm 1971, Tổng thống Mỹ tuyên bố đình chỉ việc đổi USD ra vàng, và hệ thống Bretton Woods sụp đổ.
+Nhược điểm cơ bản của hệ thống Bretton Woods là bất cân xứng: các nước thâm hụt bị áp lực phải điều chỉnh, còn đồng tiền dự trữ USD thì không được điều chỉnh giảm giá khi bị định giá cao, và Mỹ có thể theo đuổi chính sách tiền tệ mở rộng, xuất khẩu lạm phát ra các nước khác, làm mất cân bằng hệ thống tài chính.
+5.9. Các tổ chức tài chính quốc tế
+Quỹ Tiền tệ Quốc tế (IMF) thúc đẩy hợp tác tiền tệ quốc tế, duy trì ổn định tài chính, hỗ trợ tăng trưởng bền vững và giảm nghèo. IMF cho vay đối với các quốc gia gặp khó khăn về cán cân thanh toán, giám sát và tư vấn chính sách kinh tế cho các nước thành viên.
+Ngân hàng Thế giới (WB) được thành lập theo hiệp ước Bretton Woods. Ban đầu WB hoạt động với mục đích tái thiết sau chiến tranh, về sau tập trung vào xóa đói giảm nghèo, cho các nước vay dài hạn để tài trợ cho các dự án phát triển như thủy điện, đường sá.
+Ngân hàng Phát triển Châu Á (ADB) hoạt động tương tự Ngân hàng Thế giới nhưng trong khu vực châu Á – Thái Bình Dương.
+Ngân hàng Thanh toán Quốc tế (BIS) là tổ chức tài chính quốc tế được thành lập sớm nhất (năm 1930), có mục tiêu chính là phục vụ ngân hàng trung ương các nước, thúc đẩy hợp tác giữa các ngân hàng trung ương và ban hành các chuẩn mực giám sát ngân hàng như các hiệp ước Basel.
+Cần phân biệt với Tổ chức Thương mại Thế giới (WTO), tổ chức thúc đẩy tăng trưởng thương mại bằng cách đặt ra các quy tắc về thuế quan và hạn ngạch.
+Chương 6. Cầu tiền tệ
+Cầu tiền tệ là lượng tiền mà các chủ thể trong nền kinh tế muốn nắm giữ. Chương này trình bày ba lý thuyết chính về cầu tiền: học thuyết số lượng của Irving Fisher, lý thuyết ưa thích thanh khoản của Keynes và học thuyết số lượng tiền tệ hiện đại của Milton Friedman. Câu hỏi trung tâm là cầu tiền có nhạy cảm với lãi suất hay không và hàm cầu tiền có ổn định hay không, vì điều đó quyết định hiệu quả của chính sách tiền tệ.
+6.1. Học thuyết số lượng về cầu tiền của Irving Fisher
+6.1.1. Phương trình trao đổi
+Phương trình trao đổi của Fisher là M × V = P × Y. Trong đó M là lượng tiền cung ứng, V là tốc độ lưu chuyển tiền tệ (vòng quay tiền, tức số lần bình quân một đơn vị tiền được dùng để mua hàng hóa và dịch vụ trong một năm), P là mức giá chung, Y là sản lượng thực tế, và P × Y là thu nhập quốc dân danh nghĩa (GDP danh nghĩa). Từ đó suy ra V = (P × Y) / M.
+Ví dụ: GDP danh nghĩa 30.000 và lượng tiền 5.000 thì V = 6. GDP danh nghĩa 10 nghìn tỷ USD và V = 5 thì M = 2 nghìn tỷ USD.
+Viết dưới dạng tốc độ tăng trưởng: %ΔM + %ΔV = %ΔP + %ΔY. Nếu V không đổi thì tỷ lệ lạm phát bằng tốc độ tăng cung tiền trừ tốc độ tăng sản lượng thực: π = %ΔM − %ΔY. Ví dụ cung tiền tăng 5% và sản lượng thực tăng 3% thì lạm phát là 2%.
+6.1.2. Học thuyết số lượng về cầu tiền tệ
+Fisher biến phương trình trao đổi (vốn là một đẳng thức) thành một lý thuyết dựa trên hai giả thiết.
+Giả thiết thứ nhất: tốc độ lưu chuyển tiền tệ V do các yếu tố thể chế quyết định, như thói quen và công nghệ thanh toán (sử dụng séc, thẻ tín dụng, tần suất trả lương). Các yếu tố này thay đổi chậm chạp nên V được coi là khá ổn định, gần như hằng số, ít nhất trong ngắn hạn. V không bị ảnh hưởng bởi M, P hay Y.
+Giả thiết thứ hai (được các nhà kinh tế cổ điển và tân cổ điển ủng hộ): sản lượng thực tế Y luôn ổn định ở mức toàn dụng nhân công do tiền lương và giá cả linh hoạt, không bị ảnh hưởng bởi M, V hay P.
+Từ đó có hàm cầu tiền: Md = k × P × Y, với k = 1/V là một hằng số. Ý nghĩa của học thuyết: lượng cầu tiền chỉ là hàm số của thu nhập danh nghĩa và tỷ lệ thuận với thu nhập danh nghĩa; người dân giữ tiền chủ yếu với mục đích giao dịch; và lãi suất không ảnh hưởng tới cầu tiền, học thuyết không đề cập tới vai trò của lãi suất.
+Hệ quả quan trọng: vì V và Y cố định, mức giá P chỉ thay đổi do sự thay đổi của M. Khi lượng tiền cung ứng tăng gấp đôi thì mức giá cũng tăng gấp đôi. Đây là cơ sở của quan điểm lạm phát là hiện tượng tiền tệ. Ví dụ nếu M tăng từ 1.000 lên 2.000 với V = 5 và Y = 5.000 không đổi thì P tăng từ 1 lên 2.
+6.2. Lý thuyết của Keynes về cầu tiền (lý thuyết ưa thích thanh khoản)
+Keynes đặt câu hỏi vì sao người ta giữ tiền và đưa ra ba động cơ giữ tiền.
+Động cơ giao dịch: người ta giữ tiền để chi tiêu cho các giao dịch hằng ngày. Cầu tiền giao dịch tỷ lệ thuận với thu nhập.
+Động cơ dự phòng: người ta giữ tiền để đáp ứng các nhu cầu chi tiêu bất thường, bất ngờ. Cầu tiền dự phòng cũng tỷ lệ thuận với thu nhập. Cần lưu ý cầu tiền giao dịch không bao gồm chi tiêu dự phòng; chi tiêu cho bất trắc thuộc cầu dự phòng.
+Động cơ đầu cơ: Keynes giả định nền kinh tế chỉ có hai loại tài sản dùng để cất trữ của cải là tiền và trái phiếu. Tiền có lợi tức kỳ vọng bằng 0. Người ta vẫn giữ tiền như một phương tiện cất trữ của cải khi lợi tức kỳ vọng của trái phiếu thấp hơn 0, tức là khi họ dự đoán lãi suất sẽ tăng và giá trái phiếu sẽ giảm, gây lỗ vốn. Chi phí cơ hội của việc giữ tiền là lãi suất trái phiếu. Khi lãi suất cao, người ta kỳ vọng lãi suất sẽ giảm và giá trái phiếu sẽ tăng, nên họ mua trái phiếu và giảm giữ tiền. Vì vậy cầu tiền đầu cơ tỷ lệ nghịch với lãi suất: lãi suất tăng thì cầu tiền đầu cơ giảm. Động cơ đầu cơ gắn với chức năng phương tiện cất trữ giá trị của tiền và là động cơ nhạy cảm nhất với lãi suất.
+Phương trình cầu tiền của Keynes: Md/P = f(i, Y), trong đó cầu tiền thực tế tương quan nghịch với lãi suất i và tương quan thuận với thu nhập Y. Keynes nhấn mạnh cầu tiền thực tế: người ta quan tâm lượng tiền giữ được mua được bao nhiêu hàng hóa.
+Phương trình tốc độ lưu chuyển tiền tệ suy ra từ hàm cầu tiền: V = P × Y / M = Y / f(i, Y). Như vậy V tương quan thuận với lãi suất. Giải thích: khi lãi suất tăng, cầu tiền giảm, mỗi đồng tiền phải quay vòng nhanh hơn để đáp ứng cùng một mức giao dịch, nên V tăng. Vì lãi suất biến động mạnh nên theo Keynes V cũng biến động mạnh, không phải hằng số như Fisher giả định. Đây là điểm khác biệt cơ bản giữa Keynes và học thuyết số lượng: thay đổi của M không nhất thiết dẫn tới thay đổi tương ứng của thu nhập danh nghĩa vì V có thể thay đổi.
+Các phát triển sau Keynes: các nhà kinh tế (Baumol, Tobin) chỉ ra rằng cả cầu tiền giao dịch và cầu tiền dự phòng cũng tương quan thuận với thu nhập và tương quan nghịch với lãi suất, vì lãi suất càng cao thì chi phí cơ hội của việc giữ tiền càng lớn và người ta cố gắng giữ ít tiền hơn. Với cầu tiền đầu cơ, Tobin phát triển thêm rằng người dân muốn giảm rủi ro nên đa dạng hóa, nắm giữ cả tiền và trái phiếu cùng lúc thay vì chỉ một loại; tuy nhiên trên thực tế có những người không có mục đích đầu cơ.
+6.3. Học thuyết số lượng tiền tệ hiện đại của Milton Friedman
+Friedman phân tích cầu tiền dựa trên lý thuyết cầu tài sản: tiền là một trong những tài sản dùng để nắm giữ của cải, nên cầu tiền phụ thuộc vào tổng của cải và lợi tức kỳ vọng của tiền so với các tài sản khác, cùng sở thích của người nắm giữ của cải.
+Hàm cầu tiền của Friedman: Md/P = f(Yp, rb − rm, re − rm, πe − rm). Trong đó Yp là thu nhập thường xuyên (thu nhập dài hạn bình quân dự tính), đại diện cho của cải, có quan hệ thuận với cầu tiền. rb − rm là chênh lệch lợi tức kỳ vọng giữa trái phiếu và tiền; re − rm là chênh lệch giữa cổ phiếu và tiền; πe − rm là chênh lệch giữa lợi tức của hàng hóa (tài sản thực, đo bằng lạm phát dự tính) và tiền. Ba chênh lệch này đều có quan hệ nghịch với cầu tiền: khi lợi tức của tài sản khác tăng tương đối so với tiền thì người ta chuyển sang giữ tài sản đó và cầu tiền giảm. Ví dụ lợi tức của tài sản thực tăng thì cầu tiền giảm. Ngoài ra Friedman còn đề cập tỷ lệ giữa của cải hữu hình và vốn con người cùng sở thích nắm giữ của cải.
+Ý nghĩa và so sánh với Keynes có ba điểm chính.
+Thứ nhất, Friedman cho rằng cầu tiền không nhạy cảm (rất ít nhạy cảm) với lãi suất. Lý do là khi lãi suất thị trường tăng, ngân hàng cạnh tranh nên cũng tăng lãi suất trả cho tiền gửi (rm tăng theo), khiến các chênh lệch rb − rm và re − rm gần như không đổi. Friedman không phủ nhận vai trò của lãi suất; ông chỉ cho rằng tác động của nó lên cầu tiền rất nhỏ. Ngược lại, Keynes cho rằng cầu tiền nhạy cảm với lãi suất. Cần lưu ý quan điểm “cung cầu tiền quyết định lãi suất” là nội dung của lý thuyết ưa thích thanh khoản của Keynes, không phải của Friedman.
+Thứ hai, hàm cầu tiền của Friedman ổn định hơn của Keynes. Friedman dùng thu nhập thường xuyên Yp, vốn biến động ít theo chu kỳ kinh doanh, trong khi Keynes dùng thu nhập hiện hành. Do đó với Friedman, cầu tiền ít dao động và có thể dự đoán được, tốc độ lưu chuyển tiền tệ cũng có thể dự đoán được.
+Thứ ba, học thuyết của Friedman là sự xác định lại học thuyết số lượng tiền tệ: vì cầu tiền và V ổn định, lượng tiền cung ứng là nhân tố chủ yếu quyết định thu nhập danh nghĩa. Từ đây Friedman đi tới kết luận lạm phát ở đâu và bao giờ cũng là một hiện tượng tiền tệ.
+6.4. Chứng cứ thực nghiệm về cầu tiền tệ
+Các nghiên cứu thực nghiệm cho thấy cầu tiền có nhạy cảm với lãi suất, ủng hộ quan điểm của Keynes, nhưng không có bằng chứng về bẫy thanh khoản (tình trạng cầu tiền co giãn vô hạn theo lãi suất). Hàm cầu tiền tự ổn định trong một thời gian nhưng từ những năm 1970 trở nên kém ổn định do đổi mới tài chính làm thay đổi thói quen giữ tiền. Đến nay các nhà kinh tế chưa tìm được một hàm cầu tiền thật sự thỏa đáng. Vì hàm cầu tiền không ổn định, các ngân hàng trung ương ngày nay ít dùng lượng tiền cung ứng làm mục tiêu và chuyển sang điều hành bằng lãi suất.
+6.5. So sánh tóm lược ba học thuyết
+Về động cơ giữ tiền, Fisher chỉ xét động cơ giao dịch; Keynes xét ba động cơ giao dịch, dự phòng và đầu cơ; Friedman coi tiền là một tài sản trong danh mục của cải.
+Về vai trò của lãi suất, Fisher cho rằng lãi suất không ảnh hưởng tới cầu tiền; Keynes cho rằng cầu tiền nhạy cảm với lãi suất; Friedman cho rằng cầu tiền rất ít nhạy cảm với lãi suất.
+Về tốc độ lưu chuyển tiền tệ, Fisher coi V là hằng số; Keynes cho rằng V biến động mạnh theo lãi suất; Friedman cho rằng V có thể thay đổi nhưng dự đoán được.
+Về tác động của lượng tiền, Fisher và Friedman đều cho rằng lượng tiền là nhân tố quyết định thu nhập danh nghĩa và mức giá, còn Keynes cho rằng mối quan hệ này không chặt chẽ vì V thay đổi.
+Chương 7. Lạm phát
+7.1. Quan điểm về lạm phát
+Theo C. Mác, lạm phát là việc tràn đầy các kênh, các luồng lưu thông những tờ giấy bạc thừa, dẫn đến giá cả tăng vọt. Mác coi lạm phát là bạn đường của chủ nghĩa tư bản: chủ nghĩa tư bản vừa bóc lột giá trị thặng dư của công nhân, vừa tạo ra lạm phát để bóc lột thêm tiền lương thực tế của họ.
+Theo Milton Friedman, lạm phát ở đâu và bao giờ cũng là một hiện tượng tiền tệ, chỉ xuất hiện khi lượng tiền cung ứng tăng nhanh hơn sản lượng. Theo Paul Samuelson, lạm phát xảy ra khi mức chung của giá cả và chi phí tăng lên.
+Lạm phát được giải thích bằng mô hình tổng cung – tổng cầu và phương trình số lượng tiền tệ. Định nghĩa chung: lạm phát là hiện tượng mức giá chung tăng nhanh và liên tục trong một thời gian dài, hay giá trị của đồng tiền liên tục giảm. Cần phân biệt sự tăng giá một lần với lạm phát: chỉ khi mức giá tăng liên tục thì mới là lạm phát. Một nền kinh tế vẫn có thể có lạm phát khi giá một số hàng hóa giảm, miễn là giá các hàng hóa khác tăng đủ mạnh để mức giá chung tăng.
+Khi lạm phát được định nghĩa là tình trạng mức giá tăng liên tục, hầu hết các nhà kinh tế đều đồng ý với mệnh đề của Friedman. Mệnh đề này được ủng hộ bởi rất nhiều bằng chứng từ các cuộc lạm phát trên thế giới. Nó cũng gợi ý một cách giải quyết đơn giản cho lạm phát là giảm tốc độ tăng cung tiền, đồng thời mở ra câu hỏi: vì sao các chính sách tiền tệ gây lạm phát lại tồn tại?
+7.2. Đo lường lạm phát
+Lạm phát được đo bằng tỷ lệ lạm phát, tức tỷ lệ phần trăm thay đổi của mức giá chung giữa hai thời kỳ: tỷ lệ lạm phát kỳ t bằng (mức giá kỳ t trừ mức giá kỳ t − 1) chia cho mức giá kỳ t − 1, nhân 100%. Ví dụ mức giá tăng từ 300 ở năm thứ nhất lên 330 ở năm thứ hai thì tỷ lệ lạm phát là (330 − 300) / 300 = 10%. Các chỉ số giá thường dùng là chỉ số giá tiêu dùng (CPI), chỉ số giá sản xuất (PPI) và chỉ số điều chỉnh GDP (GDP deflator).
+Phân biệt lạm phát, giảm phát và thiểu phát theo giáo trình. Lạm phát là sự gia tăng liên tục của mức giá chung. Giảm phát là sự sụt giảm của mức giá chung thời kỳ sau so với thời kỳ trước, tức tỷ lệ lạm phát nhỏ hơn 0. Thiểu phát là sự sụt giảm của tỷ lệ lạm phát, giá cả vẫn tăng nhưng tăng chậm hơn trước. Lưu ý một số tài liệu khác dùng hai thuật ngữ này theo nghĩa khác, nên khi làm bài cần theo đúng định nghĩa của giáo trình.
+Tình trạng giá cả giảm kéo dài rất hiếm gặp trong nền kinh tế thị trường hiện đại do thâm hụt ngân sách triền miên, chế độ tiền giấy và xu hướng mở rộng tiền tệ. Khi xảy ra, nó có hại vì làm lưu thông hàng hóa dịch vụ trở nên trì trệ, tạo tâm lý quý tiền, trì hoãn chi tiêu và đầu tư, nhưng lại có lợi cho người hưởng lương cố định từ ngân sách nhà nước.
+7.3. Phân loại lạm phát
+Về mặt định lượng, lạm phát được chia thành ba loại. Lạm phát vừa phải (lạm phát một con số) có tỷ lệ dưới 10% một năm, là mức nền kinh tế có thể chấp nhận và thậm chí có tác dụng kích thích sản xuất; mục tiêu của các ngân hàng trung ương thường là duy trì lạm phát ở mức 2% đến 3%. Lạm phát phi mã có tỷ lệ từ 10% đến dưới 100% một năm (hai con số); mức phi mã thấp, khoảng trên 10% một chút, có nước vẫn chấp nhận được. Siêu lạm phát có tỷ lệ rất cao và tăng rất nhanh, từ ba con số trở lên, gây ra nhiều hậu quả nghiêm trọng. Trong bối cảnh lạm phát phi mã, tiền mất giá nhanh nên người dân chỉ giữ lượng tiền tối thiểu vừa đủ cho giao dịch hằng ngày và chuyển sang nắm giữ vàng, ngoại tệ, hàng hóa. Việt Nam trong giai đoạn chuyển từ cơ chế kế hoạch hóa tập trung sang cơ chế thị trường từng đối mặt với lạm phát phi mã và siêu lạm phát.
+Về mặt định tính, có các cách phân loại sau. Lạm phát cân bằng là khi mức giá tăng tương ứng với thu nhập, còn lạm phát không cân bằng là khi mức giá tăng không tương ứng với thu nhập; phần lớn các nước có lạm phát không cân bằng. Lạm phát dự đoán được là loại xảy ra trong thời gian tương đối dài với tỷ lệ hằng năm khá ổn định và đều đặn, nên các bên có thể điều chỉnh hợp đồng, lãi suất, tiền lương trước; tác động tiêu cực của nó không lớn. Lạm phát bất thường xảy ra đột ngột, khó dự đoán và gây tác động lớn. Lạm phát lõi đo lường xu hướng dài hạn, ổn định của giá cả (loại trừ các mặt hàng biến động mạnh như lương thực, năng lượng), còn lạm phát thông thường phản ánh cả những biến động tạm thời và có ý nghĩa trực tiếp với người dân. Ngoài ra còn cách gọi lạm phát kinh niên, lạm phát nghiêm trọng và siêu lạm phát, hoặc lạm phát thấp và lạm phát cao theo mức độ.
+7.4. Nguyên nhân gây ra lạm phát
+Các nguyên nhân được phân tích bằng mô hình tổng cung – tổng cầu, trong đó tổng cầu AD = C + I + G + NX (tiêu dùng, đầu tư, chi tiêu Chính phủ và xuất khẩu ròng). Đường tổng cung ngắn hạn dốc lên; đường tổng cung dài hạn thẳng đứng tại mức sản lượng tự nhiên (sản lượng tiềm năng). Khi sản lượng cao hơn mức tự nhiên, thị trường lao động căng thẳng, tiền lương tăng và tổng cung ngắn hạn giảm (dịch trái). Khi sản lượng thấp hơn mức tự nhiên, thất nghiệp cao, tiền lương giảm và tổng cung ngắn hạn tăng (dịch phải). Vì vậy nền kinh tế luôn có xu hướng tự quay về mức sản lượng tự nhiên.
+Kết luận quan trọng của phân tích tổng cung – tổng cầu: các cú sốc cung tiêu cực hay một lần tăng chi tiêu Chính phủ chỉ làm mức giá tăng một lần, không tạo ra lạm phát kéo dài. Chỉ có sự gia tăng liên tục của lượng tiền cung ứng mới làm tổng cầu tăng liên tục và mức giá tăng liên tục, tức là lạm phát. Chi tiêu Chính phủ không thể tăng mãi vì bị giới hạn bởi tổng sản lượng, còn lượng tiền thì có thể tăng không giới hạn.
+7.4.1. Lạm phát do lượng tiền cung ứng tăng
+Khi lượng tiền cung ứng tăng, tổng cầu tăng, sản lượng tăng vượt mức tự nhiên và thất nghiệp giảm xuống dưới mức tự nhiên. Thị trường lao động căng thẳng làm tiền lương tăng, tổng cung ngắn hạn giảm, sản lượng quay về mức tự nhiên và thất nghiệp quay về mức tự nhiên. Kết quả cuối cùng là mức giá chung tăng, còn sản lượng và tỷ lệ thất nghiệp không thay đổi so với ban đầu. Nếu lượng tiền tiếp tục tăng liên tục thì quá trình này lặp lại và mức giá tăng liên tục. Lạm phát do lượng tiền cung ứng là một hiện tượng tiền tệ.
+7.4.2. Lạm phát do theo đuổi mục tiêu công ăn việc làm cao
+Lạm phát cầu kéo xảy ra khi nền kinh tế chi tiêu nhiều hơn năng lực sản xuất, tổng cầu dịch sang phải. Nguyên nhân sâu xa là các nhà hoạch định chính sách đặt mục tiêu việc làm quá cao, tức mục tiêu thất nghiệp thấp hơn tỷ lệ tự nhiên (mục tiêu sản lượng cao hơn sản lượng tiềm năng). Khi sản lượng tự quay về mức tự nhiên, họ lại kích cầu bằng chính sách tiền tệ mở rộng, và quá trình lặp đi lặp lại khiến mức giá tăng liên tục. Lạm phát cầu kéo vì vậy cũng là hiện tượng tiền tệ.
+Lạm phát chi phí đẩy xuất phát từ phía cung. Các cú sốc cung tiêu cực (giá nguyên liệu, giá dầu tăng, nguồn cung nguyên liệu thô giảm) hoặc người lao động đòi tăng lương thành công làm chi phí sản xuất tăng, đường tổng cung ngắn hạn dịch lên trên và sang trái. Mức giá tăng trong khi sản lượng giảm và thất nghiệp tăng, nên loại lạm phát này còn gọi là lạm phát đi kèm suy thoái (đình lạm). Ba loại chi phí chủ yếu gây lạm phát chi phí đẩy là tiền lương, thuế gián thu và giá nguyên liệu nhập khẩu. Bản thân cú sốc cung chỉ làm giá tăng một lần; nếu Chính phủ không tăng cung tiền thì thất nghiệp cao sẽ kéo lương giảm, tổng cung dịch trở lại và nền kinh tế quay về trạng thái việc làm đầy đủ với mức giá ban đầu. Tuy nhiên, vì muốn giảm thất nghiệp nhanh, Chính phủ thường kích cầu bằng cách tăng cung tiền, đưa sản lượng về mức tự nhiên nhưng ở mức giá cao hơn. Nếu người lao động tin rằng Chính phủ sẽ luôn kích cầu để tránh thất nghiệp, hoặc tin rằng Chính phủ không nghiêm túc chống lạm phát, họ sẽ tiếp tục đòi tăng lương mà không sợ mất việc. Sự kết hợp giữa việc công nhân đòi tăng lương thành công và cam kết của Chính phủ về việc làm cao tạo ra lạm phát chi phí đẩy kéo dài. Vì cần có chính sách tiền tệ nới lỏng đi kèm, lạm phát chi phí đẩy kéo dài cũng là hiện tượng tiền tệ.
+Về mặt lý thuyết, có thể phân biệt lạm phát cầu kéo và chi phí đẩy bằng cách so sánh tỷ lệ thất nghiệp thực tế với tỷ lệ thất nghiệp tự nhiên: lạm phát cầu kéo đi kèm thất nghiệp thực tế thấp hơn mức tự nhiên, còn lạm phát chi phí đẩy đi kèm thất nghiệp thực tế cao hơn mức tự nhiên.
+7.4.3. Lạm phát do thâm hụt ngân sách kéo dài
+Chính phủ có ba cách tài trợ cho chi tiêu. Cách thứ nhất là tăng thuế: tiền chuyển từ công chúng sang Chính phủ rồi được chi trở lại, không có ảnh hưởng ròng tới cơ số tiền tệ. Cách thứ hai là bán trái phiếu cho công chúng: cơ số tiền tệ và lượng tiền cung ứng không đổi vì tiền chỉ chuyển từ công chúng sang Chính phủ rồi quay lại khi Chính phủ chi tiêu. Cách thứ ba là bán trái phiếu cho ngân hàng trung ương, hay in tiền (tiền tệ hóa nợ): ngân hàng trung ương trả tiền mới cho Chính phủ, cơ số tiền tệ và lượng tiền cung ứng tăng. Trường hợp Chính phủ bán trái phiếu cho công chúng rồi sau đó ngân hàng trung ương mua lại số trái phiếu này cũng làm dự trữ và cơ số tiền tệ tăng.
+Thâm hụt ngân sách chỉ dẫn tới lạm phát kéo dài khi nó kéo dài và được tài trợ bằng tạo tiền. Khi đó lượng tiền cung ứng tăng liên tục, tổng cầu tăng liên tục và mức giá tăng liên tục. Ngay cả khi Chính phủ vay bằng trái phiếu, nếu việc vay diễn ra thường xuyên và với quy mô lớn, cầu về vốn vay tăng làm lãi suất tăng; để giữ lãi suất, ngân hàng trung ương mua vào trái phiếu Chính phủ, lượng tiền cung ứng tăng và lạm phát xuất hiện. Việc vay bằng trái phiếu nếu diễn ra ít thì không gây lạm phát.
+Bằng chứng từ các cuộc siêu lạm phát cho thấy thâm hụt ngân sách quá lớn là nguồn gốc căn bản dẫn tới chính sách tiền tệ lạm phát. Đặc điểm chung của các cuộc siêu lạm phát là cung tiền tăng quá mức, do Chính phủ tài trợ cho tình trạng thâm hụt vô cùng lớn bằng cách in tiền. Siêu lạm phát ở Đức giai đoạn 1921 – 1923 là ví dụ điển hình: Chính phủ Đức phải bồi thường chiến tranh và chi tiêu lớn nhưng không thể tăng thuế hay vay đủ, nên đã in tiền để tài trợ chi tiêu, khiến giá cả tăng hàng triệu lần.
+7.4.4. Lạm phát do biến động tỷ giá hối đoái
+Khi đồng nội tệ mất giá (theo cách yết trực tiếp thì tỷ giá tăng), giá hàng nhập khẩu tính bằng nội tệ tăng. Một mặt, giá nguyên liệu và máy móc nhập khẩu tăng làm chi phí sản xuất tăng, gây lạm phát chi phí đẩy. Mặt khác, hàng trong nước trở nên rẻ tương đối nên xuất khẩu tăng, xuất khẩu ròng tăng làm tổng cầu tăng, và các nhà sản xuất trong nước cũng có xu hướng tăng giá theo. Với một nền kinh tế phụ thuộc nhiều vào nhập khẩu như Việt Nam, đây là kênh truyền dẫn lạm phát đáng kể.
+7.5. Tác động của lạm phát
+7.5.1. Tác động tới lãi suất
+Theo phương trình Fisher, lãi suất danh nghĩa bằng lãi suất thực cộng tỷ lệ lạm phát dự tính. Khi lạm phát dự tính tăng thì lãi suất danh nghĩa tăng (hiệu ứng Fisher). Lãi suất danh nghĩa tăng làm chi phí vay vốn tăng, đầu tư giảm, sản lượng giảm và có thể dẫn tới suy thoái.
+7.5.2. Tác động tới sản lượng
+Lạm phát vừa phải có thể kích thích sản xuất trong ngắn hạn, còn lạm phát cao làm sản lượng sụt giảm. Mức độ thay đổi sản lượng phụ thuộc vào độ co giãn của các đường tổng cung và tổng cầu: đường tổng cầu càng co giãn thì sự thay đổi sản lượng do cú sốc tổng cung gây ra càng lớn; đường tổng cung càng co giãn thì sự thay đổi sản lượng do thay đổi tổng cầu gây ra càng lớn.
+7.5.3. Tác động tới phân phối của cải và thu nhập
+Giữa người cho vay và người đi vay: với hợp đồng vay có lãi suất cố định, khi lạm phát tăng cao hơn dự kiến, lãi suất thực giảm nên người đi vay được lợi và người cho vay bị thiệt. Khắc phục bằng cách sử dụng lãi suất thả nổi hoặc lãi suất điều chỉnh theo lạm phát.
+Giữa người hưởng lương và chủ doanh nghiệp: tiền lương thường tăng chậm hơn giá cả, nên người có thu nhập cố định như người làm công bị thiệt nhiều nhất vì thu nhập thực tế giảm, còn chủ doanh nghiệp được lợi.
+Giữa Chính phủ và công chúng: lạm phát hoạt động như một thứ thuế (thuế lạm phát), chuyển một phần thu nhập và của cải của công chúng sang tay Chính phủ, vì Chính phủ là người phát hành tiền và là con nợ lớn trong nước.
+7.5.4. Tác động tới cơ cấu kinh tế
+Giá cả giữa các ngành tăng với tốc độ khác nhau. Ngành nào có giá tăng nhanh thì tỷ trọng trong tổng sản lượng tăng lên, ngành có giá tăng chậm thì tỷ trọng giảm, làm cơ cấu kinh tế thay đổi và có thể mất cân đối.
+7.5.5. Tác động tới hiệu quả kinh tế
+Chi phí mòn giày: lạm phát là chi phí đánh vào người nắm giữ tiền mặt, nên người ta cố giữ ít tiền mặt và phải đi lại ngân hàng nhiều lần hơn, tốn thời gian và công sức.
+Chi phí thực đơn: doanh nghiệp tốn thêm chi phí để điều chỉnh và in lại bảng giá, cũng như chi phí xây dựng kế hoạch quản lý tiền cẩn thận hơn.
+Sai lệch tín hiệu giá: lạm phát cao khiến giá cả không còn phản ánh đúng cung cầu, làm giảm hiệu quả của các quyết định mua bán và đầu tư. Bất định tăng làm doanh nghiệp ngại đầu tư vào các dự án dài hạn, chuyển sang các hoạt động ngắn hạn và đầu cơ.
+7.5.6. Lạm phát và vỡ nợ quốc gia
+Lạm phát cao thường làm đồng nội tệ mất giá. Các khoản nợ nước ngoài được tính bằng ngoại tệ, nên khi quy đổi ra nội tệ gánh nặng nợ càng trở nên trầm trọng, có thể dẫn tới nguy cơ vỡ nợ quốc gia. Vì vậy lạm phát cao không giúp Chính phủ được lợi với các khoản nợ nước ngoài.
+7.6. Biện pháp phòng chống lạm phát
+Các biện pháp tình thế (ngắn hạn) tập trung vào giảm tổng cầu. Thứ nhất là thực hiện chính sách tiền tệ thắt chặt: ngân hàng trung ương bán chứng khoán trên thị trường mở, tăng lãi suất chiết khấu, tăng tỷ lệ dự trữ bắt buộc, hạn chế tăng trưởng tín dụng để giảm tốc độ tăng cung tiền, vì giảm tốc độ tăng cung tiền là cách đơn giản nhất để chống lạm phát. Thứ hai là thực hiện chính sách tài khóa thắt chặt: cắt giảm chi tiêu ngân sách, giảm thâm hụt và không tài trợ thâm hụt bằng phát hành tiền. Thứ ba là mua bán dự trữ quốc tế để ổn định tỷ giá và bán vàng, ngoại tệ để hút tiền về. Việc giảm tổng cầu phải thận trọng để tránh đẩy nền kinh tế rơi vào suy thoái. Kiểm soát giá bằng mệnh lệnh hành chính chỉ ngăn giá tăng tạm thời và dễ gây khan hiếm, không giải quyết được nguyên nhân gốc rễ.
+Các biện pháp chiến lược (dài hạn) tập trung vào tăng tổng cung: thúc đẩy phát triển sản xuất hàng hóa, nâng cao năng suất lao động, mở rộng lưu thông hàng hóa và cải cách cơ cấu kinh tế. Tăng cung khó thực hiện và cần nhiều thời gian hơn giảm cầu, nhưng là giải pháp kiềm chế lạm phát bền vững mà không làm giảm tăng trưởng. Bên cạnh đó, nâng cao tính độc lập và uy tín của ngân hàng trung ương giúp ổn định kỳ vọng lạm phát, khiến người lao động và doanh nghiệp tin rằng Chính phủ nghiêm túc chống lạm phát và không đòi tăng lương, tăng giá quá mức.
+<img width="468" height="621" alt="image" src="https://github.com/user-attachments/assets/f7c94853-dbc0-4596-8d63-c29b10282626" />
